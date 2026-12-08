@@ -21,6 +21,9 @@
           </div>
         </div>
         <div class="header-actions">
+          <button type="button" class="btn-icon" id="btn-sync" title="Sinkronisasi Cloud Antardevice" aria-label="Sinkronisasi Cloud">
+            Sync
+          </button>
           <button type="button" class="btn-icon" id="btn-theme" title="Ganti Tema Terang/Gelap" aria-label="Ganti Tema">
             Tema
           </button>
@@ -161,7 +164,27 @@
     </div>
   </div>
 
+  <!-- Cloud Sync Modal -->
+  <div class="modal-backdrop hidden" id="sync-modal" role="dialog" aria-modal="true" aria-labelledby="sync-modal-title">
+    <div class="modal-card">
+      <h2 id="sync-modal-title">Sinkronisasi Cloud</h2>
+      <p id="sync-modal-desc">Masukkan Kode/ID Pengguna yang sama di setiap perangkat untuk menyinkronkan progres jawaban dan penanda ragu-ragu secara otomatis.</p>
+      <div class="reset-step-2">
+        <label for="sync-id-input" class="reset-confirm-label">Kode / ID Pengguna:</label>
+        <input type="text" id="sync-id-input" class="search-input" placeholder="Contoh: raya-cbt" autocomplete="off">
+      </div>
+      <p id="sync-status-text" style="font-size: 0.85rem; margin-top: 0.5rem; opacity: 0.85;"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="btn-sync-close">Tutup</button>
+        <button type="button" class="btn-danger hidden" id="btn-sync-disconnect">Putuskan</button>
+        <button type="button" class="btn-primary" id="btn-sync-save">Hubungkan</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
   <script src="database/questions.js?v=7"></script>
-  <script src="script.js?v=7"></script>
+  <script src="script.js?v=8"></script>
 </body>
 </html>

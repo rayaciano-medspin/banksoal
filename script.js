@@ -8,6 +8,7 @@
   const STORAGE_PROGRESS_KEY = "qbank_progress_v1";
   const STORAGE_FLAGGED_KEY = "qbank_flagged_v1";
   const STORAGE_THEME_KEY = "qbank_theme_v1";
+  const STORAGE_SYNC_ID_KEY = "qbank_sync_id_v1";
 
   const rawQuestions = Array.isArray(window.QUESTION_BANK) ? window.QUESTION_BANK : [];
   const questionById = new Map(rawQuestions.map((q) => [q.id, q]));
@@ -30,6 +31,13 @@
 
   const els = {
     activeCourseLabel: document.getElementById("active-course-label"),
+    btnSync: document.getElementById("btn-sync"),
+    syncModal: document.getElementById("sync-modal"),
+    syncIdInput: document.getElementById("sync-id-input"),
+    syncStatusText: document.getElementById("sync-status-text"),
+    btnSyncClose: document.getElementById("btn-sync-close"),
+    btnSyncDisconnect: document.getElementById("btn-sync-disconnect"),
+    btnSyncSave: document.getElementById("btn-sync-save"),
     btnTheme: document.getElementById("btn-theme"),
     btnToggleSidebar: document.getElementById("btn-toggle-sidebar"),
     sidebar: document.getElementById("sidebar"),
@@ -83,6 +91,116 @@
     try {
       localStorage.setItem(key, JSON.stringify(value));
     } catch (_) {}
+    if (key === STORAGE_PROGRESS_KEY || key === STORAGE_FLAGGED_KEY) {
+      scheduleCloudSync();
+    }
+  }
+
+  let db = null;
+  let syncTimer = null;
+  let isApplyingCloudData = false;
+
+  function getSyncId() {
+    try {
+      return (localStorage.getItem(STORAGE_SYNC_ID_KEY) || "").trim();
+    } catch (_) {
+      return "";
+    }
+  }
+
+  function updateSyncButtonUI(statusMsg) {
+    const syncId = getSyncId();
+    if (els.btnSync) {
+      els.btnSync.textContent = syncId ? `Sync: ${syncId}` : "Sync";
+    }
+    if (els.syncStatusText && statusMsg !== undefined) {
+      els.syncStatusText.textContent = statusMsg;
+    }
+    if (els.btnSyncDisconnect) {
+      els.btnSyncDisconnect.classList.toggle("hidden", !syncId);
+    }
+  }
+
+  function scheduleCloudSync() {
+    if (isApplyingCloudData || !db) return;
+    const syncId = getSyncId();
+    if (!syncId) return;
+    clearTimeout(syncTimer);
+    syncTimer = setTimeout(() => {
+      pushToCloud(syncId);
+    }, 600);
+  }
+
+  async function pushToCloud(syncId) {
+    if (!db || !syncId) return;
+    try {
+      await db.collection("cbt_progress").doc(syncId).set({
+        progress: state.progress || {},
+        flagged: state.flagged || {},
+        updatedAt: Date.now(),
+      });
+      updateSyncButtonUI(`Tersinkron ke cloud (${syncId})`);
+    } catch (err) {
+      updateSyncButtonUI("Gagal menyinkronkan ke cloud: " + (err && err.message ? err.message : "Error"));
+    }
+  }
+
+  async function syncFromCloud(syncId) {
+    if (!db || !syncId) return false;
+    try {
+      updateSyncButtonUI("Menyinkronkan...");
+      const docRef = db.collection("cbt_progress").doc(syncId);
+      const snap = await docRef.get();
+      if (snap.exists) {
+        const data = snap.data() || {};
+        isApplyingCloudData = true;
+        if (data.progress && typeof data.progress === "object") {
+          state.progress = data.progress;
+          localStorage.setItem(STORAGE_PROGRESS_KEY, JSON.stringify(state.progress));
+        }
+        if (data.flagged && typeof data.flagged === "object") {
+          state.flagged = data.flagged;
+          localStorage.setItem(STORAGE_FLAGGED_KEY, JSON.stringify(state.flagged));
+        }
+        isApplyingCloudData = false;
+        renderFeed();
+        updateSyncButtonUI(`Terhubung & tersinkron (${syncId})`);
+      } else {
+        await pushToCloud(syncId);
+      }
+      return true;
+    } catch (err) {
+      isApplyingCloudData = false;
+      updateSyncButtonUI("Gagal terhubung ke cloud: " + (err && err.message ? err.message : "Error"));
+      return false;
+    }
+  }
+
+  function initCloudSync() {
+    try {
+      if (typeof firebase !== "undefined" && firebase.apps) {
+        if (!firebase.apps.length) {
+          firebase.initializeApp({
+            apiKey: "AIzaSyD6RlyLjbUZImhwC7_jneQEJzrDXyLGFG0",
+            authDomain: "bank-soal-a67e4.firebaseapp.com",
+            projectId: "bank-soal-a67e4",
+            storageBucket: "bank-soal-a67e4.firebasestorage.app",
+            messagingSenderId: "637392952333",
+            appId: "1:637392952333:web:1d1ddd1cf8ee5cff484944",
+            measurementId: "G-KF7V926WWX",
+          });
+        }
+        db = firebase.firestore();
+      }
+    } catch (_) {
+      db = null;
+    }
+
+    const syncId = getSyncId();
+    updateSyncButtonUI(syncId ? `Terhubung (${syncId})` : "Belum terhubung ke cloud.");
+    if (syncId && db) {
+      syncFromCloud(syncId);
+    }
   }
 
   function shuffleArray(arr) {
@@ -938,6 +1056,51 @@
     els.btnScrollTop.addEventListener("click", () => {
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
+
+    if (els.btnSync && els.syncModal) {
+      els.btnSync.addEventListener("click", () => {
+        const currentId = getSyncId();
+        if (els.syncIdInput) els.syncIdInput.value = currentId;
+        updateSyncButtonUI(currentId ? `Terhubung (${currentId})` : "Belum terhubung ke cloud.");
+        els.syncModal.classList.remove("hidden");
+        if (els.syncIdInput) els.syncIdInput.focus();
+      });
+
+      if (els.btnSyncClose) {
+        els.btnSyncClose.addEventListener("click", () => {
+          els.syncModal.classList.add("hidden");
+        });
+      }
+
+      els.syncModal.addEventListener("click", (e) => {
+        if (e.target === els.syncModal) {
+          els.syncModal.classList.add("hidden");
+        }
+      });
+
+      if (els.btnSyncDisconnect) {
+        els.btnSyncDisconnect.addEventListener("click", () => {
+          try { localStorage.removeItem(STORAGE_SYNC_ID_KEY); } catch (_) {}
+          if (els.syncIdInput) els.syncIdInput.value = "";
+          updateSyncButtonUI("Koneksi cloud diputuskan.");
+        });
+      }
+
+      if (els.btnSyncSave) {
+        els.btnSyncSave.addEventListener("click", async () => {
+          const rawId = els.syncIdInput ? els.syncIdInput.value.trim() : "";
+          const cleanId = rawId.replace(/[^a-zA-Z0-9_-]/g, "");
+          if (!cleanId) {
+            updateSyncButtonUI("Masukkan Kode / ID Pengguna yang valid (huruf, angka, - atau _).");
+            if (els.syncIdInput) els.syncIdInput.focus();
+            return;
+          }
+          try { localStorage.setItem(STORAGE_SYNC_ID_KEY, cleanId); } catch (_) {}
+          if (els.syncIdInput) els.syncIdInput.value = cleanId;
+          await syncFromCloud(cleanId);
+        });
+      }
+    }
   }
 
   function init() {
@@ -950,6 +1113,7 @@
     populateStatusFilter();
     bindEvents();
     renderFeed();
+    initCloudSync();
   }
 
   init();
