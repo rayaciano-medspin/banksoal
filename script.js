@@ -408,12 +408,20 @@
       return;
     }
 
+    function getQuestionSets(q) {
+      if (Array.isArray(q.set)) return q.set.filter(Boolean);
+      return q.set ? [q.set] : [];
+    }
+
+    function hasSet(q, setName) {
+      return getQuestionSets(q).includes(setName);
+    }
+
     const sets = Array.from(
       new Set(
         rawQuestions
           .filter((q) => q.course === state.course)
-          .map((q) => q.set)
-          .filter(Boolean)
+          .flatMap((q) => getQuestionSets(q))
       )
     ).sort(naturalSort);
 
@@ -446,7 +454,7 @@
     const topics = Array.from(
       new Set(
         rawQuestions
-          .filter((q) => q.course === state.course && (state.set === "all" || q.set === state.set))
+          .filter((q) => q.course === state.course && (state.set === "all" || (Array.isArray(q.set) ? q.set.includes(state.set) : q.set === state.set)))
           .map((q) => q.topic)
           .filter(Boolean)
       )
@@ -499,7 +507,7 @@
     const hay = [
       q.question,
       q.course,
-      q.set,
+      ...(Array.isArray(q.set) ? q.set : [q.set]),
       q.topic,
       q.subtopic,
       q.explanation,
@@ -515,7 +523,7 @@
     const term = state.search.trim().toLowerCase();
     return state.orderedQuestions.filter((q) => {
       if (state.course !== "all" && q.course !== state.course) return false;
-      if (state.set !== "all" && q.set !== state.set) return false;
+      if (state.set !== "all" && !(Array.isArray(q.set) ? q.set.includes(state.set) : q.set === state.set)) return false;
       if (state.topic !== "all" && q.topic !== state.topic) return false;
 
       if (state.status === "flagged") {
@@ -765,12 +773,13 @@
       metaWrap.appendChild(codeBadge);
     });
 
-    if (q.set) {
+    const qSets = Array.isArray(q.set) ? q.set.filter(Boolean) : (q.set ? [q.set] : []);
+    qSets.forEach((setName) => {
       const setBadge = document.createElement("span");
       setBadge.className = "meta-badge";
-      setBadge.textContent = q.set;
+      setBadge.textContent = setName;
       metaWrap.appendChild(setBadge);
-    }
+    });
 
     const courseBadge = document.createElement("span");
     courseBadge.className = "meta-badge";

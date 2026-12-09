@@ -9505,7 +9505,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA007",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3 #2",
     "course": "Patologi Anatomi",
     "topic": "K3 — Cell Injury, Cell Death, & Adaptation",
@@ -9601,7 +9604,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA011",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3 #6",
     "course": "Patologi Anatomi",
     "topic": "K3 — Cell Injury, Cell Death, & Adaptation",
@@ -9673,7 +9679,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA014",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3 #9",
     "course": "Patologi Anatomi",
     "topic": "K3 — Cell Injury, Cell Death, & Adaptation",
@@ -9721,7 +9730,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA016",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3 #11",
     "course": "Patologi Anatomi",
     "topic": "K3 — Cell Injury, Cell Death, & Adaptation",
@@ -9745,7 +9757,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA017",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3 #12",
     "course": "Patologi Anatomi",
     "topic": "K3 — Cell Injury, Cell Death, & Adaptation",
@@ -9841,7 +9856,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA021",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3 #16",
     "course": "Patologi Anatomi",
     "topic": "K3 — Cell Injury, Cell Death, & Adaptation",
@@ -10009,7 +10027,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA028",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3 #23",
     "course": "Patologi Anatomi",
     "topic": "K3 — Cell Injury, Cell Death, & Adaptation",
@@ -10081,7 +10102,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA031",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3 #26",
     "course": "Patologi Anatomi",
     "topic": "K3 — Cell Injury, Cell Death, & Adaptation",
@@ -10105,7 +10129,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA032",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3 #27",
     "course": "Patologi Anatomi",
     "topic": "K3 — Cell Injury, Cell Death, & Adaptation",
@@ -10225,7 +10252,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA037",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K4 #1",
     "course": "Patologi Anatomi",
     "topic": "K4 — Inflammation",
@@ -10513,7 +10543,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA049",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K4 #13",
     "course": "Patologi Anatomi",
     "topic": "K4 — Inflammation",
@@ -10561,7 +10594,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA051",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K4 #15",
     "course": "Patologi Anatomi",
     "topic": "K4 — Inflammation",
@@ -10609,7 +10645,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA053",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K4 #17",
     "course": "Patologi Anatomi",
     "topic": "K4 — Inflammation",
@@ -10633,7 +10672,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA054",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K4 #18",
     "course": "Patologi Anatomi",
     "topic": "K4 — Inflammation",
@@ -10657,7 +10699,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA055",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K4 #19",
     "course": "Patologi Anatomi",
     "topic": "K4 — Inflammation",
@@ -10705,7 +10750,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA057",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K4 #21",
     "course": "Patologi Anatomi",
     "topic": "K4 — Inflammation",
@@ -10897,7 +10945,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA065",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K4 #29",
     "course": "Patologi Anatomi",
     "topic": "K4 — Inflammation",
@@ -11065,7 +11116,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA072",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K5 #1",
     "course": "Patologi Anatomi",
     "topic": "K5 — Tissue Repair",
@@ -11113,7 +11167,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA074",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K5 #3",
     "course": "Patologi Anatomi",
     "topic": "K5 — Tissue Repair",
@@ -11137,7 +11194,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA075",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K5 #4",
     "course": "Patologi Anatomi",
     "topic": "K5 — Tissue Repair",
@@ -11353,7 +11413,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA084",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K6 #2",
     "course": "Patologi Anatomi",
     "topic": "K6 — Hemodynamic Disorder, Thromboembolism, & Shock",
@@ -11521,7 +11584,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA091",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K6 #9",
     "course": "Patologi Anatomi",
     "topic": "K6 — Hemodynamic Disorder, Thromboembolism, & Shock",
@@ -11545,7 +11611,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA092",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K6 #10",
     "course": "Patologi Anatomi",
     "topic": "K6 — Hemodynamic Disorder, Thromboembolism, & Shock",
@@ -11569,7 +11638,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA093",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K6 #11",
     "course": "Patologi Anatomi",
     "topic": "K6 — Hemodynamic Disorder, Thromboembolism, & Shock",
@@ -11641,7 +11713,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA096",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K6 #14",
     "course": "Patologi Anatomi",
     "topic": "K6 — Hemodynamic Disorder, Thromboembolism, & Shock",
@@ -11761,7 +11836,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA101",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K6 #19",
     "course": "Patologi Anatomi",
     "topic": "K6 — Hemodynamic Disorder, Thromboembolism, & Shock",
@@ -11785,7 +11863,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA102",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K6 #20",
     "course": "Patologi Anatomi",
     "topic": "K6 — Hemodynamic Disorder, Thromboembolism, & Shock",
@@ -11953,7 +12034,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA109",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K6 #27",
     "course": "Patologi Anatomi",
     "topic": "K6 — Hemodynamic Disorder, Thromboembolism, & Shock",
@@ -12049,7 +12133,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA113",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K7 #1",
     "course": "Patologi Anatomi",
     "topic": "K7 — Genetic and Pediatric Diseases",
@@ -12073,7 +12160,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA114",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K7 #2",
     "course": "Patologi Anatomi",
     "topic": "K7 — Genetic and Pediatric Diseases",
@@ -12385,7 +12475,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA127",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K7 #15",
     "course": "Patologi Anatomi",
     "topic": "K7 — Genetic and Pediatric Diseases",
@@ -12409,7 +12502,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA128",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K7 #16",
     "course": "Patologi Anatomi",
     "topic": "K7 — Genetic and Pediatric Diseases",
@@ -12433,7 +12529,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA129",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K7 #17",
     "course": "Patologi Anatomi",
     "topic": "K7 — Genetic and Pediatric Diseases",
@@ -12505,7 +12604,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA132",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K7 #20",
     "course": "Patologi Anatomi",
     "topic": "K7 — Genetic and Pediatric Diseases",
@@ -12649,7 +12751,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA138",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K7 #26",
     "course": "Patologi Anatomi",
     "topic": "K7 — Genetic and Pediatric Diseases",
@@ -12697,7 +12802,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA140",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K7 #28",
     "course": "Patologi Anatomi",
     "topic": "K7 — Genetic and Pediatric Diseases",
@@ -12721,7 +12829,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA141",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K7 #29",
     "course": "Patologi Anatomi",
     "topic": "K7 — Genetic and Pediatric Diseases",
@@ -12769,7 +12880,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA143",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K7 #31",
     "course": "Patologi Anatomi",
     "topic": "K7 — Genetic and Pediatric Diseases",
@@ -12793,7 +12907,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA144",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K7 #32",
     "course": "Patologi Anatomi",
     "topic": "K7 — Genetic and Pediatric Diseases",
@@ -12817,7 +12934,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA145",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K7 #33",
     "course": "Patologi Anatomi",
     "topic": "K7 — Genetic and Pediatric Diseases",
@@ -12985,7 +13105,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA152",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8 #6",
     "course": "Patologi Anatomi",
     "topic": "K8 — Neoplasia",
@@ -13153,7 +13276,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA159",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8 #13",
     "course": "Patologi Anatomi",
     "topic": "K8 — Neoplasia",
@@ -13177,7 +13303,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA160",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8 #14",
     "course": "Patologi Anatomi",
     "topic": "K8 — Neoplasia",
@@ -13225,7 +13354,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA162",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8 #16",
     "course": "Patologi Anatomi",
     "topic": "K8 — Neoplasia",
@@ -13321,7 +13453,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA166",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8 #20",
     "course": "Patologi Anatomi",
     "topic": "K8 — Neoplasia",
@@ -13345,7 +13480,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA167",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8 #21",
     "course": "Patologi Anatomi",
     "topic": "K8 — Neoplasia",
@@ -13369,7 +13507,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA168",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8 #22",
     "course": "Patologi Anatomi",
     "topic": "K8 — Neoplasia",
@@ -13393,7 +13534,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA169",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8 #23",
     "course": "Patologi Anatomi",
     "topic": "K8 — Neoplasia",
@@ -13417,7 +13561,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA170",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8 #24",
     "course": "Patologi Anatomi",
     "topic": "K8 — Neoplasia",
@@ -13537,7 +13684,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA175",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8 #29",
     "course": "Patologi Anatomi",
     "topic": "K8 — Neoplasia",
@@ -13609,7 +13759,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA178",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8 #32",
     "course": "Patologi Anatomi",
     "topic": "K8 — Neoplasia",
@@ -13681,7 +13834,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA181",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K9 #2",
     "course": "Patologi Anatomi",
     "topic": "K9 — Environmental Disease",
@@ -13705,7 +13861,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA182",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K9 #3",
     "course": "Patologi Anatomi",
     "topic": "K9 — Environmental Disease",
@@ -13777,7 +13936,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA185",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K9 #6",
     "course": "Patologi Anatomi",
     "topic": "K9 — Environmental Disease",
@@ -13801,7 +13963,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA186",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K9 #7",
     "course": "Patologi Anatomi",
     "topic": "K9 — Environmental Disease",
@@ -13825,7 +13990,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA187",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K9 #8",
     "course": "Patologi Anatomi",
     "topic": "K9 — Environmental Disease",
@@ -13849,7 +14017,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA188",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K9 #9",
     "course": "Patologi Anatomi",
     "topic": "K9 — Environmental Disease",
@@ -14065,7 +14236,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA197",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K9 #18",
     "course": "Patologi Anatomi",
     "topic": "K9 — Environmental Disease",
@@ -14353,7 +14527,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA209",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K11 #1",
     "course": "Patologi Anatomi",
     "topic": "K11 — Exfoliative Cytology",
@@ -14425,7 +14602,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA212",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K11 #4",
     "course": "Patologi Anatomi",
     "topic": "K11 — Exfoliative Cytology",
@@ -14473,7 +14653,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA214",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K11 #6",
     "course": "Patologi Anatomi",
     "topic": "K11 — Exfoliative Cytology",
@@ -14593,7 +14776,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA219",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K12 #1",
     "course": "Patologi Anatomi",
     "topic": "K12 — Disease of The Immune System",
@@ -14617,7 +14803,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA220",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K12 #2",
     "course": "Patologi Anatomi",
     "topic": "K12 — Disease of The Immune System",
@@ -14641,7 +14830,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA221",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K12 #3",
     "course": "Patologi Anatomi",
     "topic": "K12 — Disease of The Immune System",
@@ -14689,7 +14881,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA223",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K12 #5",
     "course": "Patologi Anatomi",
     "topic": "K12 — Disease of The Immune System",
@@ -14737,7 +14932,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA225",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K12 #7",
     "course": "Patologi Anatomi",
     "topic": "K12 — Disease of The Immune System",
@@ -14881,7 +15079,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA231",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K12 #13",
     "course": "Patologi Anatomi",
     "topic": "K12 — Disease of The Immune System",
@@ -15025,7 +15226,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA237",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K12 #19",
     "course": "Patologi Anatomi",
     "topic": "K12 — Disease of The Immune System",
@@ -15121,7 +15325,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA241",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K13 #3",
     "course": "Patologi Anatomi",
     "topic": "K13 — Pathology of Infection",
@@ -15169,7 +15376,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA243",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K13 #5",
     "course": "Patologi Anatomi",
     "topic": "K13 — Pathology of Infection",
@@ -15289,7 +15499,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA248",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K13 #10",
     "course": "Patologi Anatomi",
     "topic": "K13 — Pathology of Infection",
@@ -15313,7 +15526,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA249",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K13 #11",
     "course": "Patologi Anatomi",
     "topic": "K13 — Pathology of Infection",
@@ -15409,7 +15625,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA253",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K13 #15",
     "course": "Patologi Anatomi",
     "topic": "K13 — Pathology of Infection",
@@ -15721,7 +15940,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA266",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K14 #5",
     "course": "Patologi Anatomi",
     "topic": "K14 — Breast Pathology",
@@ -15769,7 +15991,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA268",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K14 #7",
     "course": "Patologi Anatomi",
     "topic": "K14 — Breast Pathology",
@@ -15913,7 +16138,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA274",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K15 #3",
     "course": "Patologi Anatomi",
     "topic": "K15 — Gastrointestinal Tract Pathology",
@@ -16081,7 +16309,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA281",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K15 #10",
     "course": "Patologi Anatomi",
     "topic": "K15 — Gastrointestinal Tract Pathology",
@@ -16249,7 +16480,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA288",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K15 #17",
     "course": "Patologi Anatomi",
     "topic": "K15 — Gastrointestinal Tract Pathology",
@@ -16273,7 +16507,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA289",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K15 #18",
     "course": "Patologi Anatomi",
     "topic": "K15 — Gastrointestinal Tract Pathology",
@@ -16465,7 +16702,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA297",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K16 #2",
     "course": "Patologi Anatomi",
     "topic": "K16 — Liver Pathology",
@@ -16561,7 +16801,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA301",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K16 #6",
     "course": "Patologi Anatomi",
     "topic": "K16 — Liver Pathology",
@@ -16657,7 +16900,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA305",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K16 #10",
     "course": "Patologi Anatomi",
     "topic": "K16 — Liver Pathology",
@@ -16753,7 +16999,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA309",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K16 #14",
     "course": "Patologi Anatomi",
     "topic": "K16 — Liver Pathology",
@@ -16825,7 +17074,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA312",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K16 #17",
     "course": "Patologi Anatomi",
     "topic": "K16 — Liver Pathology",
@@ -16849,7 +17101,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA313",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K16 #18",
     "course": "Patologi Anatomi",
     "topic": "K16 — Liver Pathology",
@@ -16897,7 +17152,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA315",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K16 #20",
     "course": "Patologi Anatomi",
     "topic": "K16 — Liver Pathology",
@@ -17017,7 +17275,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA320",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K17 #5",
     "course": "Patologi Anatomi",
     "topic": "K17 — Bone, Joint, and Soft Tissue Pathology",
@@ -17161,7 +17422,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA326",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K17 #11",
     "course": "Patologi Anatomi",
     "topic": "K17 — Bone, Joint, and Soft Tissue Pathology",
@@ -17185,7 +17449,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA327",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K17 #12",
     "course": "Patologi Anatomi",
     "topic": "K17 — Bone, Joint, and Soft Tissue Pathology",
@@ -17329,7 +17596,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA333",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K18 #5",
     "course": "Patologi Anatomi",
     "topic": "K18 — Kidney Pathology",
@@ -17401,7 +17671,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA336",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K18 #8",
     "course": "Patologi Anatomi",
     "topic": "K18 — Kidney Pathology",
@@ -17545,7 +17818,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA342",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K19 #3",
     "course": "Patologi Anatomi",
     "topic": "K19 — Urogenital Tract Pathology",
@@ -17785,7 +18061,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA352",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20 #2",
     "course": "Patologi Anatomi",
     "topic": "K20 — Female Reproduction System Pathology",
@@ -17833,7 +18112,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA354",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20 #4",
     "course": "Patologi Anatomi",
     "topic": "K20 — Female Reproduction System Pathology",
@@ -17857,7 +18139,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA355",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20 #5",
     "course": "Patologi Anatomi",
     "topic": "K20 — Female Reproduction System Pathology",
@@ -17881,7 +18166,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA356",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20 #6",
     "course": "Patologi Anatomi",
     "topic": "K20 — Female Reproduction System Pathology",
@@ -17905,7 +18193,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA357",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20 #7",
     "course": "Patologi Anatomi",
     "topic": "K20 — Female Reproduction System Pathology",
@@ -17929,7 +18220,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA358",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20 #8",
     "course": "Patologi Anatomi",
     "topic": "K20 — Female Reproduction System Pathology",
@@ -17953,7 +18247,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA359",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20 #9",
     "course": "Patologi Anatomi",
     "topic": "K20 — Female Reproduction System Pathology",
@@ -17977,7 +18274,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA360",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20 #10",
     "course": "Patologi Anatomi",
     "topic": "K20 — Female Reproduction System Pathology",
@@ -18121,7 +18421,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA366",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20 #16",
     "course": "Patologi Anatomi",
     "topic": "K20 — Female Reproduction System Pathology",
@@ -18169,7 +18472,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA368",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20 #18",
     "course": "Patologi Anatomi",
     "topic": "K20 — Female Reproduction System Pathology",
@@ -18553,7 +18859,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA384",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K21 #11",
     "course": "Patologi Anatomi",
     "topic": "K21 — Heart Pathology",
@@ -18577,7 +18886,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA385",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K22 #1",
     "course": "Patologi Anatomi",
     "topic": "K22 — Respiratory Tract Pathology",
@@ -18745,7 +19057,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA392",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K22 #8",
     "course": "Patologi Anatomi",
     "topic": "K22 — Respiratory Tract Pathology",
@@ -18769,7 +19084,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA393",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K22 #9",
     "course": "Patologi Anatomi",
     "topic": "K22 — Respiratory Tract Pathology",
@@ -18913,7 +19231,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA399",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K23 #3",
     "course": "Patologi Anatomi",
     "topic": "K23 — Central Nervous System & Eye Pathology",
@@ -18961,7 +19282,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA401",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K23 #5",
     "course": "Patologi Anatomi",
     "topic": "K23 — Central Nervous System & Eye Pathology",
@@ -19153,7 +19477,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA409",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K23 #13",
     "course": "Patologi Anatomi",
     "topic": "K23 — Central Nervous System & Eye Pathology",
@@ -19177,7 +19504,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PA410",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K24 #1",
     "course": "Patologi Anatomi",
     "topic": "K24 — Skin Pathology",
