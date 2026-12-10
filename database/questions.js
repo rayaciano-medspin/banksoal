@@ -20395,7 +20395,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK011",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K2#20, K2#31",
     "course": "Patologi Klinik",
     "topic": "BAB 2 (K2): Pengantar PK dan Anemia",
@@ -20635,7 +20638,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK021",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K2#30",
     "course": "Patologi Klinik",
     "topic": "BAB 2 (K2): Pengantar PK dan Anemia",
@@ -20659,7 +20665,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK022",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3-K4#1, K3-K4#2, K3-K4#17",
     "course": "Patologi Klinik",
     "topic": "BAB 3 (K3–K4): Pemeriksaan Lab. Keganasan Hematologi",
@@ -20899,7 +20908,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK032",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3-K4#14, K3-K4#23, K3-K4#34",
     "course": "Patologi Klinik",
     "topic": "BAB 3 (K3–K4): Pemeriksaan Lab. Keganasan Hematologi",
@@ -20947,7 +20959,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK034",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3-K4#16, K3-K4#26, K3-K4#31",
     "course": "Patologi Klinik",
     "topic": "BAB 3 (K3–K4): Pemeriksaan Lab. Keganasan Hematologi",
@@ -21043,7 +21058,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK038",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3-K4#28, K3-K4#33",
     "course": "Patologi Klinik",
     "topic": "BAB 3 (K3–K4): Pemeriksaan Lab. Keganasan Hematologi",
@@ -21067,7 +21085,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK039",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3-K4#29",
     "course": "Patologi Klinik",
     "topic": "BAB 3 (K3–K4): Pemeriksaan Lab. Keganasan Hematologi",
@@ -21091,7 +21112,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK040",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3-K4#30",
     "course": "Patologi Klinik",
     "topic": "BAB 3 (K3–K4): Pemeriksaan Lab. Keganasan Hematologi",
@@ -21115,7 +21139,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK041",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3-K4#32",
     "course": "Patologi Klinik",
     "topic": "BAB 3 (K3–K4): Pemeriksaan Lab. Keganasan Hematologi",
@@ -21307,7 +21334,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK049",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K5#13, K5#32, K5#60, K5#69, K5#74, K5#81",
     "course": "Patologi Klinik",
     "topic": "BAB 4 (K5): Hemopoisis & Pemeriksaan Darah Tepi",
@@ -21643,7 +21673,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK063",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K5#30, K5#83, K5#85",
     "course": "Patologi Klinik",
     "topic": "BAB 4 (K5): Hemopoisis & Pemeriksaan Darah Tepi",
@@ -21691,7 +21724,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK065",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K5#33, K5#47, K5#59, K5#67, K5#77",
     "course": "Patologi Klinik",
     "topic": "BAB 4 (K5): Hemopoisis & Pemeriksaan Darah Tepi",
@@ -21715,7 +21751,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK066",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K5#34, K5#70, K5#80",
     "course": "Patologi Klinik",
     "topic": "BAB 4 (K5): Hemopoisis & Pemeriksaan Darah Tepi",
@@ -21739,7 +21778,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK067",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K5#35, K5#68, K5#75",
     "course": "Patologi Klinik",
     "topic": "BAB 4 (K5): Hemopoisis & Pemeriksaan Darah Tepi",
@@ -21763,7 +21805,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK068",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K5#36, K5#82",
     "course": "Patologi Klinik",
     "topic": "BAB 4 (K5): Hemopoisis & Pemeriksaan Darah Tepi",
@@ -21811,7 +21856,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK070",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K5#38, K5#65, K5#79",
     "course": "Patologi Klinik",
     "topic": "BAB 4 (K5): Hemopoisis & Pemeriksaan Darah Tepi",
@@ -22123,7 +22171,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK083",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K5#64",
     "course": "Patologi Klinik",
     "topic": "BAB 4 (K5): Hemopoisis & Pemeriksaan Darah Tepi",
@@ -22219,7 +22270,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK087",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K5#73, K5#84",
     "course": "Patologi Klinik",
     "topic": "BAB 4 (K5): Hemopoisis & Pemeriksaan Darah Tepi",
@@ -22243,7 +22297,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK088",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K5#76",
     "course": "Patologi Klinik",
     "topic": "BAB 4 (K5): Hemopoisis & Pemeriksaan Darah Tepi",
@@ -22267,7 +22324,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK089",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K5#78",
     "course": "Patologi Klinik",
     "topic": "BAB 4 (K5): Hemopoisis & Pemeriksaan Darah Tepi",
@@ -22363,7 +22423,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK093",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K6-K7#4, K6-K7#5, K6-K7#18",
     "course": "Patologi Klinik",
     "topic": "BAB 5 (K6–K7): Pemeriksaan Lab. Gangguan Koagulasi & Fibrinolisis",
@@ -22483,7 +22546,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK098",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K6-K7#11, K6-K7#17, K6-K7#20",
     "course": "Patologi Klinik",
     "topic": "BAB 5 (K6–K7): Pemeriksaan Lab. Gangguan Koagulasi & Fibrinolisis",
@@ -22507,7 +22573,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK099",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K6-K7#12, K6-K7#19",
     "course": "Patologi Klinik",
     "topic": "BAB 5 (K6–K7): Pemeriksaan Lab. Gangguan Koagulasi & Fibrinolisis",
@@ -22579,7 +22648,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK102",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8#1, K8#2",
     "course": "Patologi Klinik",
     "topic": "BAB 6 (K8): Pemeriksaan Lab. Gangguan Trombosit & Vaskular",
@@ -22651,7 +22723,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK105",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8#8, K8#9, K8#27",
     "course": "Patologi Klinik",
     "topic": "BAB 6 (K8): Pemeriksaan Lab. Gangguan Trombosit & Vaskular",
@@ -22675,7 +22750,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK106",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8#10, K8#11, K8#20, K8#28",
     "course": "Patologi Klinik",
     "topic": "BAB 6 (K8): Pemeriksaan Lab. Gangguan Trombosit & Vaskular",
@@ -22699,7 +22777,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK107",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8#12, K8#13, K8#14, K8#17, K8#29",
     "course": "Patologi Klinik",
     "topic": "BAB 6 (K8): Pemeriksaan Lab. Gangguan Trombosit & Vaskular",
@@ -22747,7 +22828,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK109",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8#19, K8#22, K8#24",
     "course": "Patologi Klinik",
     "topic": "BAB 6 (K8): Pemeriksaan Lab. Gangguan Trombosit & Vaskular",
@@ -22795,7 +22879,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK111",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8#25, K8#30",
     "course": "Patologi Klinik",
     "topic": "BAB 6 (K8): Pemeriksaan Lab. Gangguan Trombosit & Vaskular",
@@ -22843,7 +22930,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK113",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8#31",
     "course": "Patologi Klinik",
     "topic": "BAB 6 (K8): Pemeriksaan Lab. Gangguan Trombosit & Vaskular",
@@ -22987,7 +23077,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK119",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K9#6, K9#19, K9#20, K9#21, K9#25",
     "course": "Patologi Klinik",
     "topic": "BAB 7 (K9): Golongan Darah dan Penentuannya",
@@ -23275,7 +23368,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK131",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K9#22",
     "course": "Patologi Klinik",
     "topic": "BAB 7 (K9): Golongan Darah dan Penentuannya",
@@ -23347,7 +23443,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK134",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K9#26",
     "course": "Patologi Klinik",
     "topic": "BAB 7 (K9): Golongan Darah dan Penentuannya",
@@ -23371,7 +23470,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK135",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K9#27",
     "course": "Patologi Klinik",
     "topic": "BAB 7 (K9): Golongan Darah dan Penentuannya",
@@ -23395,7 +23497,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK136",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K9#28",
     "course": "Patologi Klinik",
     "topic": "BAB 7 (K9): Golongan Darah dan Penentuannya",
@@ -23419,7 +23524,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK137",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K9#29",
     "course": "Patologi Klinik",
     "topic": "BAB 7 (K9): Golongan Darah dan Penentuannya",
@@ -23995,7 +24103,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK161",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K10#25, K10#39",
     "course": "Patologi Klinik",
     "topic": "BAB 8 (K10): Pemeriksaan Lab. Pra Transfusi",
@@ -24235,7 +24346,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK171",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K10#37, K10#42",
     "course": "Patologi Klinik",
     "topic": "BAB 8 (K10): Pemeriksaan Lab. Pra Transfusi",
@@ -24283,7 +24397,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK173",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K10#40",
     "course": "Patologi Klinik",
     "topic": "BAB 8 (K10): Pemeriksaan Lab. Pra Transfusi",
@@ -24307,7 +24424,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK174",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K10#41",
     "course": "Patologi Klinik",
     "topic": "BAB 8 (K10): Pemeriksaan Lab. Pra Transfusi",
@@ -24331,7 +24451,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK175",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K11#1, K11#2, K11#15, K11#26",
     "course": "Patologi Klinik",
     "topic": "BAB 9 (K11): Pemeriksaan Lab. HIV",
@@ -24715,7 +24838,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK191",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K11#23, K11#25",
     "course": "Patologi Klinik",
     "topic": "BAB 9 (K11): Pemeriksaan Lab. HIV",
@@ -24739,7 +24865,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK192",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K11#24",
     "course": "Patologi Klinik",
     "topic": "BAB 9 (K11): Pemeriksaan Lab. HIV",
@@ -25027,7 +25156,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK204",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K12#17, K12#26",
     "course": "Patologi Klinik",
     "topic": "BAB 10 (K12): Pemeriksaan Lab. Hepatitis",
@@ -25603,7 +25735,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK228",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K14#7, K14#20, K14#32",
     "course": "Patologi Klinik",
     "topic": "BAB 12 (K14): Pemeriksaan Lab. Gangguan Lemak",
@@ -25819,7 +25954,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK237",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K14#22, K14#30, K14#33",
     "course": "Patologi Klinik",
     "topic": "BAB 12 (K14): Pemeriksaan Lab. Gangguan Lemak",
@@ -26731,7 +26869,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK275",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K16#33",
     "course": "Patologi Klinik",
     "topic": "BAB 14 (K16): Pemeriksaan Enzim pada Faal Hati, Jantung & Pankreas",
@@ -26899,7 +27040,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK282",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K17#8, K17#11, K17#13, K17#18",
     "course": "Patologi Klinik",
     "topic": "BAB 15 (K17): Pemeriksaan Lab. Kelainan Autoimun (Otoimun)",
@@ -27019,7 +27163,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK287",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K17#17",
     "course": "Patologi Klinik",
     "topic": "BAB 15 (K17): Pemeriksaan Lab. Kelainan Autoimun (Otoimun)",
@@ -27043,7 +27190,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK288",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K17#19",
     "course": "Patologi Klinik",
     "topic": "BAB 15 (K17): Pemeriksaan Lab. Kelainan Autoimun (Otoimun)",
@@ -27163,7 +27313,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK293",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K18#5, K18#13, K18#16, K18#17",
     "course": "Patologi Klinik",
     "topic": "BAB 16 (K18): Pemeriksaan Lab. TORCH",
@@ -27235,7 +27388,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK296",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K18#8, K18#10, K18#14, K18#18",
     "course": "Patologi Klinik",
     "topic": "BAB 16 (K18): Pemeriksaan Lab. TORCH",
@@ -27283,7 +27439,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK298",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K18#11, K18#19",
     "course": "Patologi Klinik",
     "topic": "BAB 16 (K18): Pemeriksaan Lab. TORCH",
@@ -27691,7 +27850,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK315",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#2",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -27883,7 +28045,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK323",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#10, K20#51",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -28339,7 +28504,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK342",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#29, K20#48, K20#58, K20#76, K20#96, K20#122",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -28411,7 +28579,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK345",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#32, K20#42, K20#61, K20#75, K20#95, K20#120",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -28435,7 +28606,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK346",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#33, K20#59, K20#77, K20#97, K20#125",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -28459,7 +28633,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK347",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#34, K20#49, K20#60, K20#72, K20#100, K20#118",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -28483,7 +28660,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK348",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#35, K20#62, K20#73, K20#92, K20#124",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -28507,7 +28687,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK349",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#36",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -28651,7 +28834,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK355",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#43, K20#106, K20#123",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -28699,7 +28885,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK357",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#46, K20#71, K20#93, K20#113",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -28723,7 +28912,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK358",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#47, K20#63, K20#74, K20#94, K20#114",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -28819,7 +29011,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK362",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#66, K20#108, K20#115",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -28867,7 +29062,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK364",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#68, K20#127",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -28915,7 +29113,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK366",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#70, K20#90, K20#110",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -28987,7 +29188,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK369",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#80, K20#88, K20#116",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -29131,7 +29335,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK375",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#99, K20#111",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -29179,7 +29386,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK377",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#103, K20#112",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -29227,7 +29437,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK379",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#109",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -29275,7 +29488,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK381",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#119",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -29299,7 +29515,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK382",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K20#121",
     "course": "Patologi Klinik",
     "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
@@ -29419,7 +29638,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK387",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K21#5, K21#27",
     "course": "Patologi Klinik",
     "topic": "BAB 19 (K21): Pemeriksaan Lab. Penanda Tumor",
@@ -29467,7 +29689,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK389",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K21#7, K21#8, K21#20, K21#23, K21#28",
     "course": "Patologi Klinik",
     "topic": "BAB 19 (K21): Pemeriksaan Lab. Penanda Tumor",
@@ -29491,7 +29716,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK390",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K21#9, K21#10, K21#11, K21#15, K21#18, K21#22, K21#26",
     "course": "Patologi Klinik",
     "topic": "BAB 19 (K21): Pemeriksaan Lab. Penanda Tumor",
@@ -29707,7 +29935,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK399",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K22#2, K22#5, K22#7, K22#8, K22#9",
     "course": "Patologi Klinik",
     "topic": "BAB 20 (K22): Pengantar Pemeriksaan Lab. Penyakit Tropik & Infeksi",
@@ -30355,7 +30586,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK426",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K25#12",
     "course": "Patologi Klinik",
     "topic": "BAB 23 (K25): Pemeriksaan Lab. Transudat dan Eksudat",
@@ -30523,7 +30757,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK433",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K25#20",
     "course": "Patologi Klinik",
     "topic": "BAB 23 (K25): Pemeriksaan Lab. Transudat dan Eksudat",
@@ -30859,7 +31096,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK447",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K27#5, K27#16, K27#21",
     "course": "Patologi Klinik",
     "topic": "BAB 25 (K27): Pemeriksaan Lab. Diabetes Mellitus",
@@ -30883,7 +31123,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK448",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K27#6, K27#15, K27#17, K27#20",
     "course": "Patologi Klinik",
     "topic": "BAB 25 (K27): Pemeriksaan Lab. Diabetes Mellitus",
@@ -31003,7 +31246,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK453",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K27#11, K27#14, K27#19, K27#22",
     "course": "Patologi Klinik",
     "topic": "BAB 25 (K27): Pemeriksaan Lab. Diabetes Mellitus",
@@ -31723,7 +31969,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK483",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K28#36",
     "course": "Patologi Klinik",
     "topic": "BAB 26 (K28): Pemeriksaan Serologi Tuberkulosis & Tifoid",
@@ -31747,7 +31996,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK484",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K28#37",
     "course": "Patologi Klinik",
     "topic": "BAB 26 (K28): Pemeriksaan Serologi Tuberkulosis & Tifoid",
@@ -31771,7 +32023,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK485",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K28#38",
     "course": "Patologi Klinik",
     "topic": "BAB 26 (K28): Pemeriksaan Serologi Tuberkulosis & Tifoid",
@@ -31795,7 +32050,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK486",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K28#39",
     "course": "Patologi Klinik",
     "topic": "BAB 26 (K28): Pemeriksaan Serologi Tuberkulosis & Tifoid",
@@ -31891,7 +32149,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK490",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K29#4, K29#11, K29#15, K29#19",
     "course": "Patologi Klinik",
     "topic": "BAB 27 (K29): Pemeriksaan Lab. Gangguan Tiroid",
@@ -31915,7 +32176,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK491",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K29#5, K29#12, K29#16, K29#20",
     "course": "Patologi Klinik",
     "topic": "BAB 27 (K29): Pemeriksaan Lab. Gangguan Tiroid",
@@ -31987,7 +32251,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK494",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K29#9, K29#21",
     "course": "Patologi Klinik",
     "topic": "BAB 27 (K29): Pemeriksaan Lab. Gangguan Tiroid",
@@ -32179,7 +32446,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK502",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K30#10, K30#11, K30#12, K30#13",
     "course": "Patologi Klinik",
     "topic": "BAB 28 (K30): Pemeriksaan Serologi Reumatoid Artritis (CRP, RF, ASO)",
@@ -32371,7 +32641,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK510",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K32#1, K32#2, K32#3, K32#10, K32#12, K32#15",
     "course": "Patologi Klinik",
     "topic": "BAB 30 (K32): Pemeriksaan Serologi Dengue, Malaria & Biomolekuler",
@@ -32491,7 +32764,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK515",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K32#8, K32#9, K32#13, K32#14",
     "course": "Patologi Klinik",
     "topic": "BAB 30 (K32): Pemeriksaan Serologi Dengue, Malaria & Biomolekuler",
@@ -32875,7 +33151,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK531",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K34#15, K34#20",
     "course": "Patologi Klinik",
     "topic": "BAB 32 (K34): Pemeriksaan Serologi Penyakit Kelamin",
@@ -32923,7 +33202,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK533",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K34#19",
     "course": "Patologi Klinik",
     "topic": "BAB 32 (K34): Pemeriksaan Serologi Penyakit Kelamin",
@@ -32995,7 +33277,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK536",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K35#3, K35#9, K35#14, K35#15",
     "course": "Patologi Klinik",
     "topic": "BAB 33 (K35): Aspek Lab COVID-19",
@@ -33067,7 +33352,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK539",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K35#6, K35#8, K35#12, K35#17",
     "course": "Patologi Klinik",
     "topic": "BAB 33 (K35): Aspek Lab COVID-19",
@@ -33091,7 +33379,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK540",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K35#7, K35#11, K35#13, K35#16",
     "course": "Patologi Klinik",
     "topic": "BAB 33 (K35): Aspek Lab COVID-19",
