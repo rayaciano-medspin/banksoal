@@ -1,4 +1,4 @@
-// Database Soal Interaktif — Total: 3746 Soal Unik
+// Database Soal Interaktif — Total: 3753 Soal Unik
 window.QUESTION_BANK = [
   {
     "id": "Q001",
@@ -21010,7 +21010,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK036",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K3-K4#25",
     "course": "Patologi Klinik",
     "topic": "BAB 3 (K3–K4): Pemeriksaan Lab. Keganasan Hematologi",
@@ -22804,7 +22807,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK108",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8#15, K8#16, K8#18, K8#23",
     "course": "Patologi Klinik",
     "topic": "BAB 6 (K8): Pemeriksaan Lab. Gangguan Trombosit & Vaskular",
@@ -22906,7 +22912,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK112",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K8#26",
     "course": "Patologi Klinik",
     "topic": "BAB 6 (K8): Pemeriksaan Lab. Gangguan Trombosit & Vaskular",
@@ -23395,7 +23404,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK132",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K9#23",
     "course": "Patologi Klinik",
     "topic": "BAB 7 (K9): Golongan Darah dan Penentuannya",
@@ -23419,7 +23431,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK133",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K9#24",
     "course": "Patologi Klinik",
     "topic": "BAB 7 (K9): Golongan Darah dan Penentuannya",
@@ -32350,7 +32365,10 @@ window.QUESTION_BANK = [
   },
   {
     "id": "PK498",
-    "set": "Tabulasi",
+    "set": [
+      "Tabulasi",
+      "UAB 1 Neuron"
+    ],
     "sourceRef": "K30#1, K30#2, K30#7, K30#9",
     "course": "Patologi Klinik",
     "topic": "BAB 28 (K30): Pemeriksaan Serologi Reumatoid Artritis (CRP, RF, ASO)",
@@ -91819,5 +91837,187 @@ window.QUESTION_BANK = [
       "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed."
     },
     "id": "Q3746"
+  },
+  {
+    "id": "PK541",
+    "set": [
+      "UAB 1 Neuron"
+    ],
+    "sourceRef": "UAB 1 Neuron #6",
+    "course": "Patologi Klinik",
+    "topic": "BAB 26 (K28): Pemeriksaan Serologi Tuberkulosis & Tifoid",
+    "subtopic": null,
+    "question": "Cara kerja LAM TB",
+    "options": [
+      "A. Deteksi Ab",
+      "B. Deteksi Ag",
+      "C. Deteksi metabolit mikroorganisme",
+      "D. Deteksi penanda radang",
+      "E. Deteksi DNA bakteri"
+    ],
+    "answer": 1,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "B — Deteksi Ag",
+      "mekanisme": "Lipoarabinomannan (LAM) adalah komponen glikolipid antigenik pada dinding sel Mycobacterium tuberculosis. Pemeriksaan LF-LAM (Lateral Flow LAM) pada sampel urin bekerja dengan mendeteksi antigen (Ag) LAM yang dilepaskan oleh bakteri TB.",
+      "eliminasi": "• A: SALAH - LAM TB bukan mendeteksi antibodi (Ab).\n• B: BENAR - LAM adalah antigen dinding sel M. tuberculosis yang dideteksi langsung.\n• C: SALAH - LAM merupakan komponen struktural dinding sel (antigen), bukan metabolit.\n• D: SALAH - Bukan penanda inflamasi non-spesifik.\n• E: SALAH - Deteksi DNA bakteri dilakukan dengan PCR/TCM, bukan LAM TB.",
+      "rujukan": "PPT Bab 27-33 (Pem Serologi TBC Tifoid + Penyakit Kelamin)"
+    }
+  },
+  {
+    "id": "PK542",
+    "set": [
+      "UAB 1 Neuron"
+    ],
+    "sourceRef": "UAB 1 Neuron #42",
+    "course": "Patologi Klinik",
+    "topic": "BAB 4: Hemopoiesis dan Pemeriksaan Darah Tepi Rutin",
+    "subtopic": null,
+    "question": "Apa Pewarnaan Retikulosit ?",
+    "options": [
+      "A. Methilyn Blue New",
+      "B. Brilliant cressyl blue",
+      "C. Giemsa",
+      "D. Wright",
+      "E. Hematoxylin-Eosin"
+    ],
+    "answer": 1,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "B — Brilliant cressyl blue",
+      "mekanisme": "Retikulosit adalah eritrosit muda yang masih mengandung sisa RNA ribosom. Untuk melihatnya diperlukan pewarnaan supravital (pada sel hidup) seperti Brilliant Cresyl Blue (BCB) atau New Methylene Blue yang mempresipitasi RNA menjadi filamen/granula biru tua.",
+      "eliminasi": "• A: SALAH - Penulisan tidak tepat (seharusnya New Methylene Blue).\n• B: BENAR - Brilliant Cresyl Blue adalah pewarnaan supravital klasik untuk retikulosit.\n• C: SALAH - Giemsa adalah pewarnaan rutin sediaan apus darah tepi yang sudah difiksasi.\n• D: SALAH - Wright adalah pewarnaan rutin apus darah tepi, bukan pewarnaan supravital retikulosit.\n• E: SALAH - Hematoxylin-Eosin digunakan untuk jaringan histopatologi.",
+      "rujukan": "PPT Bab 4 (Homopoiesis dan Pemeriksaan Darah Tepi Rutin)"
+    }
+  },
+  {
+    "id": "PK543",
+    "set": [
+      "UAB 1 Neuron"
+    ],
+    "sourceRef": "UAB 1 Neuron #56",
+    "course": "Patologi Klinik",
+    "topic": "BAB 19: Urinalisis",
+    "subtopic": null,
+    "question": "kl urin ditinggal, apa yg tenggelam kecuali?",
+    "options": [
+      "A. ph",
+      "B. lupa",
+      "C. rbc",
+      "D. cast",
+      "E. glucose"
+    ],
+    "answer": 0,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "A — ph",
+      "mekanisme": "Jika sampel urin didiamkan terlalu lama, elemen-elemen seluler dan sedimen seperti eritrosit (RBC), leukosit, dan silinder (cast) akan mengendap/tenggelam ke dasar wadah serta dapat mengalami lisis. Sementara itu, pH adalah parameter derajat keasaman (bukan partikel sedimen) sehingga tidak tenggelam.",
+      "eliminasi": "• A: BENAR - pH merupakan sifat kimia urin, bukan partikel sedimen yang mengendap.\n• B: SALAH - Opsi tidak lengkap pada soal asli.\n• C: SALAH - RBC (eritrosit) adalah elemen sedimen yang akan mengendap.\n• D: SALAH - Cast (silinder) adalah elemen sedimen yang akan mengendap.\n• E: SALAH - Glukosa juga zat terlarut (bukan sedimen), namun pH adalah jawaban utama yang paling tepat.",
+      "rujukan": "PPT Bab 19 (Urinalisis)"
+    }
+  },
+  {
+    "id": "PK544",
+    "set": [
+      "UAB 1 Neuron"
+    ],
+    "sourceRef": "UAB 1 Neuron #71",
+    "course": "Patologi Klinik",
+    "topic": "BAB 24: Pemeriksaan Lab Transudat & Eksudat",
+    "subtopic": null,
+    "question": "Bentuk dari transudat?",
+    "options": [
+      "A. Purulent",
+      "B. Berawan",
+      "C. Putih jernih",
+      "D. Tenggelam",
+      "E. Kemerahan keruh"
+    ],
+    "answer": 2,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "C — Putih jernih",
+      "mekanisme": "Transudat terbentuk akibat gangguan keseimbangan tekanan hidrostatik dan onkotik (non-inflamasi), sehingga mengandung sedikit protein dan sel. Secara makroskopis, transudat tampak jernih (putih/kuning pucat jernih) dan tidak membeku.",
+      "eliminasi": "• A: SALAH - Purulen adalah ciri khas eksudat akibat infeksi bakteri.\n• B: SALAH - Berawan/keruh adalah ciri eksudat karena tingginya sel dan protein.\n• C: BENAR - Transudat berwarna putih/kuning pucat dan jernih.\n• D: SALAH - Tidak relevan dengan karakteristik makroskopis transudat.\n• E: SALAH - Kemerahan keruh biasanya menandakan eksudat hemoragik.",
+      "rujukan": "PPT Bab 24 (Pem Lab Transudat Eksudat)"
+    }
+  },
+  {
+    "id": "PK545",
+    "set": [
+      "UAB 1 Neuron"
+    ],
+    "sourceRef": "UAB 1 Neuron #74",
+    "course": "Patologi Klinik",
+    "topic": "BAB 19: Pemeriksaan Lab Gangguan Ginjal",
+    "subtopic": null,
+    "question": "Bahan eksogen laju GFR yang ideal",
+    "options": [
+      "A. inulin",
+      "B. creatinin",
+      "C. Cytacin c",
+      "D. Ureum",
+      "E. Albumin"
+    ],
+    "answer": 0,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "A — inulin",
+      "mekanisme": "Inulin merupakan bahan eksogen baku emas (gold standard) untuk mengukur laju filtrasi glomerulus (GFR) karena difiltrasi bebas di glomerulus, tidak direabsorpsi, tidak disekresi, dan tidak dimetabolisme oleh tubulus ginjal.",
+      "eliminasi": "• A: BENAR - Inulin adalah bahan eksogen ideal untuk pengukuran GFR.\n• B: SALAH - Kreatinin adalah penanda endogen (dan sedikit disekresi di tubulus).\n• C: SALAH - Cystatin C adalah penanda endogen, bukan bahan eksogen.\n• D: SALAH - Ureum adalah penanda endogen yang dipengaruhi diet dan reabsorpsi tubulus.\n• E: SALAH - Albumin tidak difiltrasi bebas di glomerulus normal.",
+      "rujukan": "PPT Bab 19 (Pem Lab Gangguan Ginjal)"
+    }
+  },
+  {
+    "id": "PK546",
+    "set": [
+      "UAB 1 Neuron"
+    ],
+    "sourceRef": "UAB 1 Neuron #96",
+    "course": "Patologi Klinik",
+    "topic": "BAB 26 (K28): Pemeriksaan Serologi Tuberkulosis & Tifoid",
+    "subtopic": null,
+    "question": "… Salmonella… Dilakukan swab dubur secara rutin dalam",
+    "options": [
+      "A. Mahasiswa sebelum bertugas ke rumah sakit",
+      "B. Pasangan yang hendak menikah",
+      "C. Pasien demam tinggi tifoid untuk kultur feses …",
+      "D. Skrining rutin donor darah",
+      "E. Pemeriksaan pasien infeksi saluran kemih"
+    ],
+    "answer": 2,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "C — Pasien demam tinggi tifoid untuk kultur feses …",
+      "mekanisme": "Swab dubur (rectal swab) digunakan sebagai alternatif pengambilan sampel untuk kultur feses dalam mendeteksi Salmonella typhi pada pasien yang dicurigai demam tifoid (terutama bila sampel feses langsung sulit diperoleh).",
+      "eliminasi": "• A: SALAH - Bukan prosedur rutin skrining mahasiswa.\n• B: SALAH - Bukan bagian dari skrining pranikah.\n• C: BENAR - Swab dubur dilakukan pada pasien demam tifoid untuk keperluan kultur feses/isolasi Salmonella.\n• D: SALAH - Skrining donor darah menggunakan uji serologi/NAT darah, bukan swab dubur.\n• E: SALAH - Infeksi saluran kemih diperiksa menggunakan kultur urin.",
+      "rujukan": "PPT Bab 27-33 (Pem Serologi TBC Tifoid + Penyakit Kelamin)"
+    }
+  },
+  {
+    "id": "PK547",
+    "set": [
+      "UAB 1 Neuron"
+    ],
+    "sourceRef": "UAB 1 Neuron #98",
+    "course": "Patologi Klinik",
+    "topic": "BAB 8: Penentuan Golongan Darah",
+    "subtopic": null,
+    "question": "Kenapa harus ada golongan A1 dan A2?",
+    "options": [
+      "A. Menentukan rhesus positif atau negatif",
+      "B. Meningkatkan sensitivitas",
+      "C. Menghindari reaksi dengan antibodi A1",
+      "D. Mendeteksi antigen D",
+      "E. Semua benar"
+    ],
+    "answer": 2,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "C — Menghindari reaksi dengan antibodi A1",
+      "mekanisme": "Subgrup A terutama terdiri dari A1 (~80%) dan A2 (~20%). Individu dengan golongan darah A2 atau A2B dapat membentuk antibodi anti-A1 yang bereaksi dengan eritrosit A1. Oleh karena itu, pembedaan A1 dan A2 penting untuk menghindari reaksi inkompatibilitas dengan antibodi anti-A1 saat reverse grouping maupun crossmatch.",
+      "eliminasi": "• A: SALAH - Penentuan Rhesus berkaitan dengan antigen D, bukan subgrup A1/A2.\n• B: SALAH - Bukan tujuan utama penggolongan subgrup A1/A2.\n• C: BENAR - Untuk menghindari reaksi dengan antibodi anti-A1.\n• D: SALAH - Antigen D berkaitan dengan sistem Rhesus, bukan subgrup ABO.\n• E: SALAH - Karena opsi lain tidak tepat.",
+      "rujukan": "PPT Bab 8 (Penentuan Golongan Darah)"
+    }
   }
 ];
