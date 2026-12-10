@@ -50022,7 +50022,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #1",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.1 Skrining Penyakit dan Uji Validitas Instrumen Diagnostik",
     "question": "Dalam suatu penelitian perlu dipilih suatu tes yang benar-benar valid. Kemampuan tes untuk menunjukkan individu mana yang menderita sakit dari seluruh populasi yang benar-benar sakit disebut sebagai:",
     "options": [
       "A. Positive predictive value",
@@ -50046,7 +50045,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #2",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.1 Skrining Penyakit dan Uji Validitas Instrumen Diagnostik",
     "question": "Suatu penelitian selalu dilakukan uji untuk alat ukurnya. Tes alat ukur salah satu caranya adalah dinyatakan spesifik (tidak sakit sama sekali). Cara penghitungan spesifisitas adalah:",
     "options": [
       "A. d / (b + d)",
@@ -50070,7 +50068,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #3",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.1 Skrining Penyakit dan Uji Validitas Instrumen Diagnostik",
     "question": "Validitas/akurasi suatu alat ukur dapat dievaluasi dengan mengukur Area Under the Receiver Operating Characteristic Curve (ROC). Besarnya nilai ROC dinyatakan sebagai kategori \"Good\" jika nilainya sebesar:",
     "options": [
       "A. 70–80%",
@@ -50094,7 +50091,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #4",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.1 Skrining Penyakit dan Uji Validitas Instrumen Diagnostik",
     "question": "Suatu penelitian dilakukan untuk tes diagnostik. Tes diagnostik adalah suatu cara untuk menentukan apakah seseorang yang:",
     "options": [
       "A. Menderita penyakit atau tidak, berdasarkan adanya tanda dan gejala pada orang tersebut",
@@ -50118,7 +50114,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #5",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.1 Skrining Penyakit dan Uji Validitas Instrumen Diagnostik",
     "question": "Pada pelaksanaan suatu tes skrining, tes tersebut dinyatakan baik jika memenuhi syarat:",
     "options": [
       "A. Mudah dilakukan, murah, valid",
@@ -50142,7 +50137,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #6",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.1 Skrining Penyakit dan Uji Validitas Instrumen Diagnostik",
     "question": "Hasil tes sebagai berikut: sensitivitas 80%, spesifisitas 90%, PPV 60%, NPV 95%. Berapa probabilitas pasien menerima hasil positif jika ia terkena penyakit tersebut?",
     "options": [
       "A. 90%",
@@ -50166,7 +50160,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #7",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.1 Skrining Penyakit dan Uji Validitas Instrumen Diagnostik",
     "question": "Hasil tes sebagai berikut: sensitivitas 80%, spesifisitas 90%, PPV 60%, NPV 95%. Berapa probabilitas hasil tes negatif pada orang yang tidak terkena penyakit (dan probabilitas tidak terkena penyakit bila hasil negatif)?",
     "options": [
       "A. 95%",
@@ -50190,7 +50183,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #8",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.1 Skrining Penyakit dan Uji Validitas Instrumen Diagnostik",
     "question": "Tes skrining PSA dilakukan untuk kanker prostat. Dari 100 pria terbukti positif (kanker), 90 memiliki PSA positif. Dari 100 pria terbukti negatif, 15 memiliki PSA positif. Rasio kemungkinan positif (Likelihood Ratio Positive / LR+) yang terkait dengan PSA positif adalah:",
     "options": [
       "A. 15",
@@ -50214,7 +50206,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #9",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.1 Skrining Penyakit dan Uji Validitas Instrumen Diagnostik",
     "question": "Kim So Hyun akan melakukan tes COVID-19, terdapat 5 jenis tes. Manakah yang paling baik digunakan untuk keperluan skrining?",
     "options": [
       "A. Tes dengan sensitivitas 99%, spesifisitas 45%",
@@ -50238,7 +50229,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #10",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.1 Skrining Penyakit dan Uji Validitas Instrumen Diagnostik",
     "question": "Uji skrining dilakukan pada 10.000 pria, di mana 200 pria dinyatakan positif benar (TP) dan 80 pria dinyatakan positif palsu (FP) dibandingkan baku emas. Prevalensi kondisi ini adalah 5%. Berapa Nilai Prediksi Negatif (NPV) dari tes ini?",
     "options": [
       "A. 80 / 9.500",
@@ -50262,7 +50252,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #11",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.1 Skrining Penyakit dan Uji Validitas Instrumen Diagnostik",
     "question": "Berdasarkan data populasi 10.000 orang, positif benar 200, positif palsu 80, dan prevalensi 5%, pernyataan manakah yang benar mengenai spesifisitas alat ini?",
     "options": [
       "A. Alat ini sangat baik dalam mendeteksi positif palsu",
@@ -50286,7 +50275,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #12",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.1 Skrining Penyakit dan Uji Validitas Instrumen Diagnostik",
     "question": "Pada kasus suatu penyakit, didapatkan sensitivitas 64% dan spesifisitas 100%. Jika prevalensi naik menjadi 50%, bagaimana kondisi yang tepat?",
     "options": [
       "A. Sensitivitas naik",
@@ -50310,7 +50298,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #13",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.1 Skrining Penyakit dan Uji Validitas Instrumen Diagnostik",
     "question": "Suatu tes memiliki sensitivitas 64% dan spesifisitas 100%. Jika prevalensi penyakit di populasi naik hingga 50%, apa yang akan terjadi pada sensitivitas dan spesifisitas?",
     "options": [
       "A. Sensitivitas naik",
@@ -50334,7 +50321,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #14",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.1 Skrining Penyakit dan Uji Validitas Instrumen Diagnostik",
     "question": "Hasil tes manakah yang paling membahayakan terhadap penyebaran penyakit menular (misalnya menularkan virus ke keluarga)?",
     "options": [
       "A. Negatif palsu (False negative)",
@@ -50358,7 +50344,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #15",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.1 Skrining Penyakit dan Uji Validitas Instrumen Diagnostik",
     "question": "Tidak semua tes diagnostik akurat, dibutuhkan tenaga dokter untuk menginterpretasikan hasilnya. Pernyataan yang tepat mengenai nilai uji diagnostik adalah:",
     "options": [
       "A. Semakin tinggi sensitivitas semakin mudah terjadi positif palsu yang tidak terkendali",
@@ -50382,7 +50367,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #16",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Faktor yang paling dominan yang dapat mempengaruhi status kesehatan seseorang menurut teori H.L. Blum adalah:",
     "options": [
       "A. Lingkungan",
@@ -50406,7 +50390,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #17",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Pada fase subklinis, tindakan apa yang bisa dilakukan oleh tenaga kesehatan untuk mencegah progresivitas penyakit?",
     "options": [
       "A. Rehabilitasi",
@@ -50430,7 +50413,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #18",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Pada periode pre-patogenesis dari penyakit kanker, proses yang terjadi adalah:",
     "options": [
       "A. Kerusakan parenkim paru akibat asap rokok",
@@ -50454,7 +50436,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #19",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Model yang menjelaskan kejadian penyakit karena faktor genetik, perilaku, pelayanan kesehatan, dan lingkungan adalah:",
     "options": [
       "A. Model Segitiga",
@@ -50478,7 +50459,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #20",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Faktor yang berhubungan dengan meningkatnya probabilitas terjadinya penyakit sebelum fase irreversible disebut:",
     "options": [
       "A. Faktor prognostik",
@@ -50502,7 +50482,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #21",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Keseimbangan dinamis antara manusia dengan lingkungannya merupakan definisi sehat menurut:",
     "options": [
       "A. Konsep ekologi",
@@ -50526,7 +50505,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #22",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Dalam hubungan Host–Agent pada fase kolonisasi terjadi hal-hal berikut:",
     "options": [
       "A. Sudah terjadi perubahan jaringan tubuh",
@@ -50550,7 +50528,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #23",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Peran sosial yang dijalankan atau dialami oleh orang yang menderita suatu penyakit dinamakan:",
     "options": [
       "A. Disease",
@@ -50574,7 +50551,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #24",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "ICD-10 (International Classification of Diseases 10th Revision) edisi terbaru memuat sebanyak:",
     "options": [
       "A. 21 Bab",
@@ -50598,7 +50574,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #25",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Pengkodean jenis penyakit untuk pengelompokan penyakit yang dipakai dalam ICD-10 adalah sistem:",
     "options": [
       "A. Alpha-Numerik",
@@ -50622,7 +50597,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #26",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Dalam membuat rancangan studi eksperimental tentang efek paparan bahan toksik, kita perlu memahami kurva dose-response relationship. Dosis A (titik ambang sebelum timbul efek merugikan) adalah:",
     "options": [
       "A. No Observable Adverse Effect Level (NOAEL)",
@@ -50646,7 +50620,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #27",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Beban ekonomi (kemiskinan absolut) yang berdampak pada kondisi atau derajat kesehatan disebut sebagai:",
     "options": [
       "A. Discomfort",
@@ -50670,7 +50643,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #28",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Keadaan subklinik pada periode patogenesis dari riwayat alamiah penyakit menurut Leavell dan Clark sesuai dengan fase ... pada diagram Venn:",
     "options": [
       "A. Overt",
@@ -50694,7 +50666,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #29",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Terjadinya penyakit di bawah ini yang TIDAK ada peran faktor \"kebiasaan\" (perilaku/gaya hidup) adalah:",
     "options": [
       "A. Kanker serviks",
@@ -50718,7 +50689,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #30",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Faktor yang punya peran etiologis dalam mempercepat terdeteksinya (perkembangan) penyakit disebut:",
     "options": [
       "A. Faktor protektif",
@@ -50742,7 +50712,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #31",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Faktor yang berhubungan dengan berkurangnya risiko untuk terjadinya penyakit, misalnya vaksin, kolesterol HDL, dan penggunaan kondom disebut:",
     "options": [
       "A. Paparan",
@@ -50766,7 +50735,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #32",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Work therapy (terapi kerja) pada penderita gangguan jiwa termasuk pada tahap pencegahan:",
     "options": [
       "A. Disability limitation",
@@ -50790,7 +50758,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #33",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Kegiatan \"Pap Smear\" termasuk dalam usaha pencegahan:",
     "options": [
       "A. Rehabilitation",
@@ -50814,7 +50781,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #34",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Intervensi yang meliputi pengobatan, rehabilitasi, dan pembatasan kecacatan dengan tujuan mencegah kematian dini, mengurangi sekuele dan disfungsi sisa, mencegah serangan ulang, serta meringankan akibat penyakit adalah:",
     "options": [
       "A. Pencegahan primer",
@@ -50838,7 +50804,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #35",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Waktu antara kemungkinan terdeteksi secara awal lewat skrining dan deteksi kemudian setelah munculnya tanda dan gejala disebut Detectable Pre-Clinical Phase (DPCP). Jika sebuah penyakit dapat diketahui pada masa DPCP maka:",
     "options": [
       "A. Pengobatan dapat dilakukan lebih awal",
@@ -50862,7 +50827,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #36",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Kedekatan (proximity) individu dengan suatu determinan penyakit sehingga individu dapat berisiko mengalami penyakit, yang merupakan prasyarat bagi determinan untuk mulai menyebabkan penyakit disebut:",
     "options": [
       "A. Faktor risiko",
@@ -50886,7 +50850,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #37",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Spektrum klinis dari penyakit Campak (Measles), mayoritas penderita yang terinfeksi berada pada kondisi:",
     "options": [
       "A. Fatal",
@@ -50910,7 +50873,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #38",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Integrasi yang dimulai dengan berkumpulnya tenaga kesehatan (dokter, dokter hewan, sarjana kesehatan masyarakat) dan ahli lingkungan di dunia untuk bersama memikirkan solusi munculnya pandemi penyakit zoonosis disebut konsep:",
     "options": [
       "A. Satu Kesehatan (One Health)",
@@ -50934,7 +50896,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #39",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "Aji mengalami stroke dan tidak bisa berbicara lancar lagi selama beberapa tahun. Ia rutin melakukan kontrol dan pemeriksaan tekanan darah. Pencegahan apa yang sesuai dan pada stase apa Aji berada saat ini?",
     "options": [
       "A. Pencegahan primordial; stase pre-patogenesis",
@@ -50958,7 +50919,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #40",
     "course": "IKM-KP1",
     "topic": "TOPIK 1: DASAR ILMU KESEHATAN MASYARAKAT (IKM)",
-    "subtopic": "1.2 Riwayat Alamiah Penyakit, Tingkat Pencegahan, Klasifikasi & Kausalitas",
     "question": "(Latihan Kuliah) Seorang ibu membawa bayinya untuk mendapatkan imunisasi Polio. Termasuk jenis pencegahan apakah imunisasi Polio tersebut, dan tahap riwayat alamiah penyakit manakah yang dicegah?",
     "options": [
       "A. Pencegahan primordial; tahap sebelum faktor risiko muncul",
@@ -50982,7 +50942,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #41",
     "course": "IKM-KP1",
     "topic": "TOPIK 2: EPIDEMIOLOGI",
-    "subtopic": "2.1 Host–Agent–Environment dan Konsep Terjadinya Penyakit",
     "question": "Salah satu sifat agent yang berhubungan dengan Host pada penyakit infeksi adalah Virulensi, yaitu:",
     "options": [
       "A. Kemampuan agent untuk berkembang biak",
@@ -51006,7 +50965,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #42",
     "course": "IKM-KP1",
     "topic": "TOPIK 2: EPIDEMIOLOGI",
-    "subtopic": "2.1 Host–Agent–Environment dan Konsep Terjadinya Penyakit",
     "question": "Salah satu sifat agent yang berhubungan dengan Host pada penyakit infeksi adalah Patogenisitas (Pathogenicity), yaitu:",
     "options": [
       "A. Kemampuan agent untuk menimbulkan penyakit yang berat atau fatal",
@@ -51030,7 +50988,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #43",
     "course": "IKM-KP1",
     "topic": "TOPIK 2: EPIDEMIOLOGI",
-    "subtopic": "2.1 Host–Agent–Environment dan Konsep Terjadinya Penyakit",
     "question": "Secondary attack rate (SAR) mengukur angka kesakitan yang:",
     "options": [
       "A. Tertular dibanding dengan populasi at risk secara umum",
@@ -51054,7 +51011,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #44",
     "course": "IKM-KP1",
     "topic": "TOPIK 2: EPIDEMIOLOGI",
-    "subtopic": "2.1 Host–Agent–Environment dan Konsep Terjadinya Penyakit",
     "question": "Epidemiologi dengan paradigma yang mempelajari hubungan paparan–penyakit tanpa perlu mengetahui patogenesis pada level molekul, sel, dan sistem tubuh (banyak mempelajari faktor risiko individu seperti gaya hidup dengan penyakit kardiovaskuler, kanker, dan DM) disebut:",
     "options": [
       "A. Eco-epidemiology",
@@ -51078,7 +51034,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #45",
     "course": "IKM-KP1",
     "topic": "TOPIK 2: EPIDEMIOLOGI",
-    "subtopic": "2.1 Host–Agent–Environment dan Konsep Terjadinya Penyakit",
     "question": "Faktor di bawah ini yang TIDAK berpengaruh pada perhitungan secondary attack rate (SAR) adalah:",
     "options": [
       "A. Jumlah kontak yang masih sehat (rentan)",
@@ -51102,7 +51057,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #46",
     "course": "IKM-KP1",
     "topic": "TOPIK 2: EPIDEMIOLOGI",
-    "subtopic": "2.1 Host–Agent–Environment dan Konsep Terjadinya Penyakit",
     "question": "Hal yang dapat dipelajari dari ekologi (Ecology) pada kasus malaria adalah:",
     "options": [
       "A. Transmisi malaria tidak akan terjadi pada area high altitude (dataran tinggi yang dingin)",
@@ -51126,7 +51080,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #47",
     "course": "IKM-KP1",
     "topic": "TOPIK 2: EPIDEMIOLOGI",
-    "subtopic": "2.1 Host–Agent–Environment dan Konsep Terjadinya Penyakit",
     "question": "Pada kasus outbreak penyakit kolera, terjadi perubahan fisiko-kimia di sungai/danau akibat perubahan musim/cuaca dan menstimulasi bakteri menjadi patogen. Hal yang dapat menjelaskan fenomena tersebut adalah:",
     "options": [
       "A. Kesadahan sungai berubah",
@@ -51150,7 +51103,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #48",
     "course": "IKM-KP1",
     "topic": "TOPIK 2: EPIDEMIOLOGI",
-    "subtopic": "2.2 Ukuran Morbiditas dan Mortalitas",
     "question": "Derajat keganasan atau kegawatan suatu penyakit dapat dilihat dari besarnya angka:",
     "options": [
       "A. Attack rate",
@@ -51174,7 +51126,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #49",
     "course": "IKM-KP1",
     "topic": "TOPIK 2: EPIDEMIOLOGI",
-    "subtopic": "2.2 Ukuran Morbiditas dan Mortalitas",
     "question": "Case fatality rate (CFR) suatu kejadian penyakit yang tinggi menunjukkan adanya:",
     "options": [
       "A. Prevalensi penyakit yang tinggi",
@@ -51198,7 +51149,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #50",
     "course": "IKM-KP1",
     "topic": "TOPIK 2: EPIDEMIOLOGI",
-    "subtopic": "2.2 Ukuran Morbiditas dan Mortalitas",
     "question": "(Soal Kasus Kuliah) Di sebuah pesantren terdapat populasi sebanyak 1.000 orang, dengan 160 orang tidak rentan, 500 orang mengalami infeksi tanpa gejala nyata, 95 kasus ringan, 20 kasus berat, dan 5 kasus fatal. Berapakah angka fatalitas kasus (Case Fatality Rate / CFR) penyakit tersebut?",
     "options": [
       "A. 0,50%",
@@ -51222,7 +51172,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #51",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.1 Konsep dan Sumber Data Kependudukan",
     "question": "Sumber data primer dari angka kesakitan didapatkan dari:",
     "options": [
       "A. World Health Organization",
@@ -51246,7 +51195,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #52",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.1 Konsep dan Sumber Data Kependudukan",
     "question": "Istilah demografi pertama kali dikemukakan oleh:",
     "options": [
       "A. Achille Guillard",
@@ -51270,7 +51218,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #53",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.1 Konsep dan Sumber Data Kependudukan",
     "question": "Kegunaan mempelajari demografi adalah sebagai berikut, KECUALI:",
     "options": [
       "A. Meramalkan pertumbuhan penduduk",
@@ -51294,7 +51241,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #54",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.1 Konsep dan Sumber Data Kependudukan",
     "question": "Berikut ini adalah keuntungan dari survei dibandingkan sensus, KECUALI:",
     "options": [
       "A. Materi yang dikumpulkan dapat berganti-ganti topik sesuai kebutuhan",
@@ -51318,7 +51264,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #55",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.1 Konsep dan Sumber Data Kependudukan",
     "question": "Berikut ini merupakan peristiwa yang merupakan komponen demografi, KECUALI:",
     "options": [
       "A. Kematian (Mortalitas)",
@@ -51342,7 +51287,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #56",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.1 Konsep dan Sumber Data Kependudukan",
     "question": "Definisi dari net migration (migrasi neto) adalah:",
     "options": [
       "A. Selisih antara imigrasi (migrasi masuk) dan emigrasi (migrasi keluar)",
@@ -51366,7 +51310,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #57",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.2 Struktur, Komposisi, dan Migrasi Penduduk",
     "question": "Umur yang membagi penduduk dalam dua bagian yang sama besar (50% di bawahnya dan 50% di atasnya) disebut:",
     "options": [
       "A. Umur Median",
@@ -51390,7 +51333,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #58",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.2 Struktur, Komposisi, dan Migrasi Penduduk",
     "question": "Komposisi penduduk menurut umur dan jenis kelamin digambarkan secara grafis dalam bentuk:",
     "options": [
       "A. Piramida penduduk",
@@ -51414,7 +51356,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #59",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.2 Struktur, Komposisi, dan Migrasi Penduduk",
     "question": "Bila jumlah penduduk umur muda besar dan angka kelahiran tinggi maka bentuk piramida penduduknya adalah:",
     "options": [
       "A. Stasioner",
@@ -51438,7 +51379,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #60",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.2 Struktur, Komposisi, dan Migrasi Penduduk",
     "question": "Batasan usia reproduksi wanita (Wanita Usia Subur / WUS) dalam demografi adalah:",
     "options": [
       "A. 10–50 tahun",
@@ -51462,7 +51402,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #61",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.2 Struktur, Komposisi, dan Migrasi Penduduk",
     "question": "Masalah kependudukan yang dihadapi Indonesia adalah di bawah ini, KECUALI:",
     "options": [
       "A. Susunan umur penduduk tidak seimbang",
@@ -51486,7 +51425,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #62",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.2 Struktur, Komposisi, dan Migrasi Penduduk",
     "question": "Informasi yang dapat diperoleh dari piramida penduduk Indonesia pada masa bonus demografi adalah:",
     "options": [
       "A. Jumlah balita lebih banyak dari usia kerja",
@@ -51510,7 +51448,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #63",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.2 Struktur, Komposisi, dan Migrasi Penduduk",
     "question": "Permasalahan kesehatan yang paling berkaitan erat dengan tingginya mobilitas penduduk adalah:",
     "options": [
       "A. Penambahan penyakit infeksi (dan penyebaran lintas wilayah)",
@@ -51534,7 +51471,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #64",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.2 Struktur, Komposisi, dan Migrasi Penduduk",
     "question": "Permasalahan kesehatan yang berkaitan dengan pertumbuhan penduduk yang cepat (kepadatan hunian dan sanitasi buruk) adalah:",
     "options": [
       "A. Penambahan penyakit infeksi",
@@ -51558,7 +51494,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #65",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.2 Struktur, Komposisi, dan Migrasi Penduduk",
     "question": "Permasalahan kesehatan yang berkaitan dengan perubahan gaya hidup sedentary life (kurang aktivitas fisik) adalah:",
     "options": [
       "A. Penambahan penyakit infeksi",
@@ -51582,7 +51517,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #66",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.2 Struktur, Komposisi, dan Migrasi Penduduk",
     "question": "Berikut ini yang relevan dengan kondisi bonus demografi Indonesia, KECUALI:",
     "options": [
       "A. Proporsi balita menurun",
@@ -51606,7 +51540,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #67",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.2 Struktur, Komposisi, dan Migrasi Penduduk",
     "question": "Negara yang dianggap telah memasuki kategori populasi super-aged (proporsi penduduk usia ≥65 tahun melebihi 20%) adalah:",
     "options": [
       "A. India",
@@ -51630,7 +51563,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #68",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.2 Struktur, Komposisi, dan Migrasi Penduduk",
     "question": "Arti dari \"rasio ketergantungan umur\" (Age Dependency Ratio) adalah:",
     "options": [
       "A. Rasio lansia terhadap usia muda",
@@ -51654,7 +51586,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #69",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.2 Struktur, Komposisi, dan Migrasi Penduduk",
     "question": "Berdasarkan tren peningkatan usia harapan hidup dan penurunan angka kelahiran di Indonesia, populasi Indonesia saat ini bergerak menuju kondisi:",
     "options": [
       "A. Median age tetap",
@@ -51678,7 +51609,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #70",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.2 Struktur, Komposisi, dan Migrasi Penduduk",
     "question": "Fenomena demografi yang ditandai dengan perubahan angka kematian dan angka kelahiran dari tingkat tinggi menuju tingkat rendah dari waktu ke waktu disebut:",
     "options": [
       "A. Transisi demografi",
@@ -51702,7 +51632,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #71",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.3 Pertumbuhan dan Dinamika Penduduk",
     "question": "Laju pertumbuhan penduduk dunia pada periode tahun 1650–1800 adalah sebesar:",
     "options": [
       "A. 0,2%",
@@ -51726,7 +51655,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #72",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.3 Pertumbuhan dan Dinamika Penduduk",
     "question": "Pertumbuhan penduduk yang mulai melambat (masih positif namun lajunya menurun karena kelahiran mulai turun sementara kematian sudah rendah) terjadi pada transisi demografi fase:",
     "options": [
       "A. Akhir transisi",
@@ -51750,7 +51678,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #73",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.3 Pertumbuhan dan Dinamika Penduduk",
     "question": "Penduduk dunia pada tahun 1800 (sekitar 1 miliar jiwa) menjadi 2 kali lipat (2 miliar jiwa pada tahun 1930) selama ... tahun:",
     "options": [
       "A. 30",
@@ -51774,7 +51701,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #74",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.3 Pertumbuhan dan Dinamika Penduduk",
     "question": "Metode menghitung pertumbuhan penduduk yang mempunyai asumsi \"Jumlah penduduk tiap tahun akan bertambah sesuai dengan angka pertumbuhan yang konstan\" adalah metode:",
     "options": [
       "A. Logistik",
@@ -51798,7 +51724,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #75",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.3 Pertumbuhan dan Dinamika Penduduk",
     "question": "Pada model pertumbuhan penduduk, jika terjadi positive reproductive change (kelahiran > kematian) dan net out-migration (migrasi keluar > migrasi masuk) maka jumlah penduduk akan:",
     "options": [
       "A. Naik atau turun",
@@ -51822,7 +51747,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #76",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.3 Pertumbuhan dan Dinamika Penduduk",
     "question": "Bila GRR (Gross Reproduction Rate) = 1, artinya:",
     "options": [
       "A. Pertambahan penduduk meningkat",
@@ -51846,7 +51770,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #77",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.3 Pertumbuhan dan Dinamika Penduduk",
     "question": "Contoh pembatasan pertumbuhan penduduk dengan cara positive check menurut teori Thomas Robert Malthus adalah:",
     "options": [
       "A. Pengekangan nafsu seksual",
@@ -51870,7 +51793,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #78",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.3 Pertumbuhan dan Dinamika Penduduk",
     "question": "Kebijakan kependudukan yang dijalankan di Indonesia antara lain sebagai berikut, KECUALI:",
     "options": [
       "A. Perkembangan dan penyebaran angkatan kerja",
@@ -51894,7 +51816,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #79",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.3 Pertumbuhan dan Dinamika Penduduk",
     "question": "Yang dimaksud dengan doubling time (waktu penggandaan) sebagai istilah demografi adalah:",
     "options": [
       "A. Waktu yang diperlukan untuk menggandakan laju pertumbuhan populasi",
@@ -51918,7 +51839,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #80",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.3 Pertumbuhan dan Dinamika Penduduk",
     "question": "Masalah kependudukan utama yang paling menonjol di Indonesia adalah:",
     "options": [
       "A. Tingkat kematian kasar yang tinggi",
@@ -51942,7 +51862,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #81",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.4 Mortalitas",
     "question": "Penyebab tidak langsung kematian ibu (maternal) adalah:",
     "options": [
       "A. Komplikasi abortus",
@@ -51966,7 +51885,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #82",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.4 Mortalitas",
     "question": "Alat ukur mortalitas yang paling tepat menggambarkan derajat kesehatan masyarakat suatu negara adalah:",
     "options": [
       "A. IMR, ASDR, LEB",
@@ -51990,7 +51908,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #83",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.4 Mortalitas",
     "question": "Penyebab utama kematian bayi di Indonesia adalah karena:",
     "options": [
       "A. Kelainan kongenital, trauma persalinan",
@@ -52014,7 +51931,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #84",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.4 Mortalitas",
     "question": "Kematian ibu maternal berarti kematian ibu yang terjadi:",
     "options": [
       "A. Saat hamil saja",
@@ -52038,7 +51954,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #85",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.4 Mortalitas",
     "question": "Yang termasuk 5 besar penyebab kematian di Indonesia s.d. 31 Oktober 2020 adalah:",
     "options": [
       "A. Anemia",
@@ -52062,7 +51977,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #86",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.4 Mortalitas",
     "question": "Berdasarkan data Sensus Penduduk Indonesia tahun 2010, jumlah penduduk, angka kematian bayi (IMR per 1.000 KH), dan angka kematian kasar (CDR per 1.000 penduduk) berturut- turut adalah:",
     "options": [
       "A. 12 juta, 50, 23",
@@ -52086,7 +52000,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #87",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.4 Mortalitas",
     "question": "Crude Death Rate (CDR) tepat dipakai sebagai alat ukur mortalitas di Indonesia bila digunakan untuk:",
     "options": [
       "A. Mengetahui tingkat, tren, dan pola mortalitasnya",
@@ -52110,7 +52023,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #88",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.5 Fertilitas",
     "question": "Pengertian fekunditas (fecundity) adalah:",
     "options": [
       "A. Hasil reproduksi yang lebih menekankan pada arti penggantian dari ibunya",
@@ -52134,7 +52046,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #89",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.5 Fertilitas",
     "question": "Masalah-masalah yang dihadapi dalam pengukuran fertilitas adalah sebagai berikut, KECUALI:",
     "options": [
       "A. Melibatkan tidak hanya satu orang (pasangan suami-istri)",
@@ -52158,7 +52069,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #90",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.5 Fertilitas",
     "question": "Pengertian Fertilitas adalah:",
     "options": [
       "A. Kesuburan biologis semata",
@@ -52182,7 +52092,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #91",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.5 Fertilitas",
     "question": "Ukuran yang menggambarkan perkiraan rata-rata jumlah anak wanita (perempuan) yang dilahirkan oleh seorang wanita selama masa reproduksinya adalah:",
     "options": [
       "A. GFR",
@@ -52206,7 +52115,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #92",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.5 Fertilitas",
     "question": "Variabel antara (Davis & Blake) yang mempengaruhi kemungkinan terjadinya konsepsi pada perubahan fertilitas adalah:",
     "options": [
       "A. Umur ayah",
@@ -52230,7 +52138,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #93",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.5 Fertilitas",
     "question": "Ukuran kelahiran yang mencerminkan tingkat kelahiran di populasi secara umum adalah:",
     "options": [
       "A. General Fertility Rate (GFR)",
@@ -52254,7 +52161,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #94",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.5 Fertilitas",
     "question": "Ukuran kelahiran kumulatif untuk mengetahui jumlah rata-rata anak yang dilahirkan hidup sepanjang masa reproduksi seorang wanita adalah:",
     "options": [
       "A. Age Specific Fertility Rate",
@@ -52278,7 +52184,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #95",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.5 Fertilitas",
     "question": "Faktor penentu utama (proximate determinant yang paling kuat mengendalikan) fertilitas penduduk di era modern adalah:",
     "options": [
       "A. Dorongan seksual",
@@ -52302,7 +52207,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #96",
     "course": "IKM-KP1",
     "topic": "TOPIK 3: KEPENDUDUKAN (DEMOGRAFI)",
-    "subtopic": "3.5 Fertilitas",
     "question": "Peluang atau kemungkinan seorang wanita untuk hamil dalam satu siklus menstruasi disebut:",
     "options": [
       "A. Fertilitas",
@@ -52326,7 +52230,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #97",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.1 Gizi Kerja, Lansia, dan Angka Kecukupan Gizi (AKG)",
     "question": "Manfaat utama mengetahui dan menerapkan gizi kerja bagi tenaga kerja adalah:",
     "options": [
       "A. Bisa lebih lama aktif di masa pensiun",
@@ -52350,7 +52253,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #98",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.1 Gizi Kerja, Lansia, dan Angka Kecukupan Gizi (AKG)",
     "question": "Fungsi menjaga status gizi yang baik pada lansia adalah sebagai berikut, KECUALI:",
     "options": [
       "A. Menghindari / melindungi diri dari penyakit",
@@ -52374,7 +52276,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #99",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.1 Gizi Kerja, Lansia, dan Angka Kecukupan Gizi (AKG)",
     "question": "Berapakah kebutuhan protein harian seorang wanita dengan tinggi badan 150 cm dan berat badan 50 kg?",
     "options": [
       "A. 25 gram",
@@ -52398,7 +52299,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #100",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.1 Gizi Kerja, Lansia, dan Angka Kecukupan Gizi (AKG)",
     "question": "Dalam menghitung kebutuhan energi per individu, cara menghitung yang benar adalah menjumlahkan kalori dari:",
     "options": [
       "A. BMR saja",
@@ -52422,7 +52322,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #101",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.1 Gizi Kerja, Lansia, dan Angka Kecukupan Gizi (AKG)",
     "question": "Berdasarkan pilihan pada soal gizi lansia/dewasa, porsi protein yang dianjurkan bagi mereka yang memiliki berat badan ideal adalah:",
     "options": [
       "A. 30%",
@@ -52446,7 +52345,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #102",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.2 Gizi pada Daur Kehidupan",
     "question": "Masalah gizi dan anemia pada remaja dipengaruhi oleh faktor-faktor berikut, KECUALI:",
     "options": [
       "A. Nafsu makan",
@@ -52470,7 +52368,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #103",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.2 Gizi pada Daur Kehidupan",
     "question": "Ketika seorang remaja perempuan penderita anemia gizi hamil dan melahirkan, maka bayi tersebut berisiko tinggi mengalami:",
     "options": [
       "A. Lahir dengan kulit kuning (ikterus)",
@@ -52494,7 +52391,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #104",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.2 Gizi pada Daur Kehidupan",
     "question": "Pernyataan berikut ini yang BENAR tentang anak usia sekolah (6–12 tahun) adalah:",
     "options": [
       "A. Pertumbuhan cepat sekali (seperti masa bayi)",
@@ -52518,7 +52414,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #105",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.2 Gizi pada Daur Kehidupan",
     "question": "Organ yang mengalami pertumbuhan paling pesat pada anak umur 9 bulan adalah:",
     "options": [
       "A. Otak",
@@ -52542,7 +52437,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #106",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.2 Gizi pada Daur Kehidupan",
     "question": "Berikut ini komponen gaya hidup yang berpengaruh pada kesehatan orang dewasa, KECUALI:",
     "options": [
       "A. Umur",
@@ -52566,7 +52460,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #107",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.2 Gizi pada Daur Kehidupan",
     "question": "Adi, 38 tahun, didiagnosis dokter menderita hipertensi dan kegemukan. Pola hidup yang HARUS dilakukan oleh Adi adalah:",
     "options": [
       "A. Makan garam maksimal 1 sendok makan per hari",
@@ -52590,7 +52483,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #108",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.2 Gizi pada Daur Kehidupan",
     "question": "Menurut UU No. 13 Tahun 1998 tentang Kesejahteraan Lanjut Usia (tertulis UU No. 13 Tahun 1995 di naskah soal), yang dimaksud dengan lanjut usia adalah:",
     "options": [
       "A. Seseorang yang telah mencapai usia 60 tahun ke atas",
@@ -52614,7 +52506,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #109",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.3 Penilaian Status Gizi (Antropometri, Survei Konsumsi, Biokimia)",
     "question": "Menilai status gizi dengan metode antropometri untuk menentukan risiko melahirkan Bayi Berat Lahir Rendah (BBLR) pada wanita hamil menggunakan batasan:",
     "options": [
       "A. Lingkar Lengan Atas (LILA) < 23,5 cm",
@@ -52638,7 +52529,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #110",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.3 Penilaian Status Gizi (Antropometri, Survei Konsumsi, Biokimia)",
     "question": "Hasil pengukuran Berat Badan berdasarkan Umur (BB/U) pada Kartu Menuju Sehat (KMS) balita digunakan terutama untuk:",
     "options": [
       "A. Mengamati perkembangan anak",
@@ -52662,7 +52552,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #111",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.3 Penilaian Status Gizi (Antropometri, Survei Konsumsi, Biokimia)",
     "question": "Ukuran antropometri yang dapat digunakan sebagai penentuan keadaan gizi masa lalu (kronis) pada masyarakat adalah:",
     "options": [
       "A. Tebal lemak bawah kulit",
@@ -52686,7 +52575,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #112",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.3 Penilaian Status Gizi (Antropometri, Survei Konsumsi, Biokimia)",
     "question": "Pernyataan yang BENAR tentang Berat Badan (BB) sebagai parameter antropometri adalah:",
     "options": [
       "A. Berat badan merupakan gambaran pertumbuhan linier saja",
@@ -52710,7 +52598,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #113",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.3 Penilaian Status Gizi (Antropometri, Survei Konsumsi, Biokimia)",
     "question": "Yang merupakan kelemahan dari metode antropometri dalam penilaian status gizi adalah:",
     "options": [
       "A. Dapat mendeteksi atau menggambarkan riwayat gizi masa lampau",
@@ -52734,7 +52621,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #114",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.3 Penilaian Status Gizi (Antropometri, Survei Konsumsi, Biokimia)",
     "question": "Status gizi pada orang dewasa secara standar dapat diukur menggunakan:",
     "options": [
       "A. BB/U",
@@ -52758,7 +52644,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #115",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.3 Penilaian Status Gizi (Antropometri, Survei Konsumsi, Biokimia)",
     "question": "Kategori gizi kurang (underweight / wasting / stunting) berdasarkan simpangan baku (Z- score WHO) adalah:",
     "options": [
       "A. Kurang dari −2 SD (−3 SD s.d. < −2 SD)",
@@ -52782,7 +52667,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #116",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.3 Penilaian Status Gizi (Antropometri, Survei Konsumsi, Biokimia)",
     "question": "Metode survei konsumsi yang digunakan untuk mengetahui kebiasaan dan kualitas makanan jangka panjang pada pasien yang berkaitan dengan penyakit kronis yang diderita adalah:",
     "options": [
       "A. Metode telepon",
@@ -52806,7 +52690,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #117",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.3 Penilaian Status Gizi (Antropometri, Survei Konsumsi, Biokimia)",
     "question": "Yang dimaksud dengan \"kualifikasi makanan\" dalam survei konsumsi adalah:",
     "options": [
       "A. Informasi yang terkait dengan zat gizi semata",
@@ -52830,7 +52713,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #118",
     "course": "IKM-KP1",
     "topic": "TOPIK 4: GIZI DAN MAKANAN",
-    "subtopic": "4.3 Penilaian Status Gizi (Antropometri, Survei Konsumsi, Biokimia)",
     "question": "Aturan minum Tablet Tambah Darah (TTD) program pencegahan anemia pada remaja putri/WUS (sesuai pola suplementasi berkala pada soal) adalah:",
     "options": [
       "A. Diminum setiap minggu (1×/minggu) selama 3 bulan, diikuti penghentian konsumsi selama 3 bulan, dan dilanjutkan kembali",
@@ -52854,7 +52736,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #119",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.1 Konsep Ekologi, Ekosistem, dan Sanitasi Tempat-Tempat Umum",
     "question": "Ilmu Ecotoxicology (Ekotoksikologi) mempelajari:",
     "options": [
       "A. Bagaimana toksikan mencapai target organ dan mengubah fungsi/morfologi sel atau jaringan",
@@ -52878,7 +52759,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #120",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.1 Konsep Ekologi, Ekosistem, dan Sanitasi Tempat-Tempat Umum",
     "question": "Jika ada saluran pembuangan air limbah organik ke sungai, maka ikan bisa mati saat:",
     "options": [
       "A. BOD (Biochemical Oxygen Demand) menurun sampai titik terendah",
@@ -52902,7 +52782,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #121",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.1 Konsep Ekologi, Ekosistem, dan Sanitasi Tempat-Tempat Umum",
     "question": "Jika nilai BOD (Biochemical Oxygen Demand) suatu sampel air tinggi, maka dapat diartikan bahwa:",
     "options": [
       "A. Air tersebut banyak mengandung polutan anorganik",
@@ -52926,7 +52805,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #122",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.1 Konsep Ekologi, Ekosistem, dan Sanitasi Tempat-Tempat Umum",
     "question": "Kolam renang untuk publik harus memperhatikan persyaratan sanitasi dan keselamatan, antara lain:",
     "options": [
       "A. Ventilasi ruang ganti dan ruang lain adalah 5–10% dari luas lantai",
@@ -52950,7 +52828,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #123",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.1 Konsep Ekologi, Ekosistem, dan Sanitasi Tempat-Tempat Umum",
     "question": "Gangguan atau penyakit yang sering dikaitkan dengan kolam renang publik adalah:",
     "options": [
       "A. Demam berdarah dengue",
@@ -52974,7 +52851,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #124",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.2 Sanitasi dan Higiene Makanan",
     "question": "Agen di bawah ini yang TIDAK menyebabkan food intoxication (keracunan makanan akibat toksin) adalah:",
     "options": [
       "A. Taenia saginata",
@@ -52998,7 +52874,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #125",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.2 Sanitasi dan Higiene Makanan",
     "question": "Pernyataan yang SALAH tentang keracunan makanan karena Staphylococcus aureus adalah:",
     "options": [
       "A. Toksinnya tahan panas (tidak rusak meski dipanaskan 30 menit di air mendidih) — Catatan: opsi A di soal tertulis \"rusak dalam 30 menit\" yang juga salah",
@@ -53022,7 +52897,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #126",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.2 Sanitasi dan Higiene Makanan",
     "question": "Keracunan makanan yang mengandung neurotoksin dan dapat menyebabkan paralisis otot jantung atau otot pernapasan adalah keracunan makanan akibat:",
     "options": [
       "A. Bacillus cereus",
@@ -53046,7 +52920,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #127",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.2 Sanitasi dan Higiene Makanan",
     "question": "Makanan sebaiknya tidak dibiarkan lama dalam danger zone temperature. Rentang suhu danger zone adalah:",
     "options": [
       "A. 5–63 °C",
@@ -53070,7 +52943,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #128",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.2 Sanitasi dan Higiene Makanan",
     "question": "Syarat dan tujuan pembinaan dan pengawasan untuk Tempat Pengelolaan Makanan (TPM) adalah:",
     "options": [
       "A. Makanan bebas dari foodborne illness saja",
@@ -53094,7 +52966,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #129",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.2 Sanitasi dan Higiene Makanan",
     "question": "Pernyataan yang benar tentang frekuensi pengawasan Tempat Pengolahan Makanan (TPM) oleh Puskesmas adalah:",
     "options": [
       "A. Minimal 1 kali per tahun",
@@ -53118,7 +52989,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #130",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.2 Sanitasi dan Higiene Makanan",
     "question": "Prinsip utama menghindari pertumbuhan pencemar biologis pada makanan siap saji adalah:",
     "options": [
       "A. Makanan selalu disimpan pada −18 °C",
@@ -53142,7 +53012,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #131",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.3 Sanitasi Air dan Pengolahan Limbah",
     "question": "Warga di wilayah Puskesmas X mengeluh gatal kulit; air sumur diperiksa dengan hasil kekeruhan 30 unit, warna 25 unit, bau 10 unit, pH 7,1. Pernyataan yang SALAH tentang kasus di atas adalah:",
     "options": [
       "A. Bau air tersebut lebih dari standar normal",
@@ -53166,7 +53035,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #132",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.3 Sanitasi Air dan Pengolahan Limbah",
     "question": "Pada kasus sumur warga di atas, tujuan utama pemberian kaporit (kalsium hipoklorit) adalah sebagai:",
     "options": [
       "A. Desinfektan",
@@ -53190,7 +53058,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #133",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.3 Sanitasi Air dan Pengolahan Limbah",
     "question": "Untuk mengetahui faktor yang berperan pada sifat kesadahan air (water hardness), perlu dilakukan pemeriksaan:",
     "options": [
       "A. Kandungan K",
@@ -53214,7 +53081,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #134",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.3 Sanitasi Air dan Pengolahan Limbah",
     "question": "Dalam proses treatment air sumur, tujuan utama pemberian tawas (aluminium sulfat) adalah untuk:",
     "options": [
       "A. Menurunkan pH air secara permanen",
@@ -53238,7 +53104,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #135",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.3 Sanitasi Air dan Pengolahan Limbah",
     "question": "Yang TIDAK termasuk prinsip dasar untuk pengolahan air bersih konvensional adalah:",
     "options": [
       "A. Sedimentasi",
@@ -53262,7 +53127,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #136",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.3 Sanitasi Air dan Pengolahan Limbah",
     "question": "Keunggulan dari metode Reverse Osmosis (RO) pada proses pengolahan air adalah:",
     "options": [
       "A. Dapat memisahkan mikroorganisme (bakteri dan virus) serta padatan terlarut",
@@ -53286,7 +53150,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #137",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.3 Sanitasi Air dan Pengolahan Limbah",
     "question": "Sejak tahun 2010, PBB (UN) mengeluarkan resolusi bahwa setiap manusia berhak mendapatkan akses air minum dan air bersih. Setiap pemerintahan harus menjamin bahwa:",
     "options": [
       "A. Kebutuhan air per hari adalah 50–100 liter untuk setiap penduduk",
@@ -53310,7 +53173,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #138",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.3 Sanitasi Air dan Pengolahan Limbah",
     "question": "Berikut ini adalah kerugian jika menggunakan incinerator dalam pengelolaan sampah padat:",
     "options": [
       "A. Membutuhkan energi listrik/bahan bakar yang cukup tinggi (serta biaya operasional mahal)",
@@ -53334,7 +53196,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #139",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.3 Sanitasi Air dan Pengolahan Limbah",
     "question": "Plastik bekas botol minuman yang sejenis dikumpulkan, dihancurkan, dan dilebur menjadi bahan baku kemudian dicetak menjadi botol baru disebut pengelolaan sampah secara:",
     "options": [
       "A. Reuse",
@@ -53358,7 +53219,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #140",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.3 Sanitasi Air dan Pengolahan Limbah",
     "question": "Pengolahan limbah infeksius rumah sakit yang benar adalah:",
     "options": [
       "A. Dibuang sebagai sampah biasa di rumah sakit",
@@ -53382,7 +53242,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #141",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.4 Sanitasi Rumah Sehat",
     "question": "Data kunjungan rumah penderita TB: jumlah keluarga 6 orang, panjang rumah 10 m, lebar 4 m (luas 40 m²), luas jendela 1 m², suhu 28 °C, kelembaban 85%, kebisingan 40 dB. Berdasarkan kepadatan penghuni, luas minimal rumah di atas adalah:",
     "options": [
       "A. 120 m²",
@@ -53406,7 +53265,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #142",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.4 Sanitasi Rumah Sehat",
     "question": "Berdasarkan kasus rumah penderita TB di atas, bila dilakukan penilaian rumah sehat oleh Puskesmas, maka total skor nilai rumah sehat idealnya minimum adalah:",
     "options": [
       "A. 1.368",
@@ -53430,7 +53288,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #143",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.4 Sanitasi Rumah Sehat",
     "question": "Batas maksimum tingkat kebisingan yang diperbolehkan di dalam rumah sehat adalah:",
     "options": [
       "A. 65–70 dBA",
@@ -53454,7 +53311,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #144",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.4 Sanitasi Rumah Sehat",
     "question": "Dari data kunjungan rumah penderita TB (6 orang, luas 40 m², jendela 1 m², suhu 28 °C, kelembaban 85%, kebisingan 40 dB), faktor yang TIDAK menjadi masalah untuk standar rumah sehat adalah:",
     "options": [
       "A. Ventilasinya",
@@ -53478,7 +53334,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #145",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.4 Sanitasi Rumah Sehat",
     "question": "Berdasarkan data rumah penderita TB di atas, saran perbaikan lingkungan yang paling tepat untuk keluarga tersebut adalah:",
     "options": [
       "A. Menambah luas ventilasi (jendela/lubang angin)",
@@ -53502,7 +53357,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #146",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.4 Sanitasi Rumah Sehat",
     "question": "Untuk mengukur fluks cahaya (luminous flux) dalam penilaian pencahayaan rumah, satuan yang digunakan adalah:",
     "options": [
       "A. Lumen",
@@ -53526,7 +53380,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #147",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.4 Sanitasi Rumah Sehat",
     "question": "Kondisi lingkungan di dalam rumah yang mempertimbangkan aspek safety (keselamatan) tercermin dari:",
     "options": [
       "A. Desain bangunan yang aman dan mampu melindungi anggota keluarganya dari kecelakaan/bencana",
@@ -53550,7 +53403,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #148",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.4 Sanitasi Rumah Sehat",
     "question": "Lingkungan meso (mesosystem) yang berperan sebagai tempat preventif untuk menghindari penyebaran penyakit dan memengaruhi kecukupan gizi masyarakat/anak adalah:",
     "options": [
       "A. Kebersihan pasar (penyediaan pangan bergizi) dan sekolah (UKS/kantin sehat)",
@@ -53574,7 +53426,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #149",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.5 Radiasi Lingkungan",
     "question": "Sel darah yang paling sensitif terhadap paparan radiasi pengion adalah:",
     "options": [
       "A. Limfosit",
@@ -53598,7 +53449,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #150",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.5 Radiasi Lingkungan",
     "question": "Satuan dosis absorbsi (absorbed dose) dari radiasi adalah:",
     "options": [
       "A. Curie",
@@ -53622,7 +53472,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #151",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.5 Radiasi Lingkungan",
     "question": "Bagian tubuh manusia yang paling TIDAK sensitif (paling resisten) terhadap radiasi adalah:",
     "options": [
       "A. Testis",
@@ -53646,7 +53495,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #152",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.5 Radiasi Lingkungan",
     "question": "Pernyataan yang TIDAK BENAR mengenai fasilitas pemeriksaan radiologi yang menggunakan sumber sinar-X adalah:",
     "options": [
       "A. Tembok ruangan harus beton dengan ketebalan tertentu atau dilapisi pelindung radiasi (timbal)",
@@ -53670,7 +53518,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #153",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.5 Radiasi Lingkungan",
     "question": "Jika gas ozon (O ₃ ) di permukaan bumi terhirup ke dalam saluran pernapasan, efek patologis utama yang dapat terjadi adalah:",
     "options": [
       "A. Dispnea semata tanpa jejas sel",
@@ -53694,7 +53541,6 @@ window.QUESTION_BANK = [
     "sourceRef": "IKM #154",
     "course": "IKM-KP1",
     "topic": "TOPIK 5: EKOLOGI DAN KESEHATAN LINGKUNGAN",
-    "subtopic": "5.5 Radiasi Lingkungan",
     "question": "Zat radioaktif utama yang paling harus dikhawatirkan oleh penduduk di dekat lokasi ledakan reaktor nuklir (terutama risiko kanker tiroid pada anak) adalah:",
     "options": [
       "A. Radiasi yodium (Iodium-131)",
@@ -55809,7 +55655,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #1",
     "course": "IKM-KP1",
     "topic": "Topik 1: Dasar Epidemiologi, Kausalitas, dan Pola Transmisi Penyakit",
-    "subtopic": null,
     "question": "Penyakit tidak menular seperti diabetes melitus umumnya disebabkan oleh banyak faktor yang saling berinteraksi. Model kausalitas epidemiologis yang paling sesuai adalah ...",
     "options": [
       "A. Web of causation",
@@ -55833,7 +55678,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #2",
     "course": "IKM-KP1",
     "topic": "Topik 1: Dasar Epidemiologi, Kausalitas, dan Pola Transmisi Penyakit",
-    "subtopic": null,
     "question": "Dalam teori host-agent-environment, faktor eksternal seperti sanitasi, kondisi sosial ekonomi, budaya, dan akses pelayanan kesehatan termasuk dalam komponen ...",
     "options": [
       "A. Host",
@@ -55857,7 +55701,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #3",
     "course": "IKM-KP1",
     "topic": "Topik 1: Dasar Epidemiologi, Kausalitas, dan Pola Transmisi Penyakit",
-    "subtopic": null,
     "question": "Suatu fasilitas pelayanan kesehatan primer melaporkan peningkatan mendadak kasus gastroenteritis akut dalam waktu 24 jam setelah sebuah jamuan makan malam. Semua tamu yang mengonsumsi salad sayur mentah mengalami demam, kram perut, dan diare akut, sedangkan tamu yang tidak mengonsumsinya tidak jatuh sakit. Sampel salad terkonfirmasi tercemar bakteri enteropatogen. Pola transmisi atau wabah yang paling tepat adalah ...",
     "options": [
       "A. Vector-borne",
@@ -55881,7 +55724,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #4",
     "course": "IKM-KP1",
     "topic": "Topik 2: Ukuran Frekuensi Penyakit (Morbiditas, Mortalitas) dan Standardisasi",
-    "subtopic": null,
     "question": "Dalam tiga tahun terakhir ditemukan obat yang dapat memperpanjang masa hidup penderita diabetes melitus tanpa menyembuhkan penyakitnya secara total. Bagaimana dampak penemuan obat tersebut terhadap prevalensi dan insidensi diabetes melitus di wilayah tersebut?",
     "options": [
       "A. Prevalensi meningkat, insidensi konstan",
@@ -55905,7 +55747,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #5",
     "course": "IKM-KP1",
     "topic": "Topik 2: Ukuran Frekuensi Penyakit (Morbiditas, Mortalitas) dan Standardisasi",
-    "subtopic": null,
     "question": "Satu keluarga terdiri atas ayah, ibu, lima anak berusia 2–10 tahun, kakek, dan nenek (total sembilan orang). Seorang anak berusia enam tahun menjadi kasus primer campak. Enam hari kemudian, dua saudaranya mengalami campak. Ayah, ibu, kakek, dan nenek telah pernah menderita campak dan dianggap memiliki kekebalan. Berapakah secondary attack rate dalam keluarga tersebut?",
     "options": [
       "A. 20%",
@@ -55929,7 +55770,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #6",
     "course": "IKM-KP1",
     "topic": "Topik 2: Ukuran Frekuensi Penyakit (Morbiditas, Mortalitas) dan Standardisasi",
-    "subtopic": null,
     "question": "Dalam pengamatan selama satu bulan, 72 pekerja bekerja penuh selama satu bulan, 8 pekerja bekerja selama setengah bulan, dan 18 pekerja baru bekerja selama sepertiga bulan. Jika ditemukan 10 kejadian penyakit akibat kerja, berapakah incidence rate berdasarkan total person- month at risk?",
     "options": [
       "A. 10/82 person-month",
@@ -55953,7 +55793,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #7",
     "course": "IKM-KP1",
     "topic": "Topik 2: Ukuran Frekuensi Penyakit (Morbiditas, Mortalitas) dan Standardisasi",
-    "subtopic": null,
     "question": "Crude death rate kota A adalah 45 per 1.000 penduduk dan kota B 35 per 1.000 penduduk. Setelah dilakukan standardisasi langsung menurut umur dengan populasi standar yang sama, angka mortalitas kota B menjadi 55 per 1.000 penduduk. Bagaimana interpretasi hasil tersebut?",
     "options": [
       "A. Angka sebelum standardisasi lebih tepat karena perbedaannya lebih besar",
@@ -55977,7 +55816,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #8",
     "course": "IKM-KP1",
     "topic": "Topik 2: Ukuran Frekuensi Penyakit (Morbiditas, Mortalitas) dan Standardisasi",
-    "subtopic": null,
     "question": "Suatu wilayah berpenduduk 500.000 jiwa mencatat 500 kelahiran hidup dan 5 kematian bayi dalam satu tahun. Berapakah angka kematian bayi di wilayah tersebut?",
     "options": [
       "A. 5 per 1.000 kelahiran hidup",
@@ -56001,7 +55839,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #9",
     "course": "IKM-KP1",
     "topic": "Topik 2: Ukuran Frekuensi Penyakit (Morbiditas, Mortalitas) dan Standardisasi",
-    "subtopic": null,
     "question": "Suatu kota berpenduduk 10.000 jiwa mencatat 500 kelahiran dan 10 kematian dari seluruh penyebab dalam satu tahun. Berapakah crude death rate kota tersebut?",
     "options": [
       "A. 1 per 1.000 penduduk",
@@ -56025,7 +55862,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #10",
     "course": "IKM-KP1",
     "topic": "Topik 3: Uji Skrining dan Diagnostik",
-    "subtopic": null,
     "question": "Suatu pemeriksaan memiliki sensitivitas dan spesifisitas 90% di kota A dan kota B. Prevalensi penyakit di kota A adalah 15%, sedangkan di kota B 2%. Bagaimana perbandingan positive predictive value dan negative predictive value di kedua kota tersebut?",
     "options": [
       "A. Positive predictive value kota A lebih tinggi dan negative predictive value kota A lebih rendah daripada kota B",
@@ -56049,7 +55885,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #11",
     "course": "IKM-KP1",
     "topic": "Topik 3: Uji Skrining dan Diagnostik",
-    "subtopic": null,
     "question": "Dari 1.000 orang yang menjalani pemeriksaan IVA, 80 memperoleh hasil positif dan 920 memperoleh hasil negatif. Dari kelompok dengan hasil positif, 50 orang benar-benar sakit; dari kelompok dengan hasil negatif, 20 orang ternyata sakit. Berapakah positive predictive value pemeriksaan IVA tersebut?",
     "options": [
       "A. 50/70",
@@ -56073,7 +55908,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #12",
     "course": "IKM-KP1",
     "topic": "Topik 3: Uji Skrining dan Diagnostik",
-    "subtopic": null,
     "question": "Pada pemeriksaan penyakit menular, hasil tes manakah yang paling berbahaya karena dapat menyebabkan penderita tetap menularkan penyakit kepada keluarga dan orang di sekitarnya?",
     "options": [
       "A. True positive",
@@ -56097,7 +55931,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #13",
     "course": "IKM-KP1",
     "topic": "Topik 4: Konsep Sehat-Sakit, Riwayat Alamiah Penyakit, dan Tingkat Pencegahan",
-    "subtopic": null,
     "question": "Dalam konsep sehat-sakit, istilah yang menggambarkan pengakuan atau peran sosial seseorang sebagai orang sakit adalah ...",
     "options": [
       "A. Illness",
@@ -56121,7 +55954,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #14",
     "course": "IKM-KP1",
     "topic": "Topik 4: Konsep Sehat-Sakit, Riwayat Alamiah Penyakit, dan Tingkat Pencegahan",
-    "subtopic": null,
     "question": "Perjalanan suatu penyakit tanpa intervensi medis berlangsung melalui tahapan yang berkesinambungan sejak paparan faktor risiko hingga luaran akhir. Urutan perjalanan alamiah penyakit yang tepat adalah ...",
     "options": [
       "A. Prepatogenesis - subklinis - klinis - resolusi",
@@ -56145,7 +55977,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #15",
     "course": "IKM-KP1",
     "topic": "Topik 4: Konsep Sehat-Sakit, Riwayat Alamiah Penyakit, dan Tingkat Pencegahan",
-    "subtopic": null,
     "question": "Budi memiliki riwayat kontak erat dengan ayahnya yang menderita tuberkulosis. Pemeriksaan menunjukkan bahwa Budi telah terinfeksi, tetapi ia sama sekali belum menunjukkan gejala. Dalam perjalanan alamiah penyakit, kondisi Budi berada pada tahap ...",
     "options": [
       "A. Prepatogenik",
@@ -56169,7 +56000,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #16",
     "course": "IKM-KP1",
     "topic": "Topik 4: Konsep Sehat-Sakit, Riwayat Alamiah Penyakit, dan Tingkat Pencegahan",
-    "subtopic": null,
     "question": "Seorang individu telah terinfeksi Mycobacterium tuberculosis dan sudah mampu menularkan penyakit kepada orang lain, tetapi belum menunjukkan tanda atau gejala klinis. Berdasarkan perjalanan alamiah penyakit, individu tersebut berada pada ...",
     "options": [
       "A. Tahap rentan",
@@ -56193,7 +56023,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #17",
     "course": "IKM-KP1",
     "topic": "Topik 4: Konsep Sehat-Sakit, Riwayat Alamiah Penyakit, dan Tingkat Pencegahan",
-    "subtopic": null,
     "question": "Seseorang terinfeksi COVID-19 dan sudah dapat menularkan penyakit, tetapi belum menunjukkan gejala. Orang tersebut berada dalam periode ...",
     "options": [
       "A. Inkubasi",
@@ -56217,7 +56046,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #18",
     "course": "IKM-KP1",
     "topic": "Topik 4: Konsep Sehat-Sakit, Riwayat Alamiah Penyakit, dan Tingkat Pencegahan",
-    "subtopic": null,
     "question": "Seorang perempuan yang tampak sehat menjalani pemeriksaan IVA sebagai skrining untuk mendeteksi perubahan prakanker serviks sedini mungkin. Dalam perjalanan alamiah penyakit, pemeriksaan tersebut mendeteksi penyakit pada fase ...",
     "options": [
       "A. Prepatogenik",
@@ -56241,7 +56069,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #19",
     "course": "IKM-KP1",
     "topic": "Topik 4: Konsep Sehat-Sakit, Riwayat Alamiah Penyakit, dan Tingkat Pencegahan",
-    "subtopic": null,
     "question": "Seorang perempuan menjalani pemeriksaan IVA dan memperoleh hasil positif. Ia telah menunjukkan tanda atau gejala penyakit. Dalam perjalanan alamiah penyakit, kondisi tersebut berada pada fase ...",
     "options": [
       "A. Prepatogenik",
@@ -56265,7 +56092,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #20",
     "course": "IKM-KP1",
     "topic": "Topik 4: Konsep Sehat-Sakit, Riwayat Alamiah Penyakit, dan Tingkat Pencegahan",
-    "subtopic": null,
     "question": "Pemerintah menerapkan kebijakan Kawasan Tanpa Rokok di sekolah, fasilitas umum, dan kantor pemerintahan serta membatasi iklan rokok untuk mencegah anak dan remaja mulai merokok. Kebijakan tersebut termasuk jenis pencegahan ...",
     "options": [
       "A. Primordial",
@@ -56289,7 +56115,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #21",
     "course": "IKM-KP1",
     "topic": "Topik 4: Konsep Sehat-Sakit, Riwayat Alamiah Penyakit, dan Tingkat Pencegahan",
-    "subtopic": null,
     "question": "Seseorang memiliki saudara yang pernah mengalami stroke. Ia belum menunjukkan gejala apa pun, tetapi mulai mengubah gaya hidup untuk menurunkan risikonya. Tindakan tersebut termasuk tingkat pencegahan ...",
     "options": [
       "A. Primordial",
@@ -56313,7 +56138,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #22",
     "course": "IKM-KP1",
     "topic": "Topik 4: Konsep Sehat-Sakit, Riwayat Alamiah Penyakit, dan Tingkat Pencegahan",
-    "subtopic": null,
     "question": "Pemeriksaan IVA pada seorang perempuan menemukan perubahan yang berisiko berkembang menjadi kanker serviks. Dalam klasifikasi upaya pencegahan, pemeriksaan tersebut termasuk ...",
     "options": [
       "A. Promosi kesehatan",
@@ -56337,7 +56161,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #23",
     "course": "IKM-KP1",
     "topic": "Topik 5: Demografi, Dinamika Penduduk, dan Fertilitas",
-    "subtopic": null,
     "question": "Pernyataan yang benar mengenai bonus demografi Indonesia adalah ...",
     "options": [
       "A. Proporsi lansia meningkat secara signifikan",
@@ -56361,7 +56184,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #24",
     "course": "IKM-KP1",
     "topic": "Topik 5: Demografi, Dinamika Penduduk, dan Fertilitas",
-    "subtopic": null,
     "question": "Suatu wilayah menunjukkan angka kelahiran yang masih tinggi, angka kematian yang menurun pesat, dan laju pertumbuhan penduduk yang meningkat sangat cepat. Wilayah tersebut berada pada tahap transisi demografi ...",
     "options": [
       "A. Tahap 1",
@@ -56385,7 +56207,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #25",
     "course": "IKM-KP1",
     "topic": "Topik 5: Demografi, Dinamika Penduduk, dan Fertilitas",
-    "subtopic": null,
     "question": "Usia harapan hidup perempuan lima tahun lebih tinggi daripada laki-laki. Apa dampaknya terhadap sex ratio pada populasi berusia 50 tahun ke atas?",
     "options": [
       "A. Sex ratio tidak dapat diprediksi karena tingkat mortalitas lansia tinggi",
@@ -56409,7 +56230,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #26",
     "course": "IKM-KP1",
     "topic": "Topik 5: Demografi, Dinamika Penduduk, dan Fertilitas",
-    "subtopic": null,
     "question": "Usia harapan hidup suatu populasi meningkat dari 55 tahun menjadi 72 tahun sehingga proporsi penduduk lansia bertambah. Tantangan utama terhadap pembiayaan kesehatan akibat perubahan tersebut adalah ...",
     "options": [
       "A. Peningkatan biaya penanganan penyakit degeneratif",
@@ -56433,7 +56253,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #27",
     "course": "IKM-KP1",
     "topic": "Topik 5: Demografi, Dinamika Penduduk, dan Fertilitas",
-    "subtopic": null,
     "question": "Seorang perempuan berusia 28 tahun telah menikah selama tiga tahun dan belum memiliki anak meskipun tidak menggunakan kontrasepsi. Suaminya bekerja di luar pulau dan hanya pulang setiap enam bulan. Faktor antara yang paling dominan memengaruhi fertilitas pasangan tersebut adalah ...",
     "options": [
       "A. Sterilisasi sukarela",
@@ -56457,7 +56276,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #28",
     "course": "IKM-KP1",
     "topic": "Topik 6: Penilaian Status Gizi secara Antropometri dan Biokimia",
-    "subtopic": null,
     "question": "Seorang mahasiswa mengukur panjang badan anak berusia lima tahun menggunakan infantometer. Cara pengukuran yang benar adalah ...",
     "options": [
       "A. Mengukur tinggi badan dalam posisi berdiri karena anak telah berusia dua tahun atau lebih",
@@ -56481,7 +56299,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #29",
     "course": "IKM-KP1",
     "topic": "Topik 6: Penilaian Status Gizi secara Antropometri dan Biokimia",
-    "subtopic": null,
     "question": "Seorang mahasiswa mengukur lingkar lengan atas (LILA) dengan memperkirakan titik tengah lengan. Langkah yang benar untuk menentukan lokasi pengukuran LILA adalah ...",
     "options": [
       "A. Menentukan titik tengah antara akromion dan olekranon",
@@ -56505,7 +56322,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #30",
     "course": "IKM-KP1",
     "topic": "Topik 6: Penilaian Status Gizi secara Antropometri dan Biokimia",
-    "subtopic": null,
     "question": "Seorang lansia dengan kifosis tidak dapat berdiri untuk menjalani pengukuran tinggi badan. Metode alternatif yang dapat digunakan adalah ...",
     "options": [
       "A. Mengukur tinggi lutut atau panjang ulna",
@@ -56529,7 +56345,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #31",
     "course": "IKM-KP1",
     "topic": "Topik 6: Penilaian Status Gizi secara Antropometri dan Biokimia",
-    "subtopic": null,
     "question": "Seorang pasien mengalami edema dan asites. Dokter menduga terjadi kehilangan jaringan tubuh, tetapi berat badan pasien tidak menurun. Mengapa hasil penimbangan tersebut tidak menggambarkan perubahan jaringan secara akurat?",
     "options": [
       "A. Penimbunan cairan akibat edema dan asites menambah berat badan sehingga menutupi kehilangan jaringan",
@@ -56553,7 +56368,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #32",
     "course": "IKM-KP1",
     "topic": "Topik 6: Penilaian Status Gizi secara Antropometri dan Biokimia",
-    "subtopic": null,
     "question": "Pemeriksaan laboratorium yang paling tepat untuk menilai cadangan zat besi tubuh adalah ...",
     "options": [
       "A. Hemoglobin",
@@ -56577,7 +56391,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #33",
     "course": "IKM-KP1",
     "topic": "Topik 7: Gizi pada Daur Kehidupan (Bayi, Balita, Remaja, dan Lansia)",
-    "subtopic": null,
     "question": "Air susu ibu memiliki keunggulan fisiologis dan biologis dibandingkan susu formula sapi. Salah satu keunggulan komposisi ASI terkait protein alergenik susu sapi adalah ...",
     "options": [
       "A. Memiliki kadar beta-laktoglobulin yang tinggi",
@@ -56601,7 +56414,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #34",
     "course": "IKM-KP1",
     "topic": "Topik 7: Gizi pada Daur Kehidupan (Bayi, Balita, Remaja, dan Lansia)",
-    "subtopic": null,
     "question": "Berapa persentase kebutuhan gizi anak berusia 1 tahun 8 bulan yang masih diharapkan dipenuhi melalui ASI?",
     "options": [
       "A. 60%",
@@ -56625,7 +56437,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #35",
     "course": "IKM-KP1",
     "topic": "Topik 7: Gizi pada Daur Kehidupan (Bayi, Balita, Remaja, dan Lansia)",
-    "subtopic": null,
     "question": "Seorang balita berusia dua tahun mengalami diare akut berulang dan dinyatakan stunting. Dokter menjelaskan bahwa kegagalan pertumbuhan linier tersebut dipicu oleh kondisi sakit yang kerap dideritanya. Berdasarkan penyebab langsung masalah gizi, faktor yang mendasari stunting pada kasus tersebut adalah ...",
     "options": [
       "A. Infeksi",
@@ -56649,7 +56460,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #36",
     "course": "IKM-KP1",
     "topic": "Topik 7: Gizi pada Daur Kehidupan (Bayi, Balita, Remaja, dan Lansia)",
-    "subtopic": null,
     "question": "Seorang anak sulit makan. Tindakan yang dapat dilakukan untuk membantu memenuhi asupannya adalah ...",
     "options": [
       "A. Memberikan makanan dalam porsi besar",
@@ -56673,7 +56483,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #37",
     "course": "IKM-KP1",
     "topic": "Topik 7: Gizi pada Daur Kehidupan (Bayi, Balita, Remaja, dan Lansia)",
-    "subtopic": null,
     "question": "Kasus anemia gizi pada remaja putri dapat dipengaruhi oleh kebiasaan mengonsumsi makanan ultra-proses dan teh manis. Faktor berikut yang bukan mendasari terjadinya anemia gizi pada remaja putri adalah ...",
     "options": [
       "A. Anggapan bahwa tablet tambah darah memicu hipertensi dan merusak ginjal",
@@ -56697,7 +56506,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #38",
     "course": "IKM-KP1",
     "topic": "Topik 7: Gizi pada Daur Kehidupan (Bayi, Balita, Remaja, dan Lansia)",
-    "subtopic": null,
     "question": "Intervensi yang paling langsung menyediakan substrat untuk menunjang pertumbuhan bakteri menguntungkan dan mempertahankan keragaman mikrobiota usus adalah ...",
     "options": [
       "A. Mengonsumsi prebiotik",
@@ -56721,7 +56529,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #39",
     "course": "IKM-KP1",
     "topic": "Topik 7: Gizi pada Daur Kehidupan (Bayi, Balita, Remaja, dan Lansia)",
-    "subtopic": null,
     "question": "Seorang lansia mengalami kelemahan otot, mudah jatuh, dan didiagnosis mengalami sarcopenia. Saran yang tidak perlu diberikan agar kondisinya tidak memburuk adalah ...",
     "options": [
       "A. Menimbang berat badan minimal sekali seminggu",
@@ -56745,7 +56552,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #40",
     "course": "IKM-KP1",
     "topic": "Topik 8: Kesehatan Lingkungan, Ekologi Medis, Higiene Makanan, Air, Limbah, Perumahan, dan Radiasi",
-    "subtopic": null,
     "question": "Global warming dan perubahan iklim dapat menimbulkan dampak terhadap kesehatan masyarakat berupa ...",
     "options": [
       "A. Perluasan wilayah penyakit yang ditularkan melalui vektor",
@@ -56769,7 +56575,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #41",
     "course": "IKM-KP1",
     "topic": "Topik 8: Kesehatan Lingkungan, Ekologi Medis, Higiene Makanan, Air, Limbah, Perumahan, dan Radiasi",
-    "subtopic": null,
     "question": "Penggunaan pestisida secara masif dalam pertanian modern meninggalkan residu kimia berbahaya pada hasil panen dan sumber air. Kelompok penyakit yang paling berisiko timbul akibat paparan kronis tersebut adalah ...",
     "options": [
       "A. Penyakit infeksi",
@@ -56793,7 +56598,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #42",
     "course": "IKM-KP1",
     "topic": "Topik 8: Kesehatan Lingkungan, Ekologi Medis, Higiene Makanan, Air, Limbah, Perumahan, dan Radiasi",
-    "subtopic": null,
     "question": "Menurut standar akses air yang digunakan dalam soal, berapa volume kebutuhan air harian yang harus dijamin bagi setiap penduduk?",
     "options": [
       "A. 20–40 liter per penduduk per hari",
@@ -56817,7 +56621,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #43",
     "course": "IKM-KP1",
     "topic": "Topik 8: Kesehatan Lingkungan, Ekologi Medis, Higiene Makanan, Air, Limbah, Perumahan, dan Radiasi",
-    "subtopic": null,
     "question": "Jika nilai biochemical oxygen demand suatu sampel air tinggi, keadaan tersebut dapat diinterpretasikan bahwa ...",
     "options": [
       "A. Air mengandung banyak pencemar anorganik",
@@ -56841,7 +56644,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #44",
     "course": "IKM-KP1",
     "topic": "Topik 8: Kesehatan Lingkungan, Ekologi Medis, Higiene Makanan, Air, Limbah, Perumahan, dan Radiasi",
-    "subtopic": null,
     "question": "Gangguan atau penyakit yang sering berkaitan dengan penggunaan kolam renang adalah ...",
     "options": [
       "A. Demam berdarah dengue",
@@ -56865,7 +56667,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #45",
     "course": "IKM-KP1",
     "topic": "Topik 8: Kesehatan Lingkungan, Ekologi Medis, Higiene Makanan, Air, Limbah, Perumahan, dan Radiasi",
-    "subtopic": null,
     "question": "Makanan sebaiknya tidak dibiarkan berada dalam danger zone temperature. Rentang suhu danger zone tersebut adalah ...",
     "options": [
       "A. 5–63 derajat Celsius",
@@ -56889,7 +56690,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #46",
     "course": "IKM-KP1",
     "topic": "Topik 8: Kesehatan Lingkungan, Ekologi Medis, Higiene Makanan, Air, Limbah, Perumahan, dan Radiasi",
-    "subtopic": null,
     "question": "Dalam kunjungan rumah penderita tuberkulosis diperoleh tingkat kebisingan rata-rata 40 dBA. Berapakah batas maksimum tingkat kebisingan di dalam rumah?",
     "options": [
       "A. 65–70 dBA",
@@ -56913,7 +56713,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #47",
     "course": "IKM-KP1",
     "topic": "Topik 8: Kesehatan Lingkungan, Ekologi Medis, Higiene Makanan, Air, Limbah, Perumahan, dan Radiasi",
-    "subtopic": null,
     "question": "Pernyataan yang salah mengenai fasilitas pemeriksaan radiologi yang menggunakan sumber sinar- X adalah ...",
     "options": [
       "A. Dinding ruangan harus berupa beton dengan ketebalan tertentu atau dilapisi bahan antiradiasi",
@@ -56937,7 +56736,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #48",
     "course": "IKM-KP1",
     "topic": "Topik 8: Kesehatan Lingkungan, Ekologi Medis, Higiene Makanan, Air, Limbah, Perumahan, dan Radiasi",
-    "subtopic": null,
     "question": "Sel darah yang paling sensitif terhadap radiasi adalah ...",
     "options": [
       "A. Limfosit",
@@ -56961,7 +56759,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #49",
     "course": "IKM-KP1",
     "topic": "Topik 8: Kesehatan Lingkungan, Ekologi Medis, Higiene Makanan, Air, Limbah, Perumahan, dan Radiasi",
-    "subtopic": null,
     "question": "Urutan pengelolaan limbah infeksius yang benar adalah ...",
     "options": [
       "A. Dibuang sebagai sampah biasa di rumah sakit",
@@ -56985,7 +56782,6 @@ window.QUESTION_BANK = [
     "sourceRef": "UAB 1 Iris #50",
     "course": "IKM-KP1",
     "topic": "Topik 8: Kesehatan Lingkungan, Ekologi Medis, Higiene Makanan, Air, Limbah, Perumahan, dan Radiasi",
-    "subtopic": null,
     "question": "Kurangnya pengetahuan menyebabkan masyarakat membuang limbah ke sungai sehingga pencemaran meningkat dan memicu penyakit infeksi. Dalam rantai penyebab masalah kesehatan tersebut, kurangnya pengetahuan merupakan ...",
     "options": [
       "A. Faktor langsung",

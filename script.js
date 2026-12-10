@@ -28,11 +28,13 @@
     statsScope: "filtered", // "filtered" | "all"
     resetStep: 1,
     activeIndex: 0,
+    revealAll: false,
   };
 
   const els = {
     activeCourseLabel: document.getElementById("active-course-label"),
     btnSync: document.getElementById("btn-sync"),
+    btnRevealAll: document.getElementById("btn-reveal-all"),
     syncModal: document.getElementById("sync-modal"),
     syncIdInput: document.getElementById("sync-id-input"),
     syncStatusText: document.getElementById("sync-status-text"),
@@ -891,8 +893,9 @@
         }
         btn.appendChild(mainWrap);
 
-        if (isAnswered) {
-          const isSelected = entry.selectedAnswer === origIdx;
+        const showAnswer = isAnswered || state.revealAll;
+        if (showAnswer) {
+          const isSelected = entry ? entry.selectedAnswer === origIdx : false;
           if (hideFeedback) {
             if (isSelected) {
               btn.style.borderColor = "var(--accent)";
@@ -927,8 +930,8 @@
       card.appendChild(optsList);
     }
 
-    if (isAnswered && !hideFeedback) {
-      card.appendChild(renderDiscussion(q, entry));
+    if ((isAnswered || state.revealAll) && !hideFeedback) {
+      card.appendChild(renderDiscussion(q, entry || { isCorrect: null }));
     }
 
     return card;
@@ -983,9 +986,17 @@
     document.addEventListener("click", () => closeAllDropdowns());
 
     els.btnToggleSidebar.addEventListener("click", () => {
-      const isOpen = els.sidebar.classList.toggle("open");
-      els.sidebarBackdrop.classList.toggle("hidden", !isOpen);
-      els.btnToggleSidebar.setAttribute("aria-expanded", String(isOpen));
+      if (window.innerWidth >= 1024) {
+        const appShell = document.querySelector(".app-shell");
+        if (appShell) {
+          const isCollapsed = appShell.classList.toggle("sidebar-collapsed");
+          els.btnToggleSidebar.setAttribute("aria-expanded", String(!isCollapsed));
+        }
+      } else {
+        const isOpen = els.sidebar.classList.toggle("open");
+        els.sidebarBackdrop.classList.toggle("hidden", !isOpen);
+        els.btnToggleSidebar.setAttribute("aria-expanded", String(isOpen));
+      }
     });
 
     els.sidebarBackdrop.addEventListener("click", closeMobileSidebar);
@@ -1023,6 +1034,15 @@
       initOptionOrders(true);
       renderFeed();
     });
+
+    if (els.btnRevealAll) {
+      els.btnRevealAll.addEventListener("click", () => {
+        state.revealAll = !state.revealAll;
+        els.btnRevealAll.classList.toggle("active", state.revealAll);
+        els.btnRevealAll.setAttribute("aria-pressed", String(state.revealAll));
+        renderFeed();
+      });
+    }
 
     els.btnTheme.addEventListener("click", () => {
       const current = document.documentElement.getAttribute("data-theme") || "light";

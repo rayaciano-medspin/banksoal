@@ -4,17 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LATIHAN SOAL UJIAN SEMESTER 3</title>
-  <link rel="icon" type="image/jpeg" href="assets/favicon.jpg?v=1">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=4">
+  <link rel="shortcut icon" type="image/png" href="assets/favicon.png?v=4">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
   <header class="app-header" id="app-header">
     <div class="header-inner">
       <div class="header-top">
         <div class="brand">
-          <button type="button" class="btn-icon btn-sidebar-toggle" id="btn-toggle-sidebar" aria-expanded="false" title="Buka/Tutup Sidebar">
-            ☰ Menu
+          <button type="button" class="btn-icon btn-sidebar-toggle" id="btn-toggle-sidebar" aria-expanded="true" title="Buka/Tutup Filter & Navigasi Soal" aria-label="Buka/Tutup Filter & Navigasi Soal">
+            ☰
           </button>
+          <img src="assets/favicon.png?v=4" alt="Logo" class="brand-logo">
           <div class="brand-row">
             <h1>BANK SOAL INTERAKTIF</h1>
             <span class="course-chip" id="active-course-label">Semua Mata Kuliah</span>
@@ -23,6 +25,9 @@
         <div class="header-actions">
           <button type="button" class="btn-icon" id="btn-sync" title="Sinkronisasi Cloud Antardevice" aria-label="Sinkronisasi Cloud">
             Sync
+          </button>
+          <button type="button" class="btn-icon" id="btn-reveal-all" title="Otomatis tampilkan kunci jawaban & pembahasan untuk filter aktif" aria-pressed="false">
+            Kunci &amp; Pembahasan
           </button>
           <button type="button" class="btn-icon" id="btn-theme" title="Ganti Tema Terang/Gelap" aria-label="Ganti Tema">
             Tema
@@ -201,7 +206,7 @@
 
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-  <script src="database/questions.js?v=7"></script>
+  <script src="database/questions.js?v=8"></script>
   <script src="script.js?v=8"></script>
 </body>
 </html>
