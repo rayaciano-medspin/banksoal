@@ -68,7 +68,11 @@
     gridCount: document.getElementById("grid-count"),
     btnReset: document.getElementById("btn-reset"),
     resetModal: document.getElementById("reset-modal"),
+    resetStep1: document.getElementById("reset-step-1"),
+    resetFilteredCount: document.getElementById("reset-filtered-count"),
+    resetAllCount: document.getElementById("reset-all-count"),
     resetStep2: document.getElementById("reset-step-2"),
+    resetStep2Summary: document.getElementById("reset-step2-summary"),
     resetConfirmInput: document.getElementById("reset-confirm-input"),
     btnResetCancel: document.getElementById("btn-reset-cancel"),
     btnResetConfirm: document.getElementById("btn-reset-confirm"),
@@ -111,7 +115,13 @@
   function updateSyncButtonUI(statusMsg) {
     const syncId = getSyncId();
     if (els.btnSync) {
-      els.btnSync.textContent = syncId ? `Sync: ${syncId}` : "Sync";
+      els.btnSync.innerHTML = syncId
+        ? '<span class="sync-dot connected" aria-hidden="true"></span>Sync'
+        : "Sync";
+      els.btnSync.title = syncId
+        ? `Tersinkron ke cloud (${syncId})`
+        : "Sinkronisasi Cloud";
+      els.btnSync.classList.toggle("active", Boolean(syncId));
     }
     if (els.syncStatusText && statusMsg !== undefined) {
       els.syncStatusText.textContent = statusMsg;
@@ -699,8 +709,11 @@
   }
 
   function isOptionCorrect(q, idx) {
-    if (q.answer === null || q.answer === undefined) return false;
-    return Number(q.answer) === idx;
+    if (q.answer === null || q.answer === undefined || q.answer === "") return true;
+    const ansIdx = Number(q.answer);
+    const optCount = Array.isArray(q.options) ? q.options.length : 0;
+    if (Number.isNaN(ansIdx) || ansIdx < 0 || ansIdx >= optCount) return true;
+    return ansIdx === idx;
   }
 
   function handleAnswer(questionId, selectedIndex) {
@@ -708,7 +721,7 @@
     if (!q) return;
 
     let isCorrect = null;
-    if (selectedIndex !== null && q.answer !== null && q.answer !== undefined) {
+    if (selectedIndex !== null) {
       isCorrect = isOptionCorrect(q, selectedIndex);
     }
 
@@ -1024,9 +1037,25 @@
       }, 150);
     });
 
-    // Two-step Reset Modal (Poin 3c)
+    // Two-step Reset Modal (Poin 3c + Filtered/All Scope)
     els.btnReset.addEventListener("click", () => {
       state.resetStep = 1;
+      const filteredCount = getFilteredQuestions().length;
+      const totalCount = state.orderedQuestions.length;
+      els.resetFilteredCount.textContent = `${filteredCount} soal`;
+      els.resetAllCount.textContent = `${totalCount} soal`;
+
+      const filteredRadio = els.resetStep1.querySelector('input[value="filtered"]');
+      const allRadio = els.resetStep1.querySelector('input[value="all"]');
+      if (filteredCount < totalCount && filteredCount > 0) {
+        filteredRadio.disabled = false;
+        filteredRadio.checked = true;
+      } else {
+        filteredRadio.disabled = filteredCount === 0;
+        allRadio.checked = true;
+      }
+
+      els.resetStep1.classList.remove("hidden");
       els.resetStep2.classList.add("hidden");
       els.resetConfirmInput.value = "";
       els.btnResetConfirm.textContent = "Lanjutkan Reset";
@@ -1038,21 +1067,42 @@
     });
 
     els.btnResetConfirm.addEventListener("click", () => {
+      const selectedScope =
+        (els.resetStep1.querySelector('input[name="reset-scope"]:checked') || {}).value || "all";
+
       if (state.resetStep === 1) {
         state.resetStep = 2;
+        const filtered = getFilteredQuestions();
+        els.resetStep2Summary.textContent =
+          selectedScope === "filtered"
+            ? `Anda akan menghapus progres untuk ${filtered.length} soal sesuai filter aktif.`
+            : `Anda akan menghapus seluruh progres untuk semua ${state.orderedQuestions.length} soal.`;
+        els.resetStep1.classList.add("hidden");
         els.resetStep2.classList.remove("hidden");
-        els.btnResetConfirm.textContent = "Konfirmasi Akhir: Hapus Semua";
+        els.btnResetConfirm.textContent =
+          selectedScope === "filtered" ? "Konfirmasi: Hapus Filter Aktif" : "Konfirmasi: Hapus Semua";
         els.resetConfirmInput.focus();
         return;
       }
+
       if (els.resetConfirmInput.value.trim().toUpperCase() !== "RESET") {
         els.resetConfirmInput.focus();
         return;
       }
-      state.progress = {};
-      state.flagged = {};
-      saveJSON(STORAGE_PROGRESS_KEY, {});
-      saveJSON(STORAGE_FLAGGED_KEY, {});
+
+      if (selectedScope === "filtered") {
+        const filtered = getFilteredQuestions();
+        filtered.forEach((q) => {
+          delete state.progress[q.id];
+          delete state.flagged[q.id];
+        });
+      } else {
+        state.progress = {};
+        state.flagged = {};
+      }
+
+      saveJSON(STORAGE_PROGRESS_KEY, state.progress);
+      saveJSON(STORAGE_FLAGGED_KEY, state.flagged);
       els.resetModal.classList.add("hidden");
       renderFeed();
     });

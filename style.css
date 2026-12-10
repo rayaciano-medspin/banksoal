@@ -1305,3 +1305,64 @@ body {
 .btn-primary:hover {
   background: var(--accent-hover);
 }
+
+/* Reset Scope Options */
+.reset-scope-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.reset-scope-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--bg-subtle);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.reset-scope-option:has(input:checked) {
+  border-color: var(--red-border);
+  background: var(--red-bg);
+}
+
+.reset-scope-option input[type="radio"] {
+  margin-top: 3px;
+  accent-color: var(--red-border);
+}
+
+.reset-scope-option span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.reset-scope-option strong {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.reset-scope-option small {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* Compact Sync Status Dot */
+.sync-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.sync-dot.connected {
+  background: #22c55e;
+  box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.25);
+}

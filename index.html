@@ -151,9 +151,26 @@
   <!-- Two-Step Reset Confirmation Modal -->
   <div class="modal-backdrop hidden" id="reset-modal" role="dialog" aria-modal="true" aria-labelledby="reset-modal-title">
     <div class="modal-card">
-      <h2 id="reset-modal-title">Reset Semua Jawaban?</h2>
-      <p id="reset-modal-desc">Seluruh riwayat jawaban, status benar/salah, dan penanda ragu-ragu akan dihapus. Tindakan ini tidak dapat dibatalkan.</p>
+      <h2 id="reset-modal-title">Reset Progres?</h2>
+      <p id="reset-modal-desc">Pilih cakupan progres yang ingin dihapus (riwayat jawaban, status benar/salah, dan penanda ragu-ragu).</p>
+      <div id="reset-step-1" class="reset-scope-options">
+        <label class="reset-scope-option">
+          <input type="radio" name="reset-scope" value="filtered" checked>
+          <span>
+            <strong>Hanya Sesuai Filter Aktif</strong>
+            <small id="reset-filtered-count">0 soal</small>
+          </span>
+        </label>
+        <label class="reset-scope-option">
+          <input type="radio" name="reset-scope" value="all">
+          <span>
+            <strong>Semua Soal (Reset Total)</strong>
+            <small id="reset-all-count">0 soal</small>
+          </span>
+        </label>
+      </div>
       <div id="reset-step-2" class="reset-step-2 hidden">
+        <p id="reset-step2-summary" class="reset-confirm-label"></p>
         <label for="reset-confirm-input" class="reset-confirm-label">Ketik <strong>RESET</strong> untuk konfirmasi akhir:</label>
         <input type="text" id="reset-confirm-input" class="search-input" placeholder="Ketik RESET" autocomplete="off">
       </div>
