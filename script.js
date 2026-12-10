@@ -27,6 +27,7 @@
     search: "",
     statsScope: "filtered", // "filtered" | "all"
     resetStep: 1,
+    activeIndex: 0,
   };
 
   const els = {
@@ -1160,6 +1161,101 @@
         });
       }
     }
+
+    // Keyboard Navigation
+    function setActiveQuestionIndex(idx, shouldScroll = true) {
+      const cards = els.feed.querySelectorAll(".question-card");
+      if (cards.length === 0) return;
+      const clamped = Math.max(0, Math.min(idx, cards.length - 1));
+      state.activeIndex = clamped;
+      cards.forEach((c, i) => c.classList.toggle("keyboard-active", i === clamped));
+      if (shouldScroll && cards[clamped]) {
+        cards[clamped].scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }
+
+    els.feed.addEventListener("click", (e) => {
+      const card = e.target.closest(".question-card");
+      if (!card) return;
+      const cards = Array.from(els.feed.querySelectorAll(".question-card"));
+      const idx = cards.indexOf(card);
+      if (idx !== -1) setActiveQuestionIndex(idx, false);
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+
+      const tag = (e.target && e.target.tagName) ? e.target.tagName.toUpperCase() : "";
+      const isTyping = tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (e.target && e.target.isContentEditable);
+
+      if (e.key === "Escape") {
+        closeAllDropdowns();
+        if (els.resetModal && !els.resetModal.classList.contains("hidden")) {
+          els.resetModal.classList.add("hidden");
+        }
+        if (els.syncModal && !els.syncModal.classList.contains("hidden")) {
+          els.syncModal.classList.add("hidden");
+        }
+        if (isTyping && e.target.blur) e.target.blur();
+        return;
+      }
+
+      if (isTyping) return;
+
+      const modalOpen =
+        (els.resetModal && !els.resetModal.classList.contains("hidden")) ||
+        (els.syncModal && !els.syncModal.classList.contains("hidden"));
+      if (modalOpen) return;
+
+      if (e.key === "/") {
+        e.preventDefault();
+        if (els.controlsPanel && els.controlsPanel.classList.contains("collapsed")) {
+          els.controlsPanel.classList.remove("collapsed");
+          if (els.btnToggleFilters) els.btnToggleFilters.setAttribute("aria-expanded", "true");
+          if (els.filterChevron) els.filterChevron.textContent = "▾";
+        }
+        if (els.searchInput) els.searchInput.focus();
+        return;
+      }
+
+      const cards = els.feed.querySelectorAll(".question-card");
+      if (cards.length === 0) return;
+
+      if (e.key === "ArrowRight" || e.key === "ArrowDown") {
+        e.preventDefault();
+        setActiveQuestionIndex(state.activeIndex + 1, true);
+        return;
+      }
+
+      if (e.key === "ArrowLeft" || e.key === "ArrowUp") {
+        e.preventDefault();
+        setActiveQuestionIndex(state.activeIndex - 1, true);
+        return;
+      }
+
+      const activeCard = cards[Math.max(0, Math.min(state.activeIndex, cards.length - 1))];
+      if (!activeCard) return;
+
+      const keyUpper = e.key.toUpperCase();
+      const optMap = { A: 0, B: 1, C: 2, D: 3, E: 4, "1": 0, "2": 1, "3": 2, "4": 3, "5": 4 };
+      if (keyUpper in optMap) {
+        const optBtns = activeCard.querySelectorAll(".option-btn");
+        const targetBtn = optBtns[optMap[keyUpper]];
+        if (targetBtn && !targetBtn.disabled) {
+          e.preventDefault();
+          targetBtn.click();
+        }
+        return;
+      }
+
+      if (keyUpper === "F") {
+        const flagBtn = activeCard.querySelector(".btn-flag");
+        if (flagBtn) {
+          e.preventDefault();
+          flagBtn.click();
+        }
+      }
+    });
   }
 
   function init() {
