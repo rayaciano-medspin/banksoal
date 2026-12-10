@@ -1,4 +1,4 @@
-// Database Soal Interaktif — Total: 3753 Soal Unik
+// Database Soal Interaktif — Total: 3729 Soal Unik
 window.QUESTION_BANK = [
   {
     "id": "Q001",
@@ -21141,33 +21141,6 @@ window.QUESTION_BANK = [
     }
   },
   {
-    "id": "PK041",
-    "set": [
-      "Tabulasi",
-      "UAB 1 Neuron"
-    ],
-    "sourceRef": "K3-K4#32",
-    "course": "Patologi Klinik",
-    "topic": "BAB 3 (K3–K4): Pemeriksaan Lab. Keganasan Hematologi",
-    "subtopic": null,
-    "question": "multiple myeloma, kecuali",
-    "options": [
-      "A. puncak monoklonal alfa2 globulin",
-      "B. anemia normokromik normositik",
-      "C. penurunan eGFR",
-      "D. peningkatan serum calcium",
-      "E. jumlah sel plasma sumsum tulang 12%"
-    ],
-    "answer": 0,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "A — puncak monoklonal alfa2 globulin",
-      "mekanisme": "Pada Multiple Myeloma (MM), puncak monoklonal (M-spike) pada elektroforesis protein serum muncul di fraksi gamma globulin, bukan alfa-2 globulin. Temuan lain seperti anemia normokromik normositik, penurunan eGFR, peningkatan kalsium serum (hiperkalsemia), dan sel plasma sumsum tulang 12% (memenuhi kriteria minor: 10-30%) memang dijumpai pada MM.",
-      "eliminasi": "• A: BENAR (KECUALI) - Puncak monoklonal MM berada pada regio gamma globulin, bukan alfa-2 globulin.\n• B: SALAH - Anemia normokromik normositik merupakan temuan umum MM.\n• C: SALAH - Penurunan eGFR / gangguan ginjal merupakan temuan umum MM.\n• D: SALAH - Hiperkalsemia merupakan temuan umum MM.\n• E: SALAH - Jumlah sel plasma sumsum tulang 10-30% (misal 12%) termasuk kriteria minor diagnosis MM.",
-      "rujukan": "PPT 2-3 Pem Lab Keganasan Hematologi (Slide 32-33, 36); Hoffbrand's Essential Haematology"
-    }
-  },
-  {
     "id": "PK042",
     "set": "Tabulasi",
     "sourceRef": "K5#1, K5#2",
@@ -22200,30 +22173,6 @@ window.QUESTION_BANK = [
     }
   },
   {
-    "id": "PK084",
-    "set": "Tabulasi",
-    "sourceRef": "K5#66",
-    "course": "Patologi Klinik",
-    "topic": "BAB 4 (K5): Hemopoisis & Pemeriksaan Darah Tepi",
-    "subtopic": null,
-    "question": "Peningkatan leukosit di darah tepi pada terapi epinefrin diakibatkan :",
-    "options": [
-      "A. Epinefrin sebagai granulocyte stimulating factor",
-      "B. Epinefrin menginduksi hemopoietin",
-      "C. Epinefrin meningkatkan masa hidup leukosit di darah tepi",
-      "D. Marginasi leukosit dari sumsum tulang ke circulating pool",
-      "E. Marginasi leukosit dari marginating pool ke circulating pool"
-    ],
-    "answer": 4,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "E — Marginasi leukosit dari marginating pool ke circulating pool",
-      "mekanisme": "Epinefrin memicu pelepasan neutrofil yang menempel pada dinding endotel pembuluh darah (marginating pool) masuk ke aliran darah bebas (circulating pool), sehingga meningkatkan hitung leukosit darah tepi secara cepat (pseudoneutrofilia/demarginasi).",
-      "eliminasi": "• A: SALAH - Epinefrin bukan G-CSF.\n• B: SALAH - Epinefrin tidak bekerja dengan menginduksi hemopoietin.\n• C: SALAH - Epinefrin tidak memperpanjang masa hidup leukosit.\n• D: SALAH - Perpindahan bukan dari sumsum tulang, melainkan dari marginating pool di pembuluh darah.\n• E: BENAR - Mobilisasi dari marginating pool ke circulating pool meningkatkan hitung leukosit pada terapi epinefrin.",
-      "rujukan": "PPT 4 Homopoiesis dan Pemeriksaan Darah Tepi Rutin (Slide 16-17)"
-    }
-  },
-  {
     "id": "PK085",
     "set": "Tabulasi",
     "sourceRef": "K5#71",
@@ -22907,33 +22856,6 @@ window.QUESTION_BANK = [
       "jawabanTepat": "B — GPIb α — Von Willebrand Factor (VWF)",
       "mekanisme": "Pada kondisi high shear stress (>1000 s^-1) seperti di arteriol dan kapiler, penambatan awal (tethering) trombosit sangat bergantung pada interaksi antara reseptor GPIbα (bagian kompleks GPIb/IX/V) dengan faktor von Willebrand (vWF) yang terikat kolagen.",
       "eliminasi": "• A: SALAH - Tidak menyebutkan ligan vWF.\n• B: BENAR - Interaksi GPIbα dengan vWF krusial pada kondisi high shear.\n• C: SALAH - GPVI-kolagen berperan pada aktivasi/adhesi setelah tethering.\n• D: SALAH - α2β1 (GP Ia/IIa) berikatan dengan kolagen pada low shear.\n• E: SALAH - αIIbβ3-fibrinogen berperan pada agregasi trombosit.",
-      "rujukan": "PPT 7 Pem Lab Gangguan Trombosit dan Vascular; Hoffbrand's Essential Haematology"
-    }
-  },
-  {
-    "id": "PK112",
-    "set": [
-      "Tabulasi",
-      "UAB 1 Neuron"
-    ],
-    "sourceRef": "K8#26",
-    "course": "Patologi Klinik",
-    "topic": "BAB 6 (K8): Pemeriksaan Lab. Gangguan Trombosit & Vaskular",
-    "subtopic": null,
-    "question": "Trombositopenia ditemukan di",
-    "options": [
-      "A. Glanzmann thrombasthenia",
-      "B. Hemofilia A",
-      "C. ITP",
-      "D. Von Willebrand Disease",
-      "E. Bernard-Soulier syndrome"
-    ],
-    "answer": 2,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "C — ITP",
-      "mekanisme": "ITP (Immune Thrombocytopenic Purpura) adalah penyebab klasik trombositopenia akibat destruksi trombosit yang dimediasi antibodi.",
-      "eliminasi": "• A: SALAH - Jumlah trombosit normal pada Glanzmann.\n• B: SALAH - Hemofilia A adalah defisiensi F.VIII dengan jumlah trombosit normal.\n• C: BENAR - Trombositopenia merupakan temuan utama pada ITP.\n• D: SALAH - vWD adalah kelainan faktor von Willebrand.\n• E: SALAH - Bernard-Soulier terutama kelainan adhesi (giant platelets), meski kadang trombositopenia ringan, ITP adalah jawaban paling tepat.",
       "rujukan": "PPT 7 Pem Lab Gangguan Trombosit dan Vascular; Hoffbrand's Essential Haematology"
     }
   },
@@ -24411,33 +24333,6 @@ window.QUESTION_BANK = [
     }
   },
   {
-    "id": "PK173",
-    "set": [
-      "Tabulasi",
-      "UAB 1 Neuron"
-    ],
-    "sourceRef": "K10#40",
-    "course": "Patologi Klinik",
-    "topic": "BAB 8 (K10): Pemeriksaan Lab. Pra Transfusi",
-    "subtopic": null,
-    "question": "Antibody screen pada resipien terdiri dari",
-    "options": [
-      "A. Serum/plasma resipien + screen cell",
-      "B. Serum/plasma resipien + sel A dan sel B donor",
-      "C. Serum/plasma donor + screen cell",
-      "D. Sel A dan sel B resipien + screen cell",
-      "E. Sel A dan sel B donor + screen cell"
-    ],
-    "answer": 0,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "A — Serum/plasma resipien + screen cell",
-      "mekanisme": "Antibody screen pada resipien dilakukan dengan mereaksikan serum/plasma resipien dengan screen cell (panel eritrosit golongan O standar).",
-      "eliminasi": "• A: BENAR - Serum/plasma resipien + screen cell.\n• B: SALAH - Sel A dan B digunakan untuk reverse grouping ABO.\n• C: SALAH - Skrining resipien menggunakan serum resipien.\n• D: SALAH - Tidak menggunakan eritrosit resipien.\n• E: SALAH - Tidak menggunakan eritrosit donor.",
-      "rujukan": "PPT 9 Pem Lab Pra Transfusi dan Penyulit Transfusi; AABB Technical Manual"
-    }
-  },
-  {
     "id": "PK174",
     "set": [
       "Tabulasi",
@@ -24756,30 +24651,6 @@ window.QUESTION_BANK = [
     }
   },
   {
-    "id": "PK187",
-    "set": "Tabulasi",
-    "sourceRef": "K11#18",
-    "course": "Patologi Klinik",
-    "topic": "BAB 9 (K11): Pemeriksaan Lab. HIV",
-    "subtopic": null,
-    "question": "Pemeriksaan infeksi HIV yang digunakan untuk membantu diagnosis pada bayi usia <18 bulan dan dapat mendeteksi provirus adalah",
-    "options": [
-      "A. Pemeriksaan IgA",
-      "B. Pemeriksaan serologi (Anti-HIV)",
-      "C. Pemeriksaan antigen p140",
-      "D. Pemeriksaan PCR-RNA",
-      "E. Pemeriksaan DNA-PCR"
-    ],
-    "answer": 4,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "E — Pemeriksaan DNA-PCR",
-      "mekanisme": "Pada bayi usia < 18 bulan, pemeriksaan DNA-PCR digunakan untuk mendeteksi DNA provirus HIV yang terintegrasi dalam sel limfosit, sehingga tidak terpengaruh oleh antibodi maternal.",
-      "eliminasi": "• A: SALAH - IgA tidak digunakan rutin.\n• B: SALAH - Serologi anti-HIV terganggu antibodi maternal.\n• C: SALAH - Bukan pemeriksaan standar.\n• D: SALAH - PCR-RNA mendeteksi RNA virus bebas, sedangkan provirus dideteksi dengan DNA-PCR.\n• E: BENAR - DNA-PCR mendeteksi provirus pada bayi < 18 bulan.",
-      "rujukan": "PPT 10 Pem Lab HIV"
-    }
-  },
-  {
     "id": "PK188",
     "set": "Tabulasi",
     "sourceRef": "K11#20",
@@ -24876,33 +24747,6 @@ window.QUESTION_BANK = [
       "mekanisme": "Keganasan dan penyakit autoimun dapat menghasilkan antibodi poliklonal atau autoantibodi yang bereaksi silang dengan reagen tes anti-HIV sehingga menimbulkan hasil false positive. Sebaliknya, disfungsi sel B, hipogamaglobulinemia, window period, dan HIV stadium akhir menyebabkan false negative.",
       "eliminasi": "• A: BENAR - Keganasan / penyakit autoimun dapat menyebabkan false positive.\n• B: SALAH - Disfungsi sel B berat menyebabkan false negative.\n• C: SALAH - Hipogamaglobulinemia menyebabkan false negative.\n• D: SALAH - Window period menyebabkan false negative.\n• E: SALAH - Deplesi antibodi stadium akhir menyebabkan false negative.",
       "rujukan": "PPT 10 Pem Lab HIV; Henry's Clinical Diagnosis"
-    }
-  },
-  {
-    "id": "PK192",
-    "set": [
-      "Tabulasi",
-      "UAB 1 Neuron"
-    ],
-    "sourceRef": "K11#24",
-    "course": "Patologi Klinik",
-    "topic": "BAB 9 (K11): Pemeriksaan Lab. HIV",
-    "subtopic": null,
-    "question": "Pemeriksaan HIV pake berapa method",
-    "options": [
-      "A. 1 method",
-      "B. 2 method",
-      "C. 3 method",
-      "D. 4 method",
-      "E. 5 method"
-    ],
-    "answer": 2,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "C — 3 method",
-      "mekanisme": "Diagnosis infeksi HIV di Indonesia menggunakan Strategi III yang mensyaratkan 3 metode/reagen pemeriksaan yang berbeda secara serial.",
-      "eliminasi": "• A: SALAH - 1 metode hanya untuk skrining.\n• B: SALAH - 2 metode tidak cukup untuk diagnosis rutin.\n• C: BENAR - 3 method (Strategi III).\n• D: SALAH - Bukan 4 metode.\n• E: SALAH - Bukan 5 metode.",
-      "rujukan": "PPT 10 Pem Lab HIV"
     }
   },
   {
@@ -26403,30 +26247,6 @@ window.QUESTION_BANK = [
     }
   },
   {
-    "id": "PK255",
-    "set": "Tabulasi",
-    "sourceRef": "K15#13",
-    "course": "Patologi Klinik",
-    "topic": "BAB 13 (K15): Pemeriksaan Lab. Kelainan Hipersensitivitas",
-    "subtopic": null,
-    "question": "Di bawah ini yang merupakan contoh delayed tipe hypersensitivity",
-    "options": [
-      "A. Dermatitis kontak",
-      "B. Alergi",
-      "C. Sistemik anafilaktik",
-      "D. Rinitis alergi",
-      "E. Asma"
-    ],
-    "answer": 0,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "A — Dermatitis kontak",
-      "mekanisme": "Dermatitis kontak alergi merupakan contoh penyakit yang diperantarai oleh reaksi hipersensitivitas tipe lambat (delayed-type hypersensitivity / tipe IV) melalui sel T.",
-      "eliminasi": "• A: BENAR - Dermatitis kontak adalah contoh delayed-type hypersensitivity (tipe IV).\n• B: SALAH - Alergi (atopi) umumnya adalah tipe I.\n• C: SALAH - Anafilaktik sistemik adalah tipe I.\n• D: SALAH - Rinitis alergi adalah tipe I.\n• E: SALAH - Asma alergi klasik adalah tipe I.",
-      "rujukan": "PPT Bab 13 (Lab Exam of Hypersensitivity, Slide 6 & 39)"
-    }
-  },
-  {
     "id": "PK256",
     "set": "Tabulasi",
     "sourceRef": "K15#14",
@@ -26619,30 +26439,6 @@ window.QUESTION_BANK = [
     }
   },
   {
-    "id": "PK264",
-    "set": "Tabulasi",
-    "sourceRef": "K16#7, K16#8, K16#14, K16#15, K16#27",
-    "course": "Patologi Klinik",
-    "topic": "BAB 14 (K16): Pemeriksaan Enzim pada Faal Hati, Jantung & Pankreas",
-    "subtopic": null,
-    "question": "Pemeriksaan laboratorium berikut paling spesifik menentukan kerusakan pada otot jantung terutama pada penyakit jantung koroner adalah:",
-    "options": [
-      "A. CK total",
-      "B. SGOT atau AST",
-      "C. Kreatinin",
-      "D. LDH",
-      "E. Troponin"
-    ],
-    "answer": 4,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "E — Troponin",
-      "mekanisme": "Pada penyakit jantung koroner (sindrom koroner akut / infark miokard), Troponin (cTnI/cTnT) merupakan pemeriksaan laboratorium paling spesifik untuk memastikan adanya kerusakan/nekrosis sel otot jantung.",
-      "eliminasi": "• A: SALAH - CK total tidak spesifik jantung (ada di otot rangka dan otak).\n• B: SALAH - SGOT/AST terdapat di hati, otot rangka, dan eritrosit.\n• C: SALAH - Kreatinin adalah parameter fungsi filtrasi ginjal.\n• D: SALAH - LDH terdapat di hampir semua jaringan sehingga tidak spesifik.\n• E: BENAR - Troponin paling spesifik menentukan kerusakan otot jantung.",
-      "rujukan": "Tietz Fundamentals of Clinical Chemistry; PPT Bab 14 (Cardiac Marker)"
-    }
-  },
-  {
     "id": "PK265",
     "set": "Tabulasi",
     "sourceRef": "K16#9, K16#17, K16#26",
@@ -26667,30 +26463,6 @@ window.QUESTION_BANK = [
     }
   },
   {
-    "id": "PK266",
-    "set": "Tabulasi",
-    "sourceRef": "K16#10, K16#11, K16#30",
-    "course": "Patologi Klinik",
-    "topic": "BAB 14 (K16): Pemeriksaan Enzim pada Faal Hati, Jantung & Pankreas",
-    "subtopic": null,
-    "question": "Jenis enzim creatine kinase paling spesifik untuk jantung adalah:",
-    "options": [
-      "A. Kreatinin",
-      "B. CK Total",
-      "C. CK BB",
-      "D. CK MM",
-      "E. CK MB"
-    ],
-    "answer": 4,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "E — CK MB",
-      "mekanisme": "Isoenzim creatine kinase yang paling spesifik untuk jaringan jantung adalah CK-MB, yang mulai meningkat 4–8 jam setelah onset infark miokard, memuncak pada 12–24 jam, dan kembali normal dalam 48–72 jam.",
-      "eliminasi": "• A: SALAH - Kreatinin adalah produk limbah metabolisme otot untuk menilai fungsi ginjal, bukan enzim CK.\n• B: SALAH - CK total tidak spesifik jantung.\n• C: SALAH - CK-BB spesifik untuk jaringan otak.\n• D: SALAH - CK-MM spesifik untuk otot rangka.\n• E: BENAR - CK-MB adalah isoenzim CK paling spesifik untuk jantung.",
-      "rujukan": "PPT Bab 14 (Slide 13–14); Henry's Clinical Diagnosis"
-    }
-  },
-  {
     "id": "PK267",
     "set": "Tabulasi",
     "sourceRef": "K16#12, K16#16, K16#25, K16#29",
@@ -26712,30 +26484,6 @@ window.QUESTION_BANK = [
       "mekanisme": "Lipase dan amilase sama-sama meningkat pada pankreatitis akut, namun peningkatan lipase jauh lebih spesifik untuk pankreatitis akut karena lipase dominan diproduksi oleh pankreas dan bertahan meningkat lebih lama (hingga 5 hari) dibandingkan amilase yang juga banyak terdapat di kelenjar saliva (meningkat pada parotitis/mumps).",
       "eliminasi": "• A: SALAH - CK-MB adalah penanda kerusakan otot jantung.\n• B: BENAR - Lipase lebih spesifik untuk pankreatitis akut dibandingkan amilase.\n• C: SALAH - Amilase kurang spesifik karena dapat meningkat pada parotitis/mumps.\n• D: SALAH - Tripsin jarang digunakan secara rutin karena keterbatasan metode dan stabilitas.\n• E: SALAH - PCT (prokalsitonin) adalah penanda infeksi bakteri/sepsis.",
       "rujukan": "PPT Bab 14 (Enzyme Tests for Liver, Pancreas, and Heart Disorders, Slide 23 & 25)"
-    }
-  },
-  {
-    "id": "PK268",
-    "set": "Tabulasi",
-    "sourceRef": "K16#13",
-    "course": "Patologi Klinik",
-    "topic": "BAB 14 (K16): Pemeriksaan Enzim pada Faal Hati, Jantung & Pankreas",
-    "subtopic": null,
-    "question": "Pemeriksaan laboratorium paling spesifik untuk mendeteksi kerusakan pankreas terutama pada pankreatitis akut adalah:",
-    "options": [
-      "A. SGOT atau AST",
-      "B. SGPT atau ALT",
-      "C. Alkali Fosfatase",
-      "D. Gamma GT",
-      "E. Lipase"
-    ],
-    "answer": 4,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "E — Lipase",
-      "mekanisme": "Sesuai materi kuliah (Slide 23), peningkatan aktivitas enzim lipase lebih spesifik untuk mendiagnosis pankreatitis akut dibandingkan enzim lainnya.",
-      "eliminasi": "• A: SALAH - SGOT/AST adalah penanda kerusakan hati/jantung/otot.\n• B: SALAH - SGPT/ALT adalah penanda kerusakan hepatosit.\n• C: SALAH - Alkali fosfatase adalah penanda kolestasis/tulang.\n• D: SALAH - Gamma GT adalah penanda traktus biliaris/alkoholisme.\n• E: BENAR - Lipase merupakan pemeriksaan enzim paling spesifik untuk pankreatitis akut.",
-      "rujukan": "PPT Bab 14 (Slide 23 & 25)"
     }
   },
   {
@@ -27006,54 +26754,6 @@ window.QUESTION_BANK = [
     }
   },
   {
-    "id": "PK280",
-    "set": "Tabulasi",
-    "sourceRef": "K17#6",
-    "course": "Patologi Klinik",
-    "topic": "BAB 15 (K17): Pemeriksaan Lab. Kelainan Autoimun (Otoimun)",
-    "subtopic": null,
-    "question": "Di bawah ini merupakan keunggulan dari pemeriksaan Anti-Nuclear Antibody (ANA) metode imunofluoresens indirek, KECUALI:",
-    "options": [
-      "A. Hasil bersifat semikuantitatif berupa titer",
-      "B. Tidak mungkin memberikan hasil positif palsu",
-      "C. Pola fluoresens terbagi menjadi kelompok Nuclear, Cytoplasmic, dan Mitotic",
-      "D. Dapat mendeteksi banyak jenis autoantibodi sekaligus",
-      "E. Pola fluoresens dapat membantu mengarahkan kelompok penyakit autoimun"
-    ],
-    "answer": 1,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "B — Tidak mungkin memberikan hasil positif palsu",
-      "mekanisme": "Keunggulan pemeriksaan ANA metode IFA (HEp-2) adalah dapat mendeteksi banyak jenis autoantibodi sekaligus, hasilnya dilaporkan semikuantitatif berupa titer, dan pola fluoresensnya (Nuclear, Cytoplasmic, Mitotic) membantu mengarahkan penyakit autoimun. Pernyataan bahwa ANA IFA 'tidak mungkin memberikan hasil positif palsu' adalah SALAH karena positif palsu dapat terjadi.",
-      "eliminasi": "• A: SALAH - Benar merupakan keunggulan ANA IFA.\n• B: BENAR (bukan keunggulan / pernyataan salah) - ANA IFA tetap dapat memberikan hasil positif palsu.\n• C: SALAH - Benar merupakan keunggulan/klasifikasi pola ICAP pada ANA IFA.\n• D: SALAH - Benar merupakan keunggulan ANA IFA.\n• E: SALAH - Benar merupakan keunggulan ANA IFA.",
-      "rujukan": "PPT Bab 15 (Lab Tests for Autoimmune Diseases, Slide 25–31)"
-    }
-  },
-  {
-    "id": "PK281",
-    "set": "Tabulasi",
-    "sourceRef": "K17#7",
-    "course": "Patologi Klinik",
-    "topic": "BAB 15 (K17): Pemeriksaan Lab. Kelainan Autoimun (Otoimun)",
-    "subtopic": null,
-    "question": "Yang bukan merupakan marker untuk autoimun disease Anti Phospholipase...",
-    "options": [
-      "A. Anti Rhematoid Antibody",
-      "B. IgG dan IgM Anti Cardiolipin antibody",
-      "C. IgG dan IgM Anti B glikoprotein I antibody",
-      "D. Lupus antikoagulan",
-      "E. Antiphospatidilserin antibody"
-    ],
-    "answer": 0,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "A — Anti Rhematoid Antibody",
-      "mekanisme": "Penanda serologis untuk Antiphospholipid Syndrome (APS) adalah aCL IgG/IgM, anti-β2-glikoprotein I IgG/IgM, Lupus Anticoagulant, serta antibodi antifosfolipid lain seperti antiphosphatidylserine. Anti-Rheumatoid Antibody (RF) bukan merupakan marker APS melainkan untuk Rheumatoid Arthritis.",
-      "eliminasi": "• A: BENAR - Anti-Rheumatoid Antibody bukan marker untuk APS.\n• B: SALAH - aCL IgG/IgM adalah marker kriteria APS.\n• C: SALAH - Anti-β2GPI IgG/IgM adalah marker kriteria APS.\n• D: SALAH - Lupus antikoagulan adalah marker kriteria APS.\n• E: SALAH - Antiphosphatidylserine adalah antibodi antifosfolipid yang terkait APS.",
-      "rujukan": "PPT Bab 15 (Lab Tests for Autoimmune Diseases, Slide 12, 17, 20)"
-    }
-  },
-  {
     "id": "PK282",
     "set": [
       "Tabulasi",
@@ -27126,54 +26826,6 @@ window.QUESTION_BANK = [
       "mekanisme": "Pemeriksaan ANA metode IFA melaporkan titer semikuantitatif, menampilkan pola fluoresens (homogen, speckled, sentromer, dll.) yang dikelompokkan dalam ICAP menjadi Nuclear, Cytoplasmic, dan Mitotic, serta mendeteksi >100 autoantigen. Namun metode ini DAPAT memberikan hasil positif palsu (misalnya pada orang sehat, infeksi, atau usia lanjut).",
       "eliminasi": "• A: SALAH (pernyataan benar) - ANA IFA bersifat semikuantitatif dalam bentuk titer.\n• B: SALAH (pernyataan benar) - Pola ANA IFA mencakup homogen, speckled, sentromer, dll.\n• C: BENAR (pernyataan SALAH) - ANA IFA dapat memberikan hasil positif palsu.\n• D: SALAH (pernyataan benar) - Sel HEp-2 mengandung >100 autoantigen sehingga mendeteksi berbagai autoantibodi.\n• E: SALAH (pernyataan benar) - ICAP mengelompokkan pola menjadi Nuclear, Cytoplasmic, dan Mitotic.",
       "rujukan": "PPT Bab 15 (Lab Tests for Autoimmune Diseases, Slide 25–35)"
-    }
-  },
-  {
-    "id": "PK285",
-    "set": "Tabulasi",
-    "sourceRef": "K17#15",
-    "course": "Patologi Klinik",
-    "topic": "BAB 15 (K17): Pemeriksaan Lab. Kelainan Autoimun (Otoimun)",
-    "subtopic": null,
-    "question": "Pemeriksaan Anti-Nuclear Antibody (ANA) dapat dilakukan dengan metode Imunofluoresensi (IFA). Pernyataan yang SALAH mengenai metode ini adalah:",
-    "options": [
-      "A. Tidak mungkin memberikan hasil positif palsu",
-      "B. Pola fluoresens dikelompokkan menjadi Nuclear, Cytoplasmic, dan Mitotic",
-      "C. Hasil dilaporkan secara semikuantitatif dalam bentuk titer",
-      "D. Pola fluoresens membantu mengarahkan jenis penyakit autoimun",
-      "E. Dapat mendeteksi berbagai macam autoantibodi"
-    ],
-    "answer": 0,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "A — Tidak mungkin memberikan hasil positif palsu",
-      "mekanisme": "Pernyataan yang salah mengenai pemeriksaan ANA metode IFA adalah klaim bahwa metode ini tidak mungkin memberikan hasil positif palsu. Pada kenyataannya, ANA IFA dapat positif pada sekitar 5–15% individu sehat (terutama lansia), infeksi kronis, atau penggunaan obat tertentu.",
-      "eliminasi": "• A: BENAR (pernyataan SALAH) - ANA IFA tetap dapat memberikan hasil positif palsu.\n• B: SALAH (pernyataan benar) - Pola fluoresens dikelompokkan menjadi Nuclear, Cytoplasmic, dan Mitotic.\n• C: SALAH (pernyataan benar) - Hasil dilaporkan secara semikuantitatif dalam bentuk titer.\n• D: SALAH (pernyataan benar) - Pola fluoresens membantu mengarahkan jenis penyakit autoimun.\n• E: SALAH (pernyataan benar) - Dapat mendeteksi berbagai macam autoantibodi.",
-      "rujukan": "PPT Bab 15 (Lab Tests for Autoimmune Diseases, Slide 25–35)"
-    }
-  },
-  {
-    "id": "PK286",
-    "set": "Tabulasi",
-    "sourceRef": "K17#16",
-    "course": "Patologi Klinik",
-    "topic": "BAB 15 (K17): Pemeriksaan Lab. Kelainan Autoimun (Otoimun)",
-    "subtopic": null,
-    "question": "Yang bukan termasuk pemeriksaan untuk autoimun hepatitis",
-    "options": [
-      "A. anti dsDNA",
-      "B. ANA",
-      "C. SMA",
-      "D. LKM",
-      "E. SLA/LP"
-    ],
-    "answer": 0,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "A — anti dsDNA",
-      "mekanisme": "Panel autoantibodi untuk Autoimmune Hepatitis (AIH) meliputi ANA, SMA (Smooth Muscle Antibody), LKM (Liver-Kidney Microsomal), dan SLA/LP. Anti-dsDNA merupakan penanda spesifik untuk Systemic Lupus Erythematosus (SLE).",
-      "eliminasi": "• A: BENAR - Anti-dsDNA adalah pemeriksaan untuk SLE, bukan Autoimmune Hepatitis.\n• B: SALAH - ANA digunakan pada AIH tipe 1.\n• C: SALAH - SMA digunakan pada AIH tipe 1.\n• D: SALAH - LKM digunakan pada AIH tipe 2.\n• E: SALAH - SLA/LP adalah autoantibodi spesifik untuk AIH.",
-      "rujukan": "PPT Bab 15 (Slide 44); Henry's Clinical Diagnosis"
     }
   },
   {
@@ -27765,30 +27417,6 @@ window.QUESTION_BANK = [
       "mekanisme": "Matriks ekstraseluler (ECM) subendotel pembuluh darah yang berperan dalam adhesi trombosit dan integritas endotel tersusun atas kolagen (terutama tipe IV, I, III), faktor von Willebrand (vWF), fibronektin, laminin, dan trombospondin. Elastin terutama menyusun lamina elastika interna dan tunika media pembuluh darah, bukan komponen adhesif utama membran basalis subendotel.",
       "eliminasi": "• A: SALAH - vWF disintesis sel endotel dan tersimpan di matriks subendotel untuk adhesi trombosit.\n• B: SALAH - Trombospondin (tertulis 'Trombospon') merupakan glikoprotein adhesif matriks ekstraseluler subendotel.\n• C: SALAH - Fibronectin merupakan komponen glikoprotein penyusun matriks ekstraseluler subendotel.\n• D: BENAR - Elastin terutama menyusun lamina elastika dan tunika media, bukan komponen utama membran basalis/ECM subendotel.\n• E: SALAH - Kolagen adalah komponen struktural utama matriks subendotel.",
       "rujukan": "Henry's Clinical Diagnosis (Hemostasis & Vascular System); Robbins Pathologic Basis of Disease"
-    }
-  },
-  {
-    "id": "PK311",
-    "set": "Tabulasi",
-    "sourceRef": "K19#19",
-    "course": "Patologi Klinik",
-    "topic": "BAB 17 (K19): Gangguan Asam Basa / Elektrolit",
-    "subtopic": null,
-    "question": "Organ utama yang berperan mengontrol kadar bikarbonat (HCO3-) dalam tubuh adalah:",
-    "options": [
-      "A. Kulit",
-      "B. Ginjal",
-      "C. Paru-paru",
-      "D. Hati",
-      "E. Pankreas"
-    ],
-    "answer": 1,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "B — Ginjal",
-      "mekanisme": "Ginjal merupakan organ utama yang mengontrol kadar bikarbonat (HCO3-) dalam darah dengan mereabsorpsi hampir seluruh HCO3- yang terfiltrasi di tubulus proksimal serta membentuk HCO3- baru bersamaan dengan ekskresi ion H+.",
-      "eliminasi": "• A: SALAH - Kulit tidak mengatur kadar HCO3- tubuh.\n• B: BENAR - Ginjal mengatur reabsorpsi dan regenerasi HCO3-.\n• C: SALAH - Paru-paru mengatur pCO2, bukan kadar HCO3- secara langsung.\n• D: SALAH - Hati bukan pengatur utama kadar HCO3- sistemik.\n• E: SALAH - Pankreas hanya mensekresi bikarbonat ke lumen usus.",
-      "rujukan": "PPT 18 Pem Lab Gangguan Asam Basa & Elektrolit (Slide 8)"
     }
   },
   {
@@ -28752,30 +28380,6 @@ window.QUESTION_BANK = [
     }
   },
   {
-    "id": "PK351",
-    "set": "Tabulasi",
-    "sourceRef": "K20#38, K20#44, K20#83, K20#86, K20#126",
-    "course": "Patologi Klinik",
-    "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
-    "subtopic": null,
-    "question": "Definisi acute kidney injury:",
-    "options": [
-      "A. Penurunan kreatinin serum ≥ 50% atau 1.5 x awal",
-      "B. Produksi urine > 0.5 ml/jam selama 3 jam",
-      "C. Peningkatan kreatinin serum ≥ 0.3 mg/dl (absolut)",
-      "D. Penurunan fungsi ginjal secara mendadak dalam 72 jam",
-      "E. Peningkatan kreatinin serum > 1mg/dl"
-    ],
-    "answer": 2,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "C — Peningkatan kreatinin serum ≥ 0.3 mg/dl (absolut)",
-      "mekanisme": "Menurut kriteria KDIGO dan AKIN, salah satu kriteria diagnostik Acute Kidney Injury (AKI) adalah peningkatan absolut kreatinin serum >= 0,3 mg/dL dalam waktu 48 jam.",
-      "eliminasi": "• A: SALAH - Seharusnya peningkatan (bukan penurunan) kreatinin serum >= 50% atau 1,5x awal.\n• B: SALAH - Seharusnya produksi urin < 0,5 mL/kg/jam selama >= 6 jam.\n• C: BENAR - Peningkatan absolut kreatinin serum >= 0,3 mg/dL merupakan kriteria baku AKI.\n• D: SALAH - Bukan definisi baku KDIGO/AKIN.\n• E: SALAH - Ambang absolutnya adalah >= 0,3 mg/dL, bukan > 1 mg/dL.",
-      "rujukan": "KDIGO / AKIN Criteria for AKI; Henry's Clinical Diagnosis"
-    }
-  },
-  {
     "id": "PK352",
     "set": "Tabulasi",
     "sourceRef": "K20#39",
@@ -29229,30 +28833,6 @@ window.QUESTION_BANK = [
     }
   },
   {
-    "id": "PK370",
-    "set": "Tabulasi",
-    "sourceRef": "K20#84",
-    "course": "Patologi Klinik",
-    "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
-    "subtopic": null,
-    "question": "Sampel urine manakah yang terbaik untuk urinalisis?",
-    "options": [
-      "A. Urine 2 jam post prandial",
-      "B. Urine segar",
-      "C. Urine pertama pagi hari",
-      "D. Urine acak",
-      "E. Urine 24 jam"
-    ],
-    "answer": 2,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "C — Urine pertama pagi hari",
-      "mekanisme": "Urin pertama pagi hari (first morning urine) merupakan spesimen terbaik untuk urinalisis karena lebih pekat/terkonsentrasi, memiliki pH asam yang menstabilkan sedimen, dan ideal untuk mendeteksi analit maupun bakteriuria.",
-      "eliminasi": "• A: SALAH - Urin 2 jam PP khusus untuk evaluasi glukosuria.\n• B: SALAH - Urin segar adalah syarat waktu pemeriksaan, bukan jenis waktu pengambilan spesifik sebaik urin pertama pagi.\n• C: BENAR - Urin pertama pagi hari adalah spesimen terbaik untuk urinalisis.\n• D: SALAH - Urin acak/sewaktu konsentrasinya bervariasi.\n• E: SALAH - Urin 24 jam hanya untuk pengukuran kuantitatif.",
-      "rujukan": "PPT 19 Urinalisis (Slide 20); Strasinger Urinalysis and Body Fluids (Ch. 3)"
-    }
-  },
-  {
     "id": "PK371",
     "set": "Tabulasi",
     "sourceRef": "K20#85",
@@ -29322,30 +28902,6 @@ window.QUESTION_BANK = [
       "mekanisme": "Keluhan anyang-anyangan (polakisuria/urgensi) disertai nyeri dan rasa panas saat BAK (disuria) tanpa demam pada wanita muda sangat khas untuk sistitis akut (ISK bawah). Pemeriksaan laboratorium lini pertama untuk menegakkan diagnosis adalah urinalisis lengkap (mencari leukosituria, nitrit positif, bakteriuria).",
       "eliminasi": "• A: SALAH - Darah lengkap tidak spesifik untuk diagnosis sistitis tanpa demam.\n• B: BENAR - Urinalisis lengkap adalah pemeriksaan diagnostik awal utama untuk keluhan ISK.\n• C: SALAH - Tes feses tidak relevan dengan keluhan saluran kemih.\n• D: SALAH - Tes bilirubin untuk kelainan hepatobilier/hemolitik.\n• E: SALAH - Tes faal hati tidak relevan.",
       "rujukan": "PPT 19 Urinalisis (Slide 3, 12, 13); Strasinger Urinalysis and Body Fluids"
-    }
-  },
-  {
-    "id": "PK374",
-    "set": "Tabulasi",
-    "sourceRef": "K20#98",
-    "course": "Patologi Klinik",
-    "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
-    "subtopic": null,
-    "question": "Magnification for urine sediment",
-    "options": [
-      "A. 200x",
-      "B. 300x",
-      "C. 400x",
-      "D. 1000x",
-      "E. 100x"
-    ],
-    "answer": 2,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "C — 400x",
-      "mekanisme": "Pembesaran standar pada mikroskop untuk memeriksa dan menghitung elemen seluler sedimen urin (eritrosit, leukosit, epitel transisional/tubulus) adalah 400x (High Power Field / LPB), sedangkan 100x (LPF) digunakan untuk skrining dan hitung torak.",
-      "eliminasi": "• A: SALAH - 200x bukan pembesaran standar rutin.\n• B: SALAH - 300x bukan pembesaran standar.\n• C: BENAR - 400x (HPF) adalah pembesaran standar utama sedimen urin.\n• D: SALAH - 1000x menggunakan minyak imersi untuk bakteri/hematologi.\n• E: SALAH - 100x (LPF) digunakan untuk torak dan epitel skuamosa.",
-      "rujukan": "Strasinger Urinalysis and Body Fluids (Ch. 6)"
     }
   },
   {
@@ -29529,33 +29085,6 @@ window.QUESTION_BANK = [
     }
   },
   {
-    "id": "PK382",
-    "set": [
-      "Tabulasi",
-      "UAB 1 Neuron"
-    ],
-    "sourceRef": "K20#121",
-    "course": "Patologi Klinik",
-    "topic": "BAB 18 (K20): Urinalisis (Kimia + Fisik) & Pemeriksaan Lab. Gangguan Ginjal",
-    "subtopic": null,
-    "question": "Bahan eksogen yang paling ideal untuk mengukur laju filtrasi glomerulus (GFR) adalah:",
-    "options": [
-      "A. Inulin",
-      "B. Kreatinin",
-      "C. Cystatin C",
-      "D. Ureum",
-      "E. Asam urat"
-    ],
-    "answer": 0,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "A — Inulin",
-      "mekanisme": "Inulin adalah bahan eksogen yang paling ideal (gold standard) untuk mengukur Laju Filtrasi Glomerulus (GFR) karena difiltrasi bebas di glomerulus serta tidak direabsorpsi, tidak disekresi, dan tidak dimetabolisme di tubulus ginjal.",
-      "eliminasi": "• A: BENAR - Inulin adalah baku emas eksogen pengukur GFR.\n• B: SALAH - Kreatinin adalah bahan endogen dan sedikit disekresi di tubulus.\n• C: SALAH - Cystatin C adalah protein endogen.\n• D: SALAH - Ureum adalah bahan endogen yang direabsorpsi di tubulus.\n• E: SALAH - Asam urat adalah hasil metabolisme purin endogen yang direabsorpsi dan disekresi di tubulus.",
-      "rujukan": "Henry's Clinical Diagnosis (Renal Function)"
-    }
-  },
-  {
     "id": "PK383",
     "set": "Tabulasi",
     "sourceRef": "K21#1",
@@ -29649,33 +29178,6 @@ window.QUESTION_BANK = [
       "mekanisme": "CA 19-9 adalah antigen karbohidrat (turunan sialylated Lewis-a) yang paling sering digunakan sebagai penanda tumor untuk karsinoma pankreas (sensitivitas 70–90% dan spesifisitas 68–91% pada cut-off 37 kU/L, Slide 9–10). Positif palsu dapat terjadi pada obstruksi bilier jinak, pankreatitis akut/kronis, kolangitis, dan sirosis.",
       "eliminasi": "• A: SALAH - SCLC (Small Cell Lung Carcinoma) menggunakan penanda NSE dan Pro-GRP.\n• B: SALAH - Choriocarcinoma menggunakan penanda beta-hCG.\n• C: BENAR - CA 19-9 merupakan penanda tumor utama untuk karsinoma pankreas.\n• D: SALAH - Karsinoma testis menggunakan AFP, beta-hCG, dan LDH.\n• E: SALAH - Karsinoma ovarium menggunakan penanda utama CA 125 dan HE4.",
       "rujukan": "PPT Bab 19 (20 Pem Lab Penanda Tumor) Slide 5, 9–10; Tietz Fundamentals of Clinical Chemistry"
-    }
-  },
-  {
-    "id": "PK387",
-    "set": [
-      "Tabulasi",
-      "UAB 1 Neuron"
-    ],
-    "sourceRef": "K21#5, K21#27",
-    "course": "Patologi Klinik",
-    "topic": "BAB 19 (K21): Pemeriksaan Lab. Penanda Tumor",
-    "subtopic": null,
-    "question": "Ca 19-9 sering meningkat pada karsinoma:",
-    "options": [
-      "A. Karsinoma paru jenis Non Small Cell Lung Ca (NSCLC)",
-      "B. Karsinoma pankreas",
-      "C. Karsinoma Hepatosellular",
-      "D. Karsinoma mamma",
-      "E. Karsinoma testis"
-    ],
-    "answer": 1,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "B — Karsinoma pankreas",
-      "mekanisme": "CA 19-9 paling sering meningkat pada karsinoma pankreas (dan juga karsinoma bilier/kolorektal). Pada cut-off 37 kU/L, CA 19-9 memiliki sensitivitas ~81% dan spesifisitas ~90% untuk mendeteksi karsinoma pankreas.",
-      "eliminasi": "• A: SALAH - NSCLC menggunakan CYFRA 21-1, SCC-Ag, dan CEA.\n• B: BENAR - CA 19-9 sering meningkat pada karsinoma pankreas.\n• C: SALAH - Karsinoma hepatoseluler menggunakan penanda utama AFP.\n• D: SALAH - Karsinoma mammae menggunakan CA 15-3, BR 27.29, dan CEA.\n• E: SALAH - Karsinoma testis menggunakan AFP, beta-hCG, dan LDH.",
-      "rujukan": "PPT Bab 19 (20 Pem Lab Penanda Tumor) Slide 5, 9–10; Henry's Clinical Diagnosis"
     }
   },
   {
@@ -30696,30 +30198,6 @@ window.QUESTION_BANK = [
       "mekanisme": "Pada tes Rivalta, larutan asam asetat glasial dalam akuades diatur hingga pH 4–6, yang merupakan titik isoelektrik (isoelectric point / IEP) protein (Slide 16, 105). Pada titik isoelektrik, muatan netto protein menjadi nol sehingga kelarutannya minimal dan protein mengalami presipitasi/pengendapan.",
       "eliminasi": "• A: SALAH - Protein bersifat amfoter (zwitterion), bukan semata-mata asam.\n• B: SALAH - Protein bersifat amfoter, bukan semata-mata basa.\n• C: SALAH - Presipitasi terjadi karena mekanisme fisikokimia titik isoelektrik, bukan intervensi metode.\n• D: SALAH - Presipitasi justru terjadi saat muatan netto protein seimbang (nol) pada titik isoelektrik.\n• E: BENAR - Protein mengalami presipitasi pada larutan asam (pH 4–6) karena berada pada titik isoelektriknya (IEP).",
       "rujukan": "PPT Bab 23 (24 Pem Lab Transudat Eksudat) Slide 16, 105"
-    }
-  },
-  {
-    "id": "PK430",
-    "set": "Tabulasi",
-    "sourceRef": "K25#17, K25#21",
-    "course": "Patologi Klinik",
-    "topic": "BAB 23 (K25): Pemeriksaan Lab. Transudat dan Eksudat",
-    "subtopic": null,
-    "question": "Gambaran makroskopis atau karakteristik khas dari cairan transudat adalah:",
-    "options": [
-      "A. Purulen",
-      "B. Berawan keruh dan kental",
-      "C. Jernih kekuningan pucat",
-      "D. Tenggelam pekat pada uji Rivalta",
-      "E. Hemoragik dengan bekuan spontan"
-    ],
-    "answer": 2,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "C — Jernih kekuningan pucat",
-      "mekanisme": "Gambaran makroskopis khas cairan transudat adalah jernih, encer, berwarna kekuningan pucat, tidak berbau, dan tidak membentuk bekuan (Slide 12, 56, 98).",
-      "eliminasi": "• A: SALAH - Purulen adalah ciri eksudat (empiema).\n• B: SALAH - Berawan keruh dan kental adalah ciri eksudat.\n• C: BENAR - Transudat khas tampak jernih kekuningan pucat.\n• D: SALAH - Tenggelam pekat pada uji Rivalta adalah ciri eksudat.\n• E: SALAH - Hemoragik dengan bekuan spontan adalah ciri eksudat.",
-      "rujukan": "PPT Bab 23 (24 Pem Lab Transudat Eksudat) Slide 12, 56, 98"
     }
   },
   {
@@ -32139,30 +31617,6 @@ window.QUESTION_BANK = [
     }
   },
   {
-    "id": "PK489",
-    "set": "Tabulasi",
-    "sourceRef": "K29#3",
-    "course": "Patologi Klinik",
-    "topic": "BAB 27 (K29): Pemeriksaan Lab. Gangguan Tiroid",
-    "subtopic": null,
-    "question": "Diagnosis terjadinya relaps (kekambuhan) kanker tiroid dengan pemeriksaan:",
-    "options": [
-      "A. Tiroksin",
-      "B. Tirotropin",
-      "C. Triiodotironin",
-      "D. Tiroglobulin",
-      "E. Thyroidal peroxidase"
-    ],
-    "answer": 3,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "D — Tiroglobulin",
-      "mekanisme": "Pemantauan relaps/kekambuhan kanker tiroid berdiferensiasi pasca terapi dilakukan dengan mengukur kadar tiroglobulin (Tg) serum.",
-      "eliminasi": "• A: SALAH - Tiroksin (T4) adalah hormon tiroid, bukan penanda relaps.\n• B: SALAH - Tirotropin (TSH) adalah hormon hipofisis.\n• C: SALAH - Triiodotironin (T3) adalah hormon tiroid aktif.\n• D: BENAR - Tiroglobulin adalah penanda kekambuhan kanker tiroid.\n• E: SALAH - Thyroidal peroxidase (TPO) terkait penyakit tiroid autoimun.",
-      "rujukan": "PPT Bab 27 (Pem Lab Gangguan Tiroid)"
-    }
-  },
-  {
     "id": "PK490",
     "set": [
       "Tabulasi",
@@ -32336,30 +31790,6 @@ window.QUESTION_BANK = [
       "jawabanTepat": "C — TSH meningkat, fT4 meningkat, fT3 meningkat",
       "mekanisme": "Pada hipertiroidisme sekunder (sentral), peningkatan sekresi TSH dari hipofisis mendorong peningkatan kadar fT4 dan fT3 serum.",
       "eliminasi": "• A: SALAH - Ini adalah gambaran hipotiroidisme subklinis.\n• B: SALAH - Ini adalah gambaran hipertiroidisme primer.\n• C: BENAR - TSH, fT4, dan fT3 meningkat secara bersamaan.\n• D: SALAH - Tidak lengkap.\n• E: SALAH - Ini adalah gambaran hipertiroidisme subklinis.",
-      "rujukan": "PPT Bab 27 (Pem Lab Gangguan Tiroid)"
-    }
-  },
-  {
-    "id": "PK497",
-    "set": "Tabulasi",
-    "sourceRef": "K29#18",
-    "course": "Patologi Klinik",
-    "topic": "BAB 27 (K29): Pemeriksaan Lab. Gangguan Tiroid",
-    "subtopic": null,
-    "question": "Hasil pemeriksaan yang mendukung hipertiroidisme sekunder?",
-    "options": [
-      "A. ft4 meningkat ft3 normal TSH menurun",
-      "B. ft4 meningkat ft3 meningkat TSH menurun",
-      "C. ft4 meningkat ft3 normal TSH meningkat",
-      "D. ft4 meningkat ft3 meningkat TSH meningkat",
-      "E. ft4 meningkat ft3 menurun TSH meningkat"
-    ],
-    "answer": 3,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "D — ft4 meningkat ft3 meningkat TSH meningkat",
-      "mekanisme": "Hipertiroidisme sekunder ditandai oleh peningkatan TSH (dari hipofisis) yang menyebabkan peningkatan fT4 dan fT3.",
-      "eliminasi": "• A: SALAH - TSH menurun pada hipertiroid primer.\n• B: SALAH - TSH menurun pada hipertiroid primer.\n• C: SALAH - fT3 juga meningkat.\n• D: BENAR - fT4, fT3, dan TSH semuanya meningkat.\n• E: SALAH - fT3 tidak menurun.",
       "rujukan": "PPT Bab 27 (Pem Lab Gangguan Tiroid)"
     }
   },
@@ -33140,30 +32570,6 @@ window.QUESTION_BANK = [
       "jawabanTepat": "E — Bila pernyataan 1, 2, 3, dan 4 benar",
       "mekanisme": "Reverse algorithm pada pemeriksaan sifilis digunakan karena: (1) tersedianya tes treponemal otomatis (EIA/CIA) yang cepat untuk sampel banyak, (2) mampu mendeteksi sifilis lebih dini atau sifilis laten, (3) menggunakan dua metode (treponemal diikuti non-treponemal), dan (4) sangat efisien untuk skrining massal seperti pada donor darah.",
       "eliminasi": "• A: SALAH - Pernyataan 4 juga benar.\n• B: SALAH - Pernyataan 2 dan 4 juga benar.\n• C: SALAH - Pernyataan 1 dan 3 juga benar.\n• D: SALAH - Pernyataan 1, 2, dan 3 juga benar.\n• E: BENAR - Keempat pernyataan tersebut benar.",
-      "rujukan": "PPT Bab 32 (Penyakit Kelamin / Sifilis)"
-    }
-  },
-  {
-    "id": "PK530",
-    "set": "Tabulasi",
-    "sourceRef": "K34#13",
-    "course": "Patologi Klinik",
-    "topic": "BAB 32 (K34): Pemeriksaan Serologi Penyakit Kelamin",
-    "subtopic": null,
-    "question": "Bahan apa yang pada RPR (rapid plasma reagin) dan VDRL (Venral research labolatory test) untuk sfilis?",
-    "options": [
-      "A. Antibodi spesifik",
-      "B. Cardiolipin - lecitin",
-      "C. Treponema pallidum",
-      "D. Lecitin - kolesterol",
-      "E. Reagin"
-    ],
-    "answer": 4,
-    "media": null,
-    "discussion": {
-      "jawabanTepat": "E — Reagin",
-      "mekanisme": "Uji RPR dan VDRL mendeteksi antibodi reagin (antibodi non-spesifik terhadap kardiolipin) dalam serum pasien.",
-      "eliminasi": "• A: SALAH - Antibodi spesifik dideteksi oleh uji treponemal.\n• B: SALAH - Kardiolipin-lesitin adalah komponen reagen.\n• C: SALAH - Tidak mendeteksi bakteri secara langsung.\n• D: SALAH - Lesitin-kolesterol adalah komponen reagen.\n• E: BENAR - RPR dan VDRL mendeteksi reagin.",
       "rujukan": "PPT Bab 32 (Penyakit Kelamin / Sifilis)"
     }
   },
