@@ -1400,3 +1400,414 @@ body {
   object-fit: cover;
   flex-shrink: 0;
 }
+
+/* Multiline Discussion Paragraphs */
+.discussion-body p {
+  white-space: pre-line;
+  margin-top: 0;
+  line-height: 1.55;
+}
+
+/* Multi-select Options */
+.multi-hint {
+  margin-bottom: 10px;
+  padding: 7px 11px;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  background: var(--bg-subtle);
+  border: 1px dashed var(--border-strong);
+  border-radius: 8px;
+}
+
+.option-btn.opt-selected {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.option-btn.opt-selected .option-key {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+
+.btn-submit-multi {
+  margin-top: 10px;
+}
+
+.btn-submit-multi:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+/* Essay Input & Self-Check */
+.essay-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.essay-input {
+  width: 100%;
+  min-height: 78px;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--text-primary);
+  background: var(--bg-subtle);
+  border: 1.5px solid var(--border-strong);
+  border-radius: 10px;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.essay-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  background: var(--bg-card);
+}
+
+.essay-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-self-check {
+  padding: 8px 14px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.btn-self-correct:hover,
+.btn-self-correct.active {
+  background: var(--green-bg);
+  border-color: var(--green-border);
+  color: var(--green-text);
+}
+
+.btn-self-incorrect:hover,
+.btn-self-incorrect.active {
+  background: var(--red-bg);
+  border-color: var(--red-border);
+  color: var(--red-text);
+}
+
+.essay-eval {
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.83rem;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-subtle);
+}
+
+.essay-eval.eval-pass {
+  border-color: var(--green-border);
+  background: var(--green-bg);
+  color: var(--green-text);
+}
+
+.essay-eval.eval-miss {
+  border-color: var(--amber-border);
+  background: var(--amber-bg);
+  color: var(--amber-text);
+}
+
+.essay-eval-summary {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.essay-eval-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.eval-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.eval-chip.hit {
+  background: var(--green-badge);
+  color: var(--green-text);
+}
+
+.eval-chip.miss {
+  background: var(--bg-card);
+  color: var(--text-muted);
+  border: 1px dashed var(--border-strong);
+}
+
+
+
+/* ==========================================================================
+   UI/UX PROMAX REVISION v9
+   ========================================================================== */
+
+/* Compact Stats in Header */
+.stat-compact {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  background: var(--bg-pill);
+  padding: 3px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+}
+.stat-compact.stat-c strong { color: var(--green-text); }
+.stat-compact.stat-i strong { color: var(--red-text); }
+
+/* Sidebar Width Optimization */
+@media (min-width: 1024px) {
+  .app-shell {
+    grid-template-columns: 300px 1fr;
+  }
+}
+
+/* Jump to Number */
+.jump-wrap {
+  display: flex;
+  gap: 6px;
+}
+.jump-input {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 8px;
+  font-size: 0.82rem;
+}
+.btn-jump {
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+/* Grouped Question Grid */
+.grid-topic-group {
+  grid-column: 1 / -1;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-top: 6px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.grid-cell.active-cell {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+/* Card Hierarchy & Option Click Area */
+.card-subtitle {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.card-actions-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-bookmark {
+  background: var(--bg-subtle);
+  color: var(--text-muted);
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  padding: 3px 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-bookmark.bookmarked {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.option-btn {
+  padding: 13px 15px;
+  transition: transform 0.1s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.option-btn:active:not(:disabled) {
+  transform: scale(0.99);
+}
+
+/* Card Footer Prev/Next */
+.card-nav-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-color);
+  gap: 8px;
+}
+
+.btn-card-nav {
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-card-nav:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.btn-card-nav:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Collapsible Discussion */
+.discussion-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.btn-toggle-discussion {
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  color: var(--text-secondary);
+  border-radius: 6px;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.discussion-body.collapsed {
+  display: none;
+}
+
+/* Focus Mode */
+body.focus-mode .sidebar,
+body.focus-mode .stats-row,
+body.focus-mode #btn-toggle-sidebar,
+body.focus-mode #btn-settings,
+body.focus-mode #btn-sync {
+  display: none !important;
+}
+
+body.focus-mode .app-shell {
+  grid-template-columns: 1fr !important;
+}
+
+body.focus-mode .feed-container {
+  max-width: 960px;
+  padding-bottom: 72px;
+}
+
+.focus-bar {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  padding: 8px 12px;
+  border-radius: 999px;
+  box-shadow: var(--shadow-md);
+}
+
+/* Personalization: Font Size & Density */
+[data-font-size="sm"] .question-stem { font-size: 0.95rem; }
+[data-font-size="md"] .question-stem { font-size: 1.05rem; }
+[data-font-size="lg"] .question-stem { font-size: 1.18rem; line-height: 1.65; }
+
+[data-density="compact"] .question-card { padding: 14px 16px; margin-bottom: 12px; }
+[data-density="compact"] .option-btn { padding: 9px 12px; }
+
+.settings-group {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.segmented-control {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 6px;
+  background: var(--bg-subtle);
+  padding: 4px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+.seg-btn {
+  background: transparent;
+  color: var(--text-secondary);
+  border: none;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.seg-btn.active {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+/* Toast Notifications */
+.toast-container {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.toast {
+  background: var(--text-primary);
+  color: var(--bg-card);
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  transform: translateY(8px);
+  animation: toastIn 0.2s ease forwards;
+}
+
+@keyframes toastIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

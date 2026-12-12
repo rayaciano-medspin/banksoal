@@ -1,4 +1,4 @@
-// Database Soal Interaktif — Total: 3729 Soal Unik
+// Database Soal Interaktif — Total: 3789 Soal Unik
 window.QUESTION_BANK = [
   {
     "id": "Q001",
@@ -81111,7 +81111,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "b. Asam traneksamat",
       "mekanisme": "Perdarahan menstruasi berat (heavy menstrual bleeding/HMB) tanpa kelainan struktural pada USG maupun gangguan koagulasi pada laboratorium umumnya berkaitan dengan peningkatan aktivitas ﬁbrinolitik lokal di endometrium. Asam traneksamat merupakan agen antiﬁbrinolitik turunan sintetik asam amino lisin yang menghambat pengikatan plasminogen ke ﬁbrin sehingga menstabilkan bekuan darah dan secara efektif mengurangi volume perdarahan menstruasi hingga 40–50%. Obat ini menjadi terapi lini pertama nonhormonal yang direkomendasikan untuk HMB fungsional dan hanya dikonsumsi selama hari-hari menstruasi berlangsung.",
-      "eliminasi": "Opsi A: Salah. Abciximab adalah antibodi monoklonal antagonis reseptor GP IIb/IIIa yang bekerja sebagai antiplatelet dan justru meningkatkan risiko perdarahan. Opsi B: Benar. Asam traneksamat adalah antiﬁbrinolitik lini pertama nonhormonal untuk perdarahan menstruasi berlebihan tanpa kelainan organik karena menghambat lisis bekuan ﬁbrin di endometrium. Opsi C: Salah. Desmopressin (analog vasopresin) merangsang pelepasan faktor VIII dan faktor von Willebrand dari endotel, sehingga diindikasikan khusus untuk hemoﬁlia A ringan atau penyakit von Willebrand tipe 1, bukan HMB dengan lab normal. Opsi D: Salah. Protamin sulfat adalah antidotum spesiﬁk untuk menetralkan efek antikoagulan unfractionated heparin melalui ikatan ionik, tidak bermanfaat pada HMB. Opsi E: Salah. Vitamin K hanya efektif untuk mengatasi perdarahan akibat deﬁsiensi faktor koagulasi dependen vitamin K (II, VII, IX, X) atau overdosis warfarin, sedangkan pemeriksaan laboratorium pasien ini normal. Halaman 3 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Abciximab adalah antibodi monoklonal antagonis reseptor GP IIb/IIIa yang bekerja sebagai antiplatelet dan justru meningkatkan risiko perdarahan. Opsi B: Benar. Asam traneksamat adalah antiﬁbrinolitik lini pertama nonhormonal untuk perdarahan menstruasi berlebihan tanpa kelainan organik karena menghambat lisis bekuan ﬁbrin di endometrium. Opsi C: Salah. Desmopressin (analog vasopresin) merangsang pelepasan faktor VIII dan faktor von Willebrand dari endotel, sehingga diindikasikan khusus untuk hemoﬁlia A ringan atau penyakit von Willebrand tipe 1, bukan HMB dengan lab normal. Opsi D: Salah. Protamin sulfat adalah antidotum spesiﬁk untuk menetralkan efek antikoagulan unfractionated heparin melalui ikatan ionik, tidak bermanfaat pada HMB. Opsi E: Salah. Vitamin K hanya efektif untuk mengatasi perdarahan akibat deﬁsiensi faktor koagulasi dependen vitamin K (II, VII, IX, X) atau overdosis warfarin, sedangkan pemeriksaan laboratorium pasien ini normal. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 (Drugs Used in Disorders of Coagulation)."
     },
     "id": "Q3375"
@@ -81138,7 +81138,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "a. Compete for lysine binding sites pada plasminogen dan plasmin",
       "mekanisme": "Asam traneksamat adalah analog sintetik asam amino lisin yang bekerja sebagai antiﬁbrinolitik dengan berikatan secara reversibel dan kompetitif pada situs pengikatan lisin (lysine binding sites) di molekul plasminogen dan plasmin. Penutupan situs lisin ini menghalangi perlekatan plasminogen pada residu lisin di permukaan untai ﬁbrin sehingga mencegah aktivasi plasminogen menjadi plasmin serta menghambat degradasi ﬁbrin. Akibatnya, bekuan darah menjadi lebih stabil dan perdarahan terkendali tanpa secara langsung meningkatkan pembentukan trombus baru.",
       "eliminasi": "Opsi A: Benar. Asam traneksamat secara kompetitif menduduki lysine binding sites pada plasminogen dan plasmin, mencegah ikatannya dengan ﬁbrin dan menghambat ﬁbrinolisis. Opsi B: Salah. Aktivasi antitrombin-III untuk menghambat trombin (faktor IIa) dan faktor Xa adalah mekanisme kerja heparin (UFH). Opsi C: Salah. Penghambatan enzim vitamin K epoxide reductase (VKORC1) di hepar merupakan mekanisme kerja antikoagulan oral warfarin. Opsi D: Salah. Reseptor GP IIb/IIIa merupakan target inhibisi obat antiplatelet (abciximab, eptiﬁbatide, tiroﬁban); asam traneksamat tidak mengaktifkan reseptor ini. Opsi E: Salah. Perangsangan pelepasan faktor VIII dan faktor von Willebrand dari badan Weibel- Palade endotel merupakan mekanisme kerja desmopressin (DDAVP).",
-      "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 (Drugs Used in Disorders of Coagulation). Halaman 4 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 (Drugs Used in Disorders of Coagulation). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3376"
   },
@@ -81176,7 +81176,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Antitrombosis / Hemostatik / Dislipidemia",
     "subtopic": null,
-    "question": "Nava mengalami perdarahan menstruasi berat, dokter memberikan asam traneksamat yang mekanisme kerjanya meliputi: (1) Mencegah ikatan plasminogen dengan ﬁbrin (2) Mengikat plasminogen pada lysine binding site Halaman 5 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (3) Menghambat aktivasi plasminogen menjadi plasmin (4) Menghambat ﬁbrinolisis",
+    "question": "Nava mengalami perdarahan menstruasi berat, dokter memberikan asam traneksamat yang mekanisme kerjanya meliputi: (1) Mencegah ikatan plasminogen dengan ﬁbrin (2) Mengikat plasminogen pada lysine binding site Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (3) Menghambat aktivasi plasminogen menjadi plasmin (4) Menghambat ﬁbrinolisis",
     "options": [
       "A. (1), (2), (3)",
       "B. (1), (3)",
@@ -81205,7 +81205,7 @@ window.QUESTION_BANK = [
     "question": "Xeno (40 tahun) menderita atrial ﬁbrilasi kronis. Untuk mencegah tromboemboli, obat yang paling tepat adalah:",
     "options": [
       "A. Aprotinin",
-      "B. rTPA Halaman 6 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "B. rTPA Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "C. Streptokinase",
       "D. Lepirudin",
       "E. Rivaroxaban"
@@ -81234,7 +81234,7 @@ window.QUESTION_BANK = [
       "B. Dipyridamol",
       "C. Eptiﬁbatide",
       "D. Epoprostenol",
-      "E. Prasugrel Halaman 7 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Prasugrel Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 1,
     "media": null,
@@ -81265,7 +81265,7 @@ window.QUESTION_BANK = [
     "answer": 2,
     "media": null,
     "discussion": {
-      "jawabanTepat": "c. (2), (4) Halaman 8 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "c. (2), (4) Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Warfarin memiliki indeks terapi sempit dan sangat rentan terhadap interaksi farmakokinetik. Fenobarbital (2) merupakan induser kuat enzim sitokrom P450 hepar (termasuk CYP2C9 dan CYP3A4) sehingga mempercepat metabolisme dan klirens warfarin serta menurunkan efek antikoagulannya. Sementara itu, cholestyramine (4) adalah resin pengikat asam empedu yang berikatan langsung dengan warfarin di lumen saluran cerna dan mengganggu sirkulasi enterohepatiknya sehingga absorpsi dan eﬁkasi warfarin menurun. Sebaliknya, fenilbutazon (1) dan amiodaron (3) menghambat metabolisme S-warfarin oleh CYP2C9 (fenilbutazon juga menggeser ikatan albumin), sehingga justru meningkatkan kadar warfarin dan risiko perdarahan.",
       "eliminasi": "Opsi A: Salah. Pernyataan (1) fenilbutazon dan (3) amiodaron justru meningkatkan efek warfarin (meningkatkan INR dan risiko perdarahan), bukan menurunkan eﬁkasinya. Opsi B: Salah. Baik (1) fenilbutazon maupun (3) amiodaron menghambat metabolisme CYP2C9 sehingga mempotensiasi efek antikoagulan warfarin. Opsi C: Benar. Pernyataan (2) fenobarbital menurunkan eﬁkasi warfarin melalui induksi enzim CYP450, dan (4) cholestyramine menurunkannya dengan mengikat warfarin di saluran cerna sehingga menghambat absorpsi. Opsi D: Salah. Selain (4) cholestyramine, pernyataan (2) fenobarbital juga menurunkan eﬁkasi warfarin melalui induksi metabolisme hepar. Opsi E: Salah. Pernyataan (1) dan (3) bersifat mempotensiasi efek warfarin, bukan menurunkannya.",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 & Ch. 35."
@@ -81292,7 +81292,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "a. Menghambat enzim Vitamin K epoxide reductase",
-      "mekanisme": "Antikoagulan oral klasik golongan kumarin (warfarin) bekerja dengan menghambat enzim vitamin K epoxide reductase complex subunit 1 (VKORC1) di hepar. Inhibisi enzim ini mencegah Halaman 9 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) regenerasi vitamin K epoksida menjadi bentuk aktif vitamin K tereduksi (hidrokuinon) yang mutlak dibutuhkan sebagai kofaktor reaksi karboksilasi gamma-glutamat faktor koagulasi II, VII, IX, dan X serta protein C dan S. Tanpa karboksilasi tersebut, faktor pembekuan tidak dapat mengikat ion Ca2+ dan permukaan fosfolipid trombosit sehingga kaskade koagulasi terhambat.",
+      "mekanisme": "Antikoagulan oral klasik golongan kumarin (warfarin) bekerja dengan menghambat enzim vitamin K epoxide reductase complex subunit 1 (VKORC1) di hepar. Inhibisi enzim ini mencegah Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) regenerasi vitamin K epoksida menjadi bentuk aktif vitamin K tereduksi (hidrokuinon) yang mutlak dibutuhkan sebagai kofaktor reaksi karboksilasi gamma-glutamat faktor koagulasi II, VII, IX, dan X serta protein C dan S. Tanpa karboksilasi tersebut, faktor pembekuan tidak dapat mengikat ion Ca2+ dan permukaan fosfolipid trombosit sehingga kaskade koagulasi terhambat.",
       "eliminasi": "Opsi A: Benar. Warfarin sebagai antikoagulan oral bekerja menghambat enzim vitamin K epoxide reductase (VKORC1) sehingga mengganggu aktivasi faktor pembekuan II, VII, IX, dan X. Opsi B: Salah. Mengikat dan mengaktivasi antitrombin-III merupakan mekanisme kerja antikoagulan parenteral golongan heparin (UFH, LMWH, dan fondaparinux). Opsi C: Salah. Antagonis reseptor ADP P2Y12 (seperti clopidogrel, prasugrel, ticagrelor) merupakan mekanisme kerja obat antiplatelet, bukan antikoagulan. Opsi D: Salah. Antagonis reseptor GP IIb/IIIa (abciximab, tiroﬁban, eptiﬁbatide) adalah obat antiplatelet parenteral. Opsi E: Salah. Aktivasi plasminogen menjadi plasmin adalah mekanisme kerja obat trombolitik/ﬁbrinolitik (alteplase, streptokinase).",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 (Drugs Used in Disorders of Coagulation)."
     },
@@ -81318,7 +81318,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "a. Antagonis Vitamin K",
-      "mekanisme": "Warfarin adalah antikoagulan oral golongan antagonis vitamin K yang bekerja menghambat enzim VKORC1 sehingga menekan sintesis bentuk fungsional faktor koagulasi II, VII, IX, dan X di hepar. Secara farmakokinetik, warfarin memiliki bioavailabilitas oral hampir 100%, terikat erat pada albumin plasma (>99%), dan dimetabolisme secara ekstensif di hepar terutama oleh enzim CYP2C9 (untuk enantiomer S-warfarin yang lebih poten). Karena berat molekulnya kecil, warfarin mudah menembus sawar plasenta dan bersifat teratogenik (fetal warfarin syndrome) serta dapat memicu perdarahan janin, sehingga dikontraindikasikan pada kehamilan. Halaman 10 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Warfarin adalah antikoagulan oral golongan antagonis vitamin K yang bekerja menghambat enzim VKORC1 sehingga menekan sintesis bentuk fungsional faktor koagulasi II, VII, IX, dan X di hepar. Secara farmakokinetik, warfarin memiliki bioavailabilitas oral hampir 100%, terikat erat pada albumin plasma (>99%), dan dimetabolisme secara ekstensif di hepar terutama oleh enzim CYP2C9 (untuk enantiomer S-warfarin yang lebih poten). Karena berat molekulnya kecil, warfarin mudah menembus sawar plasenta dan bersifat teratogenik (fetal warfarin syndrome) serta dapat memicu perdarahan janin, sehingga dikontraindikasikan pada kehamilan. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Benar. Warfarin adalah antikoagulan oral golongan antagonis vitamin K yang menghambat siklus reduksi vitamin K di hepar. Opsi B: Salah. Direct thrombin inhibitor contohnya adalah dabigatran (oral), bivalirudin, argatroban, dan lepirudin (parenteral), bukan warfarin. Opsi C: Salah. Warfarin justru dimetabolisme secara ekstensif di hepar oleh sistem enzim sitokrom P450 (terutama CYP2C9 untuk S-warfarin dan CYP1A2/CYP3A4 untuk R-warfarin). Opsi D: Salah. Menginaktivasi faktor pembekuan melalui ikatan dengan antitrombin-III merupakan mekanisme kerja heparin, bukan warfarin. Opsi E: Salah. Warfarin menembus sawar uri (plasenta) dan bersifat teratogenik (hipoplasia tulang hidung, kondrodisplasia punktata) serta berisiko perdarahan janin, sehingga kontraindikasi pada kehamilan.",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 (Drugs Used in Disorders of Coagulation)."
     },
@@ -81345,7 +81345,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "e. Genetic polymorphism dari CYP2C9",
       "mekanisme": "Kencing berwarna merah (hematuria) setelah pemberian dosis standar warfarin menandakan toksisitas antikoagulan akibat kadar plasma S-warfarin yang terlalu tinggi (supraterapeutik). Enantiomer S-warfarin yang 3–5 kali lebih poten dimetabolisme hampir seluruhnya oleh enzim sitokrom P450 CYP2C9. Pada individu dengan polimorﬁsme genetik CYP2C9 (terutama alel kehilangan fungsi CYP2C9*2 dan CYP2C9*3), aktivitas enzim menurun drastis sehingga klirens warfarin melambat dan dosis standar langsung memicu efek antikoagulasi berlebih serta perdarahan seperti hematuria.",
-      "eliminasi": "Opsi A: Salah. Meningkatnya ikatan dengan protein plasma justru menurunkan fraksi bebas obat yang aktif secara farmakologis sehingga tidak menyebabkan perdarahan. Opsi B: Salah. Meningkatnya sintesis CYP2C9 akan mempercepat eliminasi warfarin sehingga kadar obat turun dan efek antikoagulan berkurang, bukan menyebabkan hematuria. Halaman 11 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah. Warfarin dieliminasi terutama melalui metabolisme oksidatif di hepar (bukan ekskresi utuh lewat ginjal), sehingga penurunan ekskresi ginjal bukan penyebab utama toksisitasnya. Opsi D: Salah. Redaksi 'menurunnya metabolisme dari CYP2C9' kurang tepat secara farmakogenetik dibanding penyebab mendasarnya yaitu polimorﬁsme genetik CYP2C9 yang menghasilkan fenotipe poor metabolizer pada dosis standar. Opsi E: Benar. Polimorﬁsme genetik CYP2C9 (alel *2/*3) menurunkan klirens S-warfarin secara bermakna sehingga dosis standar dapat langsung menyebabkan perdarahan berupa hematuria.",
+      "eliminasi": "Opsi A: Salah. Meningkatnya ikatan dengan protein plasma justru menurunkan fraksi bebas obat yang aktif secara farmakologis sehingga tidak menyebabkan perdarahan. Opsi B: Salah. Meningkatnya sintesis CYP2C9 akan mempercepat eliminasi warfarin sehingga kadar obat turun dan efek antikoagulan berkurang, bukan menyebabkan hematuria. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah. Warfarin dieliminasi terutama melalui metabolisme oksidatif di hepar (bukan ekskresi utuh lewat ginjal), sehingga penurunan ekskresi ginjal bukan penyebab utama toksisitasnya. Opsi D: Salah. Redaksi 'menurunnya metabolisme dari CYP2C9' kurang tepat secara farmakogenetik dibanding penyebab mendasarnya yaitu polimorﬁsme genetik CYP2C9 yang menghasilkan fenotipe poor metabolizer pada dosis standar. Opsi E: Benar. Polimorﬁsme genetik CYP2C9 (alel *2/*3) menurunkan klirens S-warfarin secara bermakna sehingga dosis standar dapat langsung menyebabkan perdarahan berupa hematuria.",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 (Drugs Used in Disorders of Coagulation)."
     },
     "id": "Q3384"
@@ -81371,7 +81371,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "a. Warfarin",
       "mekanisme": "Warfarin merupakan campuran rasemik dari enantiomer R- dan S-warfarin, di mana S-warfarin yang paling poten dimetabolisme utamanya oleh enzim CYP2C9 di hepar. Akibat indeks terapinya yang sempit, inhibisi atau polimorﬁsme genetik CYP2C9 mudah memicu akumulasi warfarin dan manifestasi perdarahan seperti hematuria (urine berwarna merah), ekimosis, hingga perdarahan saluran cerna. Pemantauan nilai International Normalized Ratio (INR) secara berkala sangat esensial untuk menjaga keamanan terapi warfarin.",
-      "eliminasi": "Opsi A: Benar. Warfarin adalah antikoagulan oral yang dimetabolisme oleh CYP2C9 (S-warfarin) dan memiliki efek samping utama perdarahan termasuk hematuria. Opsi B: Salah. Heparin dieliminasi melalui sistem retikuloendotelial dan ginjal, tidak dimetabolisme oleh enzim CYP2C9. Opsi C: Salah. Fondaparinux diekskresikan dalam bentuk utuh melalui ginjal tanpa dimetabolisme oleh sistem enzim CYP450. Opsi D: Salah. Dabigatran etexilate dihidrolisis oleh esterase plasma/hepar menjadi dabigatran aktif dan diekskresikan terutama lewat ginjal (80%), bukan melalui CYP2C9. Opsi E: Salah. Clopidogrel adalah obat antiplatelet (bukan antikoagulan) yang diaktivasi terutama oleh enzim CYP2C19. Halaman 12 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Benar. Warfarin adalah antikoagulan oral yang dimetabolisme oleh CYP2C9 (S-warfarin) dan memiliki efek samping utama perdarahan termasuk hematuria. Opsi B: Salah. Heparin dieliminasi melalui sistem retikuloendotelial dan ginjal, tidak dimetabolisme oleh enzim CYP2C9. Opsi C: Salah. Fondaparinux diekskresikan dalam bentuk utuh melalui ginjal tanpa dimetabolisme oleh sistem enzim CYP450. Opsi D: Salah. Dabigatran etexilate dihidrolisis oleh esterase plasma/hepar menjadi dabigatran aktif dan diekskresikan terutama lewat ginjal (80%), bukan melalui CYP2C9. Opsi E: Salah. Clopidogrel adalah obat antiplatelet (bukan antikoagulan) yang diaktivasi terutama oleh enzim CYP2C19. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 (Drugs Used in Disorders of Coagulation)."
     },
     "id": "Q3385"
@@ -81398,7 +81398,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "c. Bioavailabilitas pada pemberian subkutan lebih baik",
       "mekanisme": "Low molecular weight heparin (LMWH, seperti enoksaparin dan dalteparin) memiliki rantai polisakarida lebih pendek (~4.500–5.000 Da) sehingga ikatannya terhadap protein plasma, makrofag, dan sel endotel jauh lebih rendah dibandingkan unfractionated heparin (UFH). Akibatnya, LMWH memiliki bioavailabilitas subkutan yang jauh lebih tinggi (~90% vs ~30% pada UFH), waktu paruh lebih panjang, respons antikoagulan lebih terprediksi tanpa perlu pemantauan aPTT rutin, serta insidensi heparin-induced thrombocytopenia (HIT) lebih rendah. LMWH bekerja dominan menghambat faktor Xa dibanding trombin (faktor IIa) dan diekskresikan terutama melalui ginjal.",
       "eliminasi": "Opsi A: Salah. Baik UFH maupun LMWH tidak menembus sawar darah plasenta karena berat molekulnya besar dan bermuatan negatif kuat, sehingga keduanya aman untuk ibu hamil. Opsi B: Salah. Penghambatan yang seimbang terhadap faktor IIa (trombin) dan faktor Xa adalah karakteristik UFH, sedangkan rantai pendek LMWH terutama menghambat faktor Xa (rasio anti- Xa:anti-IIa sekitar 2:1 hingga 4:1). Opsi C: Benar. LMWH memiliki bioavailabilitas pemberian subkutan jauh lebih baik (~90%) dan terprediksi dibandingkan UFH (~30%) karena ikatan nonspesiﬁk dengan protein plasma dan endotel lebih sedikit. Opsi D: Salah. LMWH justru sangat bergantung pada ekskresi ginjal, sehingga memerlukan penyesuaian dosis atau dihindari pada pasien gagal ginjal berat (CrCl <30 mL/menit). Opsi E: Salah. LMWH merupakan mukopolisakarida polar bermuatan negatif yang rusak/tidak terabsorpsi di saluran cerna, sehingga hanya diberikan secara parenteral (subkutan).",
-      "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 (Drugs Used in Disorders of Coagulation). Halaman 13 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 (Drugs Used in Disorders of Coagulation). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3386"
   },
@@ -81440,7 +81440,7 @@ window.QUESTION_BANK = [
     "question": "Bila dibandingkan dengan unfractionated Heparin (UFH), Fondaparinux memiliki karakteristik:",
     "options": [
       "A. Bioavailabilitas pada pemberian oral lebih baik",
-      "B. Kurang menimbulkan heparin induced thrombocytopenia (HIT)  Halaman 14 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "B. Kurang menimbulkan heparin induced thrombocytopenia (HIT) Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "C. Waktu paruh lebih pendek",
       "D. Berat molekul lebih kecil sehingga menembus sawar darah plasenta",
       "E. Dapat menghambat faktor II dan X"
@@ -81469,7 +81469,7 @@ window.QUESTION_BANK = [
       "B. Antagonis reseptor ADP",
       "C. Inhibitor enzim phosphodiesterase (PDE3)",
       "D. Antagonis reseptor GP IIb/IIIa",
-      "E. Penghambatan sintesis thromboxane A2 Halaman 15 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Penghambatan sintesis thromboxane A2 Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 2,
     "media": null,
@@ -81502,7 +81502,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "d. Penghambatan sintesis Thromboxane A2 di platelet",
-      "mekanisme": "Aspirin (asam asetilsalisilat) bekerja sebagai antiplatelet dengan mengasetilasi residu serin secara ireversibel pada sisi aktif enzim siklooksigenase-1 (COX-1) trombosit, sehingga Halaman 16 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) menghambat aktivitas enzim tersebut dan menghentikan sintesis tromboksan A2 (TXA2). Karena trombosit tidak memiliki inti sel (anukleat), trombosit tidak mampu mensintesis enzim COX-1 baru sehingga efek inhibisi agregasi bertahan sepanjang masa hidup trombosit (7–10 hari). Pemberian aspirin segera pada sindrom koroner akut terbukti menurunkan mortalitas kardiovaskular secara bermakna dengan mencegah perluasan trombus koroner.",
+      "mekanisme": "Aspirin (asam asetilsalisilat) bekerja sebagai antiplatelet dengan mengasetilasi residu serin secara ireversibel pada sisi aktif enzim siklooksigenase-1 (COX-1) trombosit, sehingga Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) menghambat aktivitas enzim tersebut dan menghentikan sintesis tromboksan A2 (TXA2). Karena trombosit tidak memiliki inti sel (anukleat), trombosit tidak mampu mensintesis enzim COX-1 baru sehingga efek inhibisi agregasi bertahan sepanjang masa hidup trombosit (7–10 hari). Pemberian aspirin segera pada sindrom koroner akut terbukti menurunkan mortalitas kardiovaskular secara bermakna dengan mencegah perluasan trombus koroner.",
       "eliminasi": "Opsi A: Salah. Aspirin tidak memblokir reseptor TXA2, melainkan menghambat produksi (sintesis) TXA2 melalui inhibisi enzim COX-1. Opsi B: Salah. Penghambatan prostasiklin (PGI2) di endotel justru bersifat protrombotik dan minimal terjadi pada aspirin dosis rendah karena sel endotel memiliki inti untuk mensintesis ulang enzim COX. Opsi C: Salah. Aspirin menghambat aktivitas (kerja katalitik) enzim COX-1 yang sudah ada melalui asetilasi ireversibel, bukan menghambat sintesis (transkripsi/translasi) enzim COX-1. Opsi D: Benar. Aspirin menginaktivasi enzim COX-1 secara ireversibel sehingga menghambat sintesis tromboksan A2 (TXA2), suatu mediator kuat vasokonstriksi dan agregasi trombosit. Opsi E: Salah. Target utama efek antitrombotik aspirin dosis rendah adalah COX-1 di trombosit pada sirkulasi portal, bukan COX di endotel sistemik.",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 (Drugs Used in Disorders of Coagulation)."
     },
@@ -81528,7 +81528,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "d. Selektif menghambat enzim COX-2",
-      "mekanisme": "Aspirin merupakan inhibitor siklooksigenase nonselektif yang mengasetilasi enzim COX secara ireversibel, bahkan pada dosis rendah (75–100 mg/hari) jauh lebih poten menghambat COX-1 trombosit dibandingkan COX-2. Sebaliknya, obat yang selektif menghambat enzim COX-2 adalah golongan coxib (seperti celecoxib dan etoricoxib) yang tidak memiliki efek antiplatelet. Pada dosis tinggi atau intoksikasi (salisilisme), aspirin memicu gangguan fosforilasi oksidatif yang menyebabkan asidosis metabolik (sering didahului alkalosis respiratorik) serta berisiko menimbulkan hepatotoksisitas termasuk sindrom Reye pada anak. Halaman 17 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Aspirin merupakan inhibitor siklooksigenase nonselektif yang mengasetilasi enzim COX secara ireversibel, bahkan pada dosis rendah (75–100 mg/hari) jauh lebih poten menghambat COX-1 trombosit dibandingkan COX-2. Sebaliknya, obat yang selektif menghambat enzim COX-2 adalah golongan coxib (seperti celecoxib dan etoricoxib) yang tidak memiliki efek antiplatelet. Pada dosis tinggi atau intoksikasi (salisilisme), aspirin memicu gangguan fosforilasi oksidatif yang menyebabkan asidosis metabolik (sering didahului alkalosis respiratorik) serta berisiko menimbulkan hepatotoksisitas termasuk sindrom Reye pada anak. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah (pernyataan benar). Intoksikasi salisilat menyebabkan uncoupling fosforilasi oksidatif dan akumulasi asam organik sehingga timbul asidosis metabolik dengan anion gap meningkat. Opsi B: Salah (pernyataan benar). Dosis rendah aspirin (75–100 mg/hari) merupakan dosis standar terapi antitrombotik/antiplatelet. Opsi C: Salah (pernyataan benar). Aspirin adalah satu-satunya NSAID yang menghambat enzim COX secara ireversibel melalui asetilasi kovalen residu serin. Opsi D: Benar (pernyataan TIDAK benar). Aspirin adalah inhibitor COX nonselektif yang justru lebih kuat menghambat COX-1 dibandingkan COX-2, bukan penghambat selektif COX-2. Opsi E: Salah (pernyataan benar). Aspirin dapat menyebabkan gangguan fungsi hati (peningkatan transaminase reversibel maupun sindrom Reye pada anak dengan infeksi virus).",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 (Drugs Used in Disorders of Coagulation)."
     },
@@ -81554,7 +81554,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "b. (1), (3)",
-      "mekanisme": "Aspirin menghambat enzim siklooksigenase (COX) secara ireversibel melalui asetilasi residu serin (1), dan dosis yang diperlukan sebagai antiplatelet (75–100 mg/hari; dosis muat SKA 160– 325 mg) jauh lebih rendah dibandingkan dosis antiinﬂamasinya (3–4 gram/hari) (3). Pernyataan (2) salah karena aspirin lebih poten menghambat COX-1 daripada COX-2, terutama pada dosis rendah. Pernyataan (4) juga salah karena aspirin mengalami metabolisme lintas pertama (ﬁrst- pass elimination) yang ekstensif melalui hidrolisis esterase di mukosa usus dan hepar menjadi asam salisilat—justru karena itulah aspirin dosis rendah dapat mengasetilasi COX-1 trombosit di sirkulasi portal sambil meminimalkan penghambatan prostasiklin endotel sistemik. Halaman 18 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Aspirin menghambat enzim siklooksigenase (COX) secara ireversibel melalui asetilasi residu serin (1), dan dosis yang diperlukan sebagai antiplatelet (75–100 mg/hari; dosis muat SKA 160– 325 mg) jauh lebih rendah dibandingkan dosis antiinﬂamasinya (3–4 gram/hari) (3). Pernyataan (2) salah karena aspirin lebih poten menghambat COX-1 daripada COX-2, terutama pada dosis rendah. Pernyataan (4) juga salah karena aspirin mengalami metabolisme lintas pertama (ﬁrst- pass elimination) yang ekstensif melalui hidrolisis esterase di mukosa usus dan hepar menjadi asam salisilat—justru karena itulah aspirin dosis rendah dapat mengasetilasi COX-1 trombosit di sirkulasi portal sambil meminimalkan penghambatan prostasiklin endotel sistemik. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah. Pernyataan (2) salah karena aspirin tidak lebih selektif terhadap COX-2, melainkan lebih kuat menghambat COX-1. Opsi B: Benar. Pernyataan (1) penghambatan COX ireversibel dan (3) dosis antiplatelet lebih rendah dari dosis antiinﬂamasi adalah benar, sedangkan (2) dan (4) salah. Opsi C: Salah. Pernyataan (2) salah (aspirin lebih selektif COX-1) dan (4) salah (aspirin mengalami ﬁrst-pass metabolism yang signiﬁkan di dinding usus dan hepar). Opsi D: Salah. Pernyataan (4) salah karena aspirin mengalami ﬁrst-pass elimination oleh enzim esterase sebelum mencapai sirkulasi sistemik. Opsi E: Salah. Tidak semua pernyataan benar karena (2) dan (4) keliru secara farmakologis.",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 (Drugs Used in Disorders of Coagulation)."
     },
@@ -81582,7 +81582,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "a. Meningkatkan risiko perdarahan",
       "mekanisme": "Pada pasien diabetes melitus, aspirin dosis rendah dipertimbangkan untuk pencegahan kejadian kardiovaskular aterosklerotik (terutama pencegahan sekunder, atau pencegahan primer pada risiko kardiovaskular sangat tinggi). Namun, pertimbangan klinis utama sebelum memulai terapi aspirin adalah keseimbangan manfaat kardioprotektif terhadap peningkatan risiko perdarahan mayor, khususnya perdarahan gastrointestinal dan intrakranial akibat inhibisi COX-1 ireversibel pada trombosit serta berkurangnya prostaglandin protektif mukosa lambung. Oleh karena itu, pedoman klinis menekankan penilaian risiko perdarahan individual sebelum meresepkan aspirin rutin pada pasien diabetes.",
-      "eliminasi": "Opsi A: Benar. Peningkatan risiko perdarahan (terutama perdarahan saluran cerna) merupakan pertimbangan keamanan utama dalam menimbang rasio manfaat-risiko pemberian aspirin pada pasien diabetes. Opsi B: Salah. Meskipun salisilat dosis sangat tinggi (gram) dapat sedikit menurunkan glukosa darah, aspirin dosis rendah antitrombotik tidak bermakna klinis memicu hipoglikemia. Opsi C: Salah. Aspirin tidak menyebabkan kenaikan berat badan. Halaman 19 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Aspirin tidak menurunkan efektivitas obat antidiabetik. Opsi E: Salah. Opsi a merupakan pertimbangan klinis utama yang benar.",
+      "eliminasi": "Opsi A: Benar. Peningkatan risiko perdarahan (terutama perdarahan saluran cerna) merupakan pertimbangan keamanan utama dalam menimbang rasio manfaat-risiko pemberian aspirin pada pasien diabetes. Opsi B: Salah. Meskipun salisilat dosis sangat tinggi (gram) dapat sedikit menurunkan glukosa darah, aspirin dosis rendah antitrombotik tidak bermakna klinis memicu hipoglikemia. Opsi C: Salah. Aspirin tidak menyebabkan kenaikan berat badan. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Aspirin tidak menurunkan efektivitas obat antidiabetik. Opsi E: Salah. Opsi a merupakan pertimbangan klinis utama yang benar.",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 (Drugs Used in Disorders of Coagulation)."
     },
     "id": "Q3393"
@@ -81610,7 +81610,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "b. Antikoagulan",
       "mekanisme": "Kombinasi aspirin (antiplatelet yang menghambat agregasi trombosit dan merusak proteksi mukosa lambung melalui inhibisi COX-1) dengan obat antikoagulan (seperti warfarin, heparin, atau DOAC yang menghambat kaskade pembekuan ﬁbrin) menghasilkan interaksi farmakodinamik sinergis pada hemostasis primer dan sekunder. Akibatnya, risiko perdarahan mayor—terutama perdarahan saluran cerna dan intrakranial—meningkat secara bermakna. Jika terapi ganda antikoagulan dan aspirin mutlak diperlukan (misalnya pasien ﬁbrilasi atrial pasca- PCI), durasinya harus dibatasi sependek mungkin dengan tambahan gastroprotektor (PPI).",
       "eliminasi": "Opsi A: Salah. Obat antidiabetik tidak menghambat sistem hemostasis sehingga tidak meningkatkan risiko perdarahan bersama aspirin. Opsi B: Benar. Kombinasi antiplatelet (aspirin) dan antikoagulan mengganggu hemostasis primer dan sekunder secara bersamaan sehingga meningkatkan risiko perdarahan secara signiﬁkan. Opsi C: Salah. Antipiretik non-NSAID seperti parasetamol tidak memiliki efek antiplatelet bermakna; interaksi perdarahan paling kuat dan spesiﬁk terjadi bersama antikoagulan. Opsi D: Salah. Opsi b benar. Opsi E: Salah. Obat antihipertensi tidak secara langsung mengganggu koagulasi atau agregasi trombosit.",
-      "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 (Drugs Used in Disorders of Coagulation). Halaman 20 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 34 (Drugs Used in Disorders of Coagulation). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3394"
   },
@@ -81652,7 +81652,7 @@ window.QUESTION_BANK = [
     "subtopic": null,
     "question": "Kelompok obat mana yang umum digunakan untuk pengobatan hiperkolesterolemia?",
     "options": [
-      "A. Beta-blocker Halaman 21 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "A. Beta-blocker Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "B. Diuretik",
       "C. Statin",
       "D. ACE Inhibitor",
@@ -81689,7 +81689,7 @@ window.QUESTION_BANK = [
     "answer": 0,
     "media": null,
     "discussion": {
-      "jawabanTepat": "a. Atorvastatin Halaman 22 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "a. Atorvastatin Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Atorvastatin merupakan obat golongan statin yang bekerja sebagai inhibitor kompetitif reversibel enzim 3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase, yaitu enzim rate-limiting pada jalur mevalonat sintesis kolesterol di hepar. Penurunan cadangan kolesterol intraseluler di hepatosit memicu up-regulasi reseptor LDL sehingga ambilan dan katabolisme partikel LDL-C dari plasma meningkat pesat. Atorvastatin memiliki waktu paruh panjang (~14 jam) sehingga efektif diberikan kapan saja sepanjang hari dan tergolong statin potensi tinggi.",
       "eliminasi": "Opsi A: Benar. Atorvastatin adalah obat golongan statin yang secara kompetitif menghambat enzim HMG-CoA reductase di hepar. Opsi B: Salah. Ezetimibe bekerja menghambat protein transporter NPC1L1 pada brush border enterosit usus halus untuk menekan absorpsi kolesterol. Opsi C: Salah. Gemﬁbrozil adalah golongan ﬁbrat yang bekerja sebagai agonis reseptor inti PPAR- alfa untuk menurunkan trigliserida. Opsi D: Salah. Cholestyramine adalah resin pengikat asam empedu (bile acid sequestrant) yang mencegah reabsorpsi asam empedu di ileum. Opsi E: Salah. Niacin (asam nikotinat) bekerja menghambat lipolisis jaringan adiposa (melalui reseptor HCA2/GPR109A) dan menurunkan sintesis VLDL di hepar.",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 35 (Agents Used in Dyslipidemia)."
@@ -81717,7 +81717,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "a. Menghambat enzim HMG-CoA reductase",
-      "mekanisme": "Mekanisme kerja utama golongan statin adalah inhibisi kompetitif terhadap enzim HMG-CoA reductase yang mengatalisis konversi HMG-CoA menjadi asam mevalonat di hepatosit. Berkurangnya sintesis kolesterol endogen memicu proteolisis dan translokasi sterol regulatory element-binding protein-2 (SREBP-2) ke nukleus, sehingga transkripsi gen reseptor LDL meningkat. Ekspresi reseptor LDL yang lebih banyak pada membran hepatosit mempercepat pembersihan LDL-C dan IDL dari darah. Halaman 23 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Mekanisme kerja utama golongan statin adalah inhibisi kompetitif terhadap enzim HMG-CoA reductase yang mengatalisis konversi HMG-CoA menjadi asam mevalonat di hepatosit. Berkurangnya sintesis kolesterol endogen memicu proteolisis dan translokasi sterol regulatory element-binding protein-2 (SREBP-2) ke nukleus, sehingga transkripsi gen reseptor LDL meningkat. Ekspresi reseptor LDL yang lebih banyak pada membran hepatosit mempercepat pembersihan LDL-C dan IDL dari darah. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Benar. Statin menghambat enzim HMG-CoA reductase yang merupakan langkah penentu kecepatan (rate-limiting step) sintesis kolesterol di hati. Opsi B: Salah. Mengikat asam empedu di lumen usus adalah mekanisme kerja bile acid sequestrants (cholestyramine, colestipol, colesevelam). Opsi C: Salah. Menghambat absorpsi kolesterol melalui protein NPC1L1 adalah mekanisme kerja ezetimibe. Opsi D: Salah. Mengaktivasi reseptor PPAR-alfa adalah mekanisme kerja golongan ﬁbrat (gemﬁbrozil, fenoﬁbrate). Opsi E: Salah. Menghambat degradasi reseptor LDL oleh PCSK9 adalah mekanisme kerja antibodi monoklonal inhibitor PCSK9 (evolocumab, alirocumab).",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 35 (Agents Used in Dyslipidemia)."
     },
@@ -81744,7 +81744,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "c. Miopati",
       "mekanisme": "Obat penghambat enzim HMG-CoA reduktase (statin) memiliki efek samping khas berupa toksisitas otot rangka (statin-associated muscle symptoms), mulai dari mialgia ringan hingga miopati (nyeri/kelemahan otot disertai peningkatan kreatin kinase >10 kali batas atas normal) dan rabdomiolisis berat. Risiko miopati meningkat seiring tingginya dosis statin, usia lanjut, gangguan fungsi ginjal, serta penggunaan bersamaan dengan inhibitor CYP3A4 (misalnya makrolida, azol) atau gemﬁbrozil yang menghambat glukuronidasi statin.",
-      "eliminasi": "Opsi A: Salah. Statin tidak menimbulkan efek sedasi bermakna pada susunan saraf pusat. Opsi B: Salah. Edema perifer bukan efek samping khas statin (lebih khas pada calcium channel blocker seperti amlodipin atau tiazolidindion). Opsi C: Benar. Miopati (disertai peningkatan kadar creatine kinase) merupakan efek samping spesiﬁk dan klinis terpenting dari golongan statin. Halaman 24 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Meskipun dispepsia ringan dapat terjadi, nyeri lambung/gastropati merupakan efek samping khas NSAID, bukan efek samping spesiﬁk statin. Opsi E: Salah. Palpitasi bukan efek samping karakteristik golongan statin.",
+      "eliminasi": "Opsi A: Salah. Statin tidak menimbulkan efek sedasi bermakna pada susunan saraf pusat. Opsi B: Salah. Edema perifer bukan efek samping khas statin (lebih khas pada calcium channel blocker seperti amlodipin atau tiazolidindion). Opsi C: Benar. Miopati (disertai peningkatan kadar creatine kinase) merupakan efek samping spesiﬁk dan klinis terpenting dari golongan statin. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Meskipun dispepsia ringan dapat terjadi, nyeri lambung/gastropati merupakan efek samping khas NSAID, bukan efek samping spesiﬁk statin. Opsi E: Salah. Palpitasi bukan efek samping karakteristik golongan statin.",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 35 (Agents Used in Dyslipidemia)."
     },
     "id": "Q3399"
@@ -81772,7 +81772,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "a. Mialgia",
       "mekanisme": "Mialgia (nyeri atau pegal otot tanpa peningkatan kadar kreatin kinase yang bermakna) merupakan efek samping yang paling sering dikeluhkan pasien pengguna statin dalam praktik klinis (terjadi pada sekitar 5–10% pasien pada studi observasional). Keluhan ini bersifat reversibel setelah penghentian atau penurunan dosis obat, dan umumnya menjadi alasan tersering ketidakpatuhan terapi statin. Berbeda dengan rabdomiolisis yang sangat jarang, mialgia paling sering dijumpai dan dapat ditangani dengan mengganti jenis statin (misalnya ke statin hidroﬁlik seperti pravastatin/rosuvastatin) atau menambahkan ezetimibe.",
       "eliminasi": "Opsi A: Benar. Mialgia (nyeri otot) adalah efek samping yang paling sering dilaporkan pada penggunaan statin. Opsi B: Salah. Statin tidak menyebabkan hipertensi; justru memiliki efek pleiotropik memperbaiki fungsi endotel vaskular. Opsi C: Salah. Statin tidak menyebabkan hipoglikemia; sebaliknya, penggunaan statin intensitas tinggi justru sedikit meningkatkan risiko hiperglikemia/diabetes awitan baru. Opsi D: Salah. Sakit kepala dapat muncul secara sporadis, tetapi bukan efek samping paling sering dan khas dari statin dibandingkan mialgia. Opsi E: Salah. Opsi a (mialgia) adalah jawaban yang tepat.",
-      "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 35 (Agents Used in Dyslipidemia). Halaman 25 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 35 (Agents Used in Dyslipidemia). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3400"
   },
@@ -81812,7 +81812,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Antitrombosis / Hemostatik / Dislipidemia",
     "subtopic": null,
-    "question": "Xeno (58 tahun) dibawa ke Unit Gawat Darurat dengan keluhan sesak dan lelah saat beraktivitas serta nyeri dada kiri seperti ditusuk sejak 2 bulan lalu. Riwayat hipertensi 5 tahun konsumsi amlodipine 5 mg tidak teratur. TD 160/90 mmHg, HR 88x/menit, RR 24x/menit, T 36,7 C. Radiograﬁ toraks dan EKG menunjukkan hipertroﬁ ventrikel kiri. Proﬁl lipid: total Chol 250 mg/dL, TG 350 mg/dL, LDL-C 178 mg/dL, HDL 35 mg/dL. Ia mendapat simvastatin yang dapat Halaman 26 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) menimbulkan efek samping miopati. Mekanisme berikut yang merupakan dasar timbulnya efek samping miopati adalah:",
+    "question": "Xeno (58 tahun) dibawa ke Unit Gawat Darurat dengan keluhan sesak dan lelah saat beraktivitas serta nyeri dada kiri seperti ditusuk sejak 2 bulan lalu. Riwayat hipertensi 5 tahun konsumsi amlodipine 5 mg tidak teratur. TD 160/90 mmHg, HR 88x/menit, RR 24x/menit, T 36,7 C. Radiograﬁ toraks dan EKG menunjukkan hipertroﬁ ventrikel kiri. Proﬁl lipid: total Chol 250 mg/dL, TG 350 mg/dL, LDL-C 178 mg/dL, HDL 35 mg/dL. Ia mendapat simvastatin yang dapat Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) menimbulkan efek samping miopati. Mekanisme berikut yang merupakan dasar timbulnya efek samping miopati adalah:",
     "options": [
       "A. Menginduksi creatine kinase",
       "B. Stimulasi lipoprotein lipase",
@@ -81838,7 +81838,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Antitrombosis / Hemostatik / Dislipidemia",
     "subtopic": null,
-    "question": "Xeno (55 tahun) menderita unstable angina, mendapat obat hipolipidemik Atorvastatin. Efek obat tersebut pada pasien ini meliputi: (1) Penurunan kadar LDL-C (2) Menstabilkan plak ateromatosa Halaman 27 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (3) Menurunkan kerentanan LDL-C terhadap oksidasi (4) Anti inﬂamasi pada vaskular",
+    "question": "Xeno (55 tahun) menderita unstable angina, mendapat obat hipolipidemik Atorvastatin. Efek obat tersebut pada pasien ini meliputi: (1) Penurunan kadar LDL-C (2) Menstabilkan plak ateromatosa Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (3) Menurunkan kerentanan LDL-C terhadap oksidasi (4) Anti inﬂamasi pada vaskular",
     "options": [
       "A. (1), (2), (3)",
       "B. (1), (3)",
@@ -81864,7 +81864,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Antitrombosis / Hemostatik / Dislipidemia",
     "subtopic": null,
-    "question": "Xeno (60 tahun) dengan riwayat stroke iskemi, mendapat resep obat hipolipidemik Atorvastatin 40 mg/hari. Pernyataan yang BENAR mengenai obat tersebut adalah: (1) Menghambat sintesis asam mevalonat (2) Meningkatkan ekspresi reseptor LDL-C (3) Menstabilkan plak ateromatous (4) Merupakan high intensity statin therapy Halaman 28 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Xeno (60 tahun) dengan riwayat stroke iskemi, mendapat resep obat hipolipidemik Atorvastatin 40 mg/hari. Pernyataan yang BENAR mengenai obat tersebut adalah: (1) Menghambat sintesis asam mevalonat (2) Meningkatkan ekspresi reseptor LDL-C (3) Menstabilkan plak ateromatous (4) Merupakan high intensity statin therapy Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. (1), (2), (3)",
       "B. (1), (3)",
@@ -81893,7 +81893,7 @@ window.QUESTION_BANK = [
     "question": "Xeno (76 tahun) dengan riwayat penyakit jantung koroner, mendapat resep obat hipolipidemik Atorvastatin 20 mg/hari. Pernyataan yang BENAR terkait efek terapi obat tersebut adalah: (1) Menurunkan LDL-C (2) Meningkatkan HDL-C (3) Menurunkan trigliserida (4) Merupakan high intensity statin therapy",
     "options": [
       "A. (1), (2), (3)",
-      "B. (1), (3) Halaman 29 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "B. (1), (3) Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "C. (2), (4)",
       "D. (4) saja",
       "E. (1), (2), (3), (4)"
@@ -81921,7 +81921,7 @@ window.QUESTION_BANK = [
       "A. (1), (2), (3)",
       "B. (1), (3)",
       "C. (2), (4)",
-      "D. (4) saja Halaman 30 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "D. (4) saja Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "E. (1), (2), (3), (4)"
     ],
     "answer": 4,
@@ -81954,7 +81954,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "c. Simvastatin",
-      "mekanisme": "Pasien berusia 50 tahun dengan diabetes melitus tipe 2 (GDP 160 mg/dL, GD2PP 250 mg/dL, HbA1c 8%) dan hiperkolesterolemia dominan LDL-C (165 mg/dL, sedangkan TG batas normal Halaman 31 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) 150 mg/dL) termasuk kelompok risiko tinggi penyakit kardiovaskular. Sesuai pedoman klinis (ACC/AHA dan PERKENI), pasien DM usia 40–75 tahun wajib mendapatkan terapi statin (seperti simvastatin) sebagai obat hipolipidemik lini pertama untuk menurunkan LDL-C dan risiko kardiovaskular. Niacin justru sebaiknya dihindari pada DM karena memperburuk resistensi insulin dan meningkatkan hiperglikemia.",
+      "mekanisme": "Pasien berusia 50 tahun dengan diabetes melitus tipe 2 (GDP 160 mg/dL, GD2PP 250 mg/dL, HbA1c 8%) dan hiperkolesterolemia dominan LDL-C (165 mg/dL, sedangkan TG batas normal Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) 150 mg/dL) termasuk kelompok risiko tinggi penyakit kardiovaskular. Sesuai pedoman klinis (ACC/AHA dan PERKENI), pasien DM usia 40–75 tahun wajib mendapatkan terapi statin (seperti simvastatin) sebagai obat hipolipidemik lini pertama untuk menurunkan LDL-C dan risiko kardiovaskular. Niacin justru sebaiknya dihindari pada DM karena memperburuk resistensi insulin dan meningkatkan hiperglikemia.",
       "eliminasi": "Opsi A: Salah. Niacin memperburuk kontrol glikemik (meningkatkan resistensi insulin dan hiperglikemia) serta menyebabkan ﬂushing, sehingga tidak dipilih pada pasien DM. Opsi B: Salah. Colesevelam (pengikat asam empedu) hanya berperan sebagai terapi tambahan/lini kedua karena eﬁkasi penurunan LDL-C lebih rendah dibanding statin dan dapat meningkatkan trigliserida. Opsi C: Benar. Simvastatin (golongan statin) adalah terapi lini pertama yang paling tepat untuk pasien DM tipe 2 usia 40–75 tahun dengan peningkatan dominan LDL-C (165 mg/dL). Opsi D: Salah. Gemﬁbrozil diindikasikan terutama untuk hipertrigliseridemia berat (>500 mg/dL), sedangkan trigliserida pasien ini hanya 150 mg/dL. Opsi E: Salah. Ezetimibe merupakan terapi lini kedua/tambahan bila target LDL-C tidak tercapai dengan statin atau pada pasien intoleransi statin.",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 35 (Agents Used in Dyslipidemia)."
     },
@@ -81981,7 +81981,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "b. Atorvastatin",
-      "mekanisme": "Pasien mengalami infark miokard akut dengan elevasi segmen ST (STEMI inferior) disertai peningkatan kolesterol total dan LDL-C. Pada seluruh pasien sindrom koroner akut/IMA, pemberian high-intensity statin—khususnya atorvastatin (40–80 mg/hari)—merupakan terapi hipolipidemik lini pertama yang harus segera dimulai tanpa memandang nilai awal LDL-C. Selain Halaman 32 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) menurunkan LDL-C ≥50%, atorvastatin memberikan efek pleiotropik cepat berupa stabilisasi plak ateromatosa, perbaikan disfungsi endotel, dan penurunan inﬂamasi vaskular pascainfark.",
+      "mekanisme": "Pasien mengalami infark miokard akut dengan elevasi segmen ST (STEMI inferior) disertai peningkatan kolesterol total dan LDL-C. Pada seluruh pasien sindrom koroner akut/IMA, pemberian high-intensity statin—khususnya atorvastatin (40–80 mg/hari)—merupakan terapi hipolipidemik lini pertama yang harus segera dimulai tanpa memandang nilai awal LDL-C. Selain Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) menurunkan LDL-C ≥50%, atorvastatin memberikan efek pleiotropik cepat berupa stabilisasi plak ateromatosa, perbaikan disfungsi endotel, dan penurunan inﬂamasi vaskular pascainfark.",
       "eliminasi": "Opsi A: Salah. Cholestyramine bukan terapi lini pertama pada IMA karena penurunan LDL-C moderat, tidak memiliki bukti stabilisasi plak akut, dan mengganggu absorpsi obat kardiovaskular lain. Opsi B: Benar. Atorvastatin (high-intensity statin) merupakan terapi hipolipidemik lini pertama pada infark miokard akut untuk menurunkan LDL-C secara cepat dan menstabilkan plak ateromatosa. Opsi C: Salah. Gemﬁbrozil ditujukan untuk menurunkan trigliserida, bukan terapi lini pertama sindrom koroner akut. Opsi D: Salah. Mipomersen (antisense oligonucleotide terhadap apo B-100) hanya diindikasikan khusus untuk hiperkolesterolemia familial homozigot dan berisiko tinggi hepatotoksisitas. Opsi E: Salah. Evolocumab (inhibitor PCSK9) merupakan terapi tambahan bila LDL-C tetap di atas target setelah terapi statin intensitas tinggi maksimal (dengan/tanpa ezetimibe), bukan monoterapi lini pertama.",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 35 (Agents Used in Dyslipidemia)."
     },
@@ -82009,7 +82009,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "b. Inhibisi transport protein Niemann-Pick C1-Like 1 (NPC1L1) di enterosit",
-      "mekanisme": "Ezetimibe bekerja secara selektif menghambat protein transporter sterol Niemann-Pick C1-Like 1 (NPC1L1) pada membran brush border enterosit usus halus, sehingga memblokir absorpsi kolesterol baik yang berasal dari makanan maupun dari empedu. Berkurangnya pengiriman kolesterol dari usus ke hati menurunkan cadangan kolesterol hepatik dan memicu peningkatan ekspresi reseptor LDL, sehingga kadar LDL-C plasma turun tambahan sekitar 15–20%. Halaman 33 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Kombinasi ezetimibe dengan statin bersifat sinergis karena secara simultan menekan sintesis kolesterol endogen di hepar dan absorpsi kolesterol eksogen/bilier di usus.",
+      "mekanisme": "Ezetimibe bekerja secara selektif menghambat protein transporter sterol Niemann-Pick C1-Like 1 (NPC1L1) pada membran brush border enterosit usus halus, sehingga memblokir absorpsi kolesterol baik yang berasal dari makanan maupun dari empedu. Berkurangnya pengiriman kolesterol dari usus ke hati menurunkan cadangan kolesterol hepatik dan memicu peningkatan ekspresi reseptor LDL, sehingga kadar LDL-C plasma turun tambahan sekitar 15–20%. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Kombinasi ezetimibe dengan statin bersifat sinergis karena secara simultan menekan sintesis kolesterol endogen di hepar dan absorpsi kolesterol eksogen/bilier di usus.",
       "eliminasi": "Opsi A: Salah. Aktivasi reseptor inti PPAR-alfa merupakan mekanisme kerja golongan ﬁbrat (gemﬁbrozil, fenoﬁbrate). Opsi B: Benar. Ezetimibe menghambat protein transporter NPC1L1 di enterosit usus halus sehingga mengurangi penyerapan kolesterol ke dalam sirkulasi. Opsi C: Salah. Inhibisi enzim HMG-CoA reductase merupakan mekanisme kerja golongan statin. Opsi D: Salah. Inhibisi enzim DGAT-2 berperan dalam penghambatan sintesis trigliserida (bukan mekanisme ezetimibe; sebagian dikaitkan dengan niacin). Opsi E: Salah. Inhibisi PCSK9 merupakan mekanisme kerja antibodi monoklonal seperti evolocumab dan alirocumab.",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 35 (Agents Used in Dyslipidemia)."
     },
@@ -82038,7 +82038,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "b. Ezetimibe",
       "mekanisme": "Pasien mengalami hiperkolesterolemia berat (LDL-C 194 mg/dL, ≥190 mg/dL) dengan trigliserida normal (80 mg/dL), namun memiliki riwayat intoleransi statin berupa nyeri otot (mialgia). Pada kondisi intoleransi statin, ezetimibe merupakan obat penurun LDL-C non-statin pilihan pertama karena bekerja lokal menghambat absorpsi kolesterol via NPC1L1 di usus halus tanpa menghambat jalur mevalonat di otot rangka, sehingga proﬁl keamanannya terhadap otot sangat baik. Modiﬁkasi gaya hidup atau ﬁtosterol saja tidak memadai untuk menurunkan LDL-C ≥190 mg/dL secara optimal.",
-      "eliminasi": "Opsi A: Salah. Suplemen ﬁtosterol hanya menurunkan LDL-C secara minimal (~5–10%) dan tidak cukup sebagai terapi utama pada LDL-C 194 mg/dL. Halaman 34 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Benar. Ezetimibe efektif menurunkan LDL-C (~18–20%) tanpa menimbulkan efek samping miopati/mialgia sehingga menjadi alternatif farmakologis tepat bagi pasien intoleransi statin. Opsi C: Salah. Perubahan pola makan tetap dianjurkan sebagai dasar terapi, tetapi tidak cukup memadai sendirian pada hiperkolesterolemia berat (LDL-C ≥190 mg/dL). Opsi D: Salah. Suplemen asam lemak omega-3 terutama bekerja menurunkan kadar trigliserida, sedangkan trigliserida pasien ini sudah normal (80 mg/dL). Opsi E: Salah. Simvastatin adalah statin lipoﬁlik dengan risiko mialgia/miopati paling tinggi di antara golongan statin sehingga tidak tepat diberikan pada pasien dengan riwayat nyeri otot akibat statin.",
+      "eliminasi": "Opsi A: Salah. Suplemen ﬁtosterol hanya menurunkan LDL-C secara minimal (~5–10%) dan tidak cukup sebagai terapi utama pada LDL-C 194 mg/dL. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Benar. Ezetimibe efektif menurunkan LDL-C (~18–20%) tanpa menimbulkan efek samping miopati/mialgia sehingga menjadi alternatif farmakologis tepat bagi pasien intoleransi statin. Opsi C: Salah. Perubahan pola makan tetap dianjurkan sebagai dasar terapi, tetapi tidak cukup memadai sendirian pada hiperkolesterolemia berat (LDL-C ≥190 mg/dL). Opsi D: Salah. Suplemen asam lemak omega-3 terutama bekerja menurunkan kadar trigliserida, sedangkan trigliserida pasien ini sudah normal (80 mg/dL). Opsi E: Salah. Simvastatin adalah statin lipoﬁlik dengan risiko mialgia/miopati paling tinggi di antara golongan statin sehingga tidak tepat diberikan pada pasien dengan riwayat nyeri otot akibat statin.",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 35 (Agents Used in Dyslipidemia)."
     },
     "id": "Q3410"
@@ -82064,7 +82064,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "d. Inhibisi proprotein convertase subtilisin/kexin type 9 (PCSK9)",
       "mekanisme": "Evolocumab adalah antibodi monoklonal manusia sepenuhnya (fully human IgG2) yang diberikan secara subkutan dan bekerja dengan mengikat serta menghambat proprotein convertase subtilisin/kexin type 9 (PCSK9) yang bersirkulasi. Secara ﬁsiologis, PCSK9 berikatan dengan reseptor LDL pada permukaan hepatosit dan mengarahkannya menuju degradasi lisosomal sehingga jumlah reseptor LDL berkurang. Dengan memblokir PCSK9, evolocumab mencegah degradasi reseptor LDL sehingga reseptor dapat didaur ulang kembali ke permukaan sel hati dan menurunkan kadar LDL-C plasma hingga 50–60% tambahan di atas terapi statin dan ezetimibe.",
-      "eliminasi": "Opsi A: Salah. Inhibisi DGAT-2 berkaitan dengan penurunan sintesis trigliserida, bukan mekanisme evolocumab. Opsi B: Salah. Inhibisi enzim HMG-CoA reductase adalah mekanisme kerja golongan statin. Opsi C: Salah. Aktivasi reseptor PPAR-alfa adalah mekanisme kerja golongan ﬁbrat. Halaman 35 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Benar. Evolocumab menghambat protein PCSK9 sehingga mencegah degradasi reseptor LDL di hepatosit dan meningkatkan klirens LDL-C secara dramatis. Opsi E: Salah. Inhibisi protein transporter NPC1L1 di enterosit adalah mekanisme kerja ezetimibe.",
+      "eliminasi": "Opsi A: Salah. Inhibisi DGAT-2 berkaitan dengan penurunan sintesis trigliserida, bukan mekanisme evolocumab. Opsi B: Salah. Inhibisi enzim HMG-CoA reductase adalah mekanisme kerja golongan statin. Opsi C: Salah. Aktivasi reseptor PPAR-alfa adalah mekanisme kerja golongan ﬁbrat. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Benar. Evolocumab menghambat protein PCSK9 sehingga mencegah degradasi reseptor LDL di hepatosit dan meningkatkan klirens LDL-C secara dramatis. Opsi E: Salah. Inhibisi protein transporter NPC1L1 di enterosit adalah mekanisme kerja ezetimibe.",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 35 (Agents Used in Dyslipidemia)."
     },
     "id": "Q3411"
@@ -82092,7 +82092,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "c. Gemﬁbrozil",
       "mekanisme": "Gemﬁbrozil merupakan obat antidislipidemia golongan derivat asam ﬁbrat yang bekerja sebagai agonis reseptor nuklear peroxisome proliferator-activated receptor-alpha (PPAR-α). Aktivasi PPAR-α meningkatkan transkripsi gen lipoprotein lipase (LPL) dan apo A-I/A-II serta menekan ekspresi apo C-III (inhibitor LPL), sehingga hidrolisis trigliserida pada VLDL dan kilomikron meningkat drastis dan kadar trigliserida plasma turun sebesar 30–50% disertai peningkatan HDL-C. Perlu diwaspadai bahwa gemﬁbrozil menghambat glukuronidasi statin sehingga kombinasinya dengan statin berisiko tinggi menimbulkan rabdomiolisis.",
-      "eliminasi": "Opsi A: Salah. Niacin menghambat lipolisis jaringan adiposa dan sintesis VLDL hepatik, bukan agonis PPAR-alfa. Opsi B: Salah. Asam nikotinat adalah nama lain dari niacin, bukan golongan ﬁbrat. Opsi C: Benar. Gemﬁbrozil adalah golongan ﬁbrat yang menstimulasi reseptor PPAR-alfa untuk meningkatkan aktivitas lipoprotein lipase dan menurunkan kadar trigliserida secara efektif. Opsi D: Salah. Ezetimibe menghambat protein transporter NPC1L1 di usus halus untuk menurunkan absorpsi kolesterol. Opsi E: Salah. Cholestyramine bekerja mengikat asam empedu di lumen usus dan justru dapat sedikit meningkatkan kadar trigliserida. Halaman 36 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Niacin menghambat lipolisis jaringan adiposa dan sintesis VLDL hepatik, bukan agonis PPAR-alfa. Opsi B: Salah. Asam nikotinat adalah nama lain dari niacin, bukan golongan ﬁbrat. Opsi C: Benar. Gemﬁbrozil adalah golongan ﬁbrat yang menstimulasi reseptor PPAR-alfa untuk meningkatkan aktivitas lipoprotein lipase dan menurunkan kadar trigliserida secara efektif. Opsi D: Salah. Ezetimibe menghambat protein transporter NPC1L1 di usus halus untuk menurunkan absorpsi kolesterol. Opsi E: Salah. Cholestyramine bekerja mengikat asam empedu di lumen usus dan justru dapat sedikit meningkatkan kadar trigliserida. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 35 (Agents Used in Dyslipidemia)."
     },
     "id": "Q3412"
@@ -82119,7 +82119,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "b. Fenoﬁbrate",
       "mekanisme": "Fenoﬁbrate adalah obat golongan ﬁbrat generasi baru yang bekerja sebagai agonis reseptor nuklear PPAR-α di hepar, otot, dan jaringan adiposa. Stimulasi PPAR-α menginduksi sintesis enzim lipoprotein lipase (LPL), meningkatkan oksidasi asam lemak bebas, serta menurunkan produksi apo C-III sehingga kadar trigliserida plasma menurun secara bermakna dan kadar HDL- C meningkat. Dibandingkan gemﬁbrozil, fenoﬁbrate jauh lebih aman bila harus dikombinasikan dengan statin karena tidak menghambat proses glukuronidasi statin secara signiﬁkan.",
       "eliminasi": "Opsi A: Salah. Ezetimibe bekerja menghambat protein NPC1L1 di enterosit usus halus untuk menurunkan LDL-C. Opsi B: Benar. Fenoﬁbrate adalah obat golongan ﬁbrat yang bekerja menstimulasi reseptor PPAR- alfa untuk mengatasi hipertrigliseridemia. Opsi C: Salah. Niacin bukan agonis PPAR-alfa, melainkan penghambat lipolisis jaringan adiposa melalui reseptor GPR109A. Opsi D: Salah. Cholestyramine adalah resin pengikat asam empedu yang menurunkan LDL-C dan dapat menaikkan trigliserida. Opsi E: Salah. Asam nikotinat merupakan sinonim dari niacin, tidak bekerja menstimulasi PPAR- alfa.",
-      "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 35 (Agents Used in Dyslipidemia). Halaman 37 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 35 (Agents Used in Dyslipidemia). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3413"
   },
@@ -82159,7 +82159,7 @@ window.QUESTION_BANK = [
     "subtopic": null,
     "question": "Obat hipolipidemik yang dapat mengganggu absorpsi antikoagulan Warfarin adalah:",
     "options": [
-      "A. Simvastatin Halaman 38 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "A. Simvastatin Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "B. Niacin",
       "C. Ezetimibe",
       "D. Cholestyramine",
@@ -82191,7 +82191,7 @@ window.QUESTION_BANK = [
       "B. Menghambat sintesis kolesterol melalui inhibisi HMG-CoA reductase",
       "C. Menghambat absorpsi kolesterol melalui kanal NPC1L1",
       "D. Mengaktivasi enzim lipoprotein lipase di pembuluh darah",
-      "E. Menghambat degradasi reseptor LDL oleh PCSK9 Halaman 39 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Menghambat degradasi reseptor LDL oleh PCSK9 Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 0,
     "media": null,
@@ -82223,7 +82223,7 @@ window.QUESTION_BANK = [
     "answer": 2,
     "media": null,
     "discussion": {
-      "jawabanTepat": "c. Risiko peningkatan kadar gula darah (terutama pada penggunaan statin atau niacin) Halaman 40 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "c. Risiko peningkatan kadar gula darah (terutama pada penggunaan statin atau niacin) Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Pemberian beberapa obat antidislipidemia pada pasien diabetes melitus memerlukan pemantauan kontrol glikemik karena berpotensi meningkatkan kadar glukosa darah. Niacin (asam nikotinat) diketahui kuat menginduksi resistensi insulin dan meningkatkan glukoneogenesis hepatik sehingga dapat memicu hiperglikemia bermakna. Statin—khususnya pada intensitas tinggi—juga dikaitkan dengan sedikit peningkatan kadar HbA1c dan risiko diabetes awitan baru, meskipun manfaat kardioprotektif statin pada pasien diabetes jauh lebih besar daripada risiko peningkatan glukosa tersebut sehingga pemantauan glukosa dan penyesuaian dosis antidiabetik tetap dianjurkan.",
       "eliminasi": "Opsi A: Salah. Obat antidiabetik secara umum tidak menurunkan efektivitas obat dislipidemia. Opsi B: Salah. Terlalu umum dibandingkan opsi c yang secara spesiﬁk menyebutkan mekanisme dan golongan obat penyebabnya (peningkatan gula darah akibat statin atau niacin). Opsi C: Benar. Statin (terutama intensitas tinggi) dan niacin dapat meningkatkan kadar gula darah/resistensi insulin sehingga kontrol glikemik pasien DM perlu dipantau saat terapi bersama. Opsi D: Salah. Pernyataan ini terlalu umum dan tidak menjelaskan interaksi spesiﬁk antara obat dislipidemia dan kontrol glikemik pasien diabetes. Opsi E: Salah. Opsi c merupakan pernyataan klinis yang paling tepat dan spesiﬁk.",
       "rujukan": "Modul Kuliah Anticoagulants, Antithrombotic, Thrombolytics, and Antidyslipidemia — Abdul Khairul Rizki Purba, dr., M.Sc., Sp.FK., Ph.D. (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 35 (Agents Used in Dyslipidemia)."
@@ -82249,7 +82249,7 @@ window.QUESTION_BANK = [
     "answer": 1,
     "media": null,
     "discussion": {
-      "jawabanTepat": "b. Neuroleptic malignant syndrome Halaman 41 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "b. Neuroleptic malignant syndrome Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Neuroleptic malignant syndrome (NMS) merupakan reaksi idiosinkratik yang mengancam jiwa akibat blokade reseptor dopamin D2 secara mendadak dan masif di jalur nigrostriatal serta hipotalamus oleh antipsikotik (baik tipikal maupun atipikal seperti risperidon). Manifestasi klasiknya meliputi hipertermia berat (suhu >= 40 C), rigiditas otot menyeluruh (lead-pipe rigidity), perubahan status mental, instabilitas otonom (ﬂuktuasi tekanan darah/takikardia), dan rhabdomiolisis yang ditandai peningkatan kreatin kinase (CK) serta mioglobinuria. Tata laksana utamanya adalah penghentian segera antipsikotik, terapi suportif intensif, serta pemberian agonis dopamin seperti bromokriptin atau relaksan otot dantrolen.",
       "eliminasi": "Opsi A: Salah. Tardive dyskinesia adalah efek samping kronis (muncul setelah penggunaan jangka panjang) berupa gerakan involunter koreoatetoid di daerah orofasial akibat supersensitivitas reseptor D2, tanpa hipertermia maupun rhabdomiolisis. Opsi B: Benar. Tetrad hipertermia 40 C, rigiditas otot menyeluruh, perubahan kesadaran, disotonomia, mioglobinuria akibat rhabdomiolisis, serta respons terhadap bromokriptin merupakan ciri khas Neuroleptic Malignant Syndrome (NMS). Opsi C: Salah. Distonia akut berupa spasme otot fokal (misalnya tortikolis atau krisis okulogirik) yang responsif terhadap antikolinergik (difenhidramin/benztropin) dan tidak disertai hipertermia berat atau mioglobinuria. Opsi D: Salah. Sindroma ekstrapiramidal merupakan istilah payung untuk gangguan motorik (distonia, akatisia, parkinsonisme, tardive dyskinesia) yang tidak mencakup kedaruratan hipertermia dan rhabdomiolisis khas NMS. Opsi E: Salah. Akatisia adalah rasa gelisah motorik subjektif yang membuat pasien sulit duduk diam, tanpa demam tinggi, rigiditas menyeluruh, atau rhabdomiolisis.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antipsikotik (FK UNAIR, Dr. Mohammad Fathul Qorib, dr., Sp.KFR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 29."
@@ -82276,7 +82276,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "a. Memiliki aﬁnitas yang kuat terhadap reseptor dopamin",
-      "mekanisme": "Haloperidol merupakan antipsikotik tipikal (generasi pertama) golongan butirofenon dengan potensi tinggi yang bekerja melalui blokade kuat pada reseptor dopamin D2 di jalur mesolimbik Halaman 42 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) untuk meredakan gejala positif skizofrenia seperti halusinasi auditori. Karena aﬁnitasnya sangat tinggi terhadap reseptor D2 termasuk di jalur nigrostriatal, haloperidol memiliki risiko tinggi menimbulkan sindroma ekstrapiramidal (EPS). Sebaliknya, aﬁnitas haloperidol terhadap reseptor histamin H1, muskarinik M1, dan alfa-1 adrenergik relatif lemah sehingga efek sedasi dan hipotensi ortostatiknya lebih ringan dibandingkan antipsikotik potensi rendah seperti klorpromazin.",
+      "mekanisme": "Haloperidol merupakan antipsikotik tipikal (generasi pertama) golongan butirofenon dengan potensi tinggi yang bekerja melalui blokade kuat pada reseptor dopamin D2 di jalur mesolimbik Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) untuk meredakan gejala positif skizofrenia seperti halusinasi auditori. Karena aﬁnitasnya sangat tinggi terhadap reseptor D2 termasuk di jalur nigrostriatal, haloperidol memiliki risiko tinggi menimbulkan sindroma ekstrapiramidal (EPS). Sebaliknya, aﬁnitas haloperidol terhadap reseptor histamin H1, muskarinik M1, dan alfa-1 adrenergik relatif lemah sehingga efek sedasi dan hipotensi ortostatiknya lebih ringan dibandingkan antipsikotik potensi rendah seperti klorpromazin.",
       "eliminasi": "Opsi A: Benar. Haloperidol adalah antipsikotik tipikal potensi tinggi yang memiliki aﬁnitas sangat kuat terhadap reseptor dopamin D2. Opsi B: Salah. Haloperidol termasuk golongan antipsikotik tipikal (generasi pertama), bukan atipikal (generasi kedua). Opsi C: Salah. Blokade kuat reseptor D2 di jalur nigrostriatal justru membuat haloperidol sangat rawan menimbulkan sindroma ekstrapiramidal. Opsi D: Salah. Klorpromazin (potensi rendah) memiliki blokade reseptor H1 jauh lebih kuat sehingga efek sedasinya lebih dominan daripada haloperidol. Opsi E: Salah. Efek blokade alfa-1 adrenergik haloperidol relatif lemah dibandingkan klorpromazin sehingga hipotensi ortostatiknya lebih ringan.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antipsikotik (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 29."
     },
@@ -82302,7 +82302,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "c. Agranulositosis",
-      "mekanisme": "Clozapine merupakan antipsikotik atipikal (generasi kedua) yang memiliki rasio blokade reseptor 5-HT2A terhadap D2 sangat tinggi serta aﬁnitas lemah pada reseptor D2 nigrostriatal, sehingga memiliki risiko sindrom ekstrapiramidal paling rendah dan menjadi pilihan pada skizofrenia resisten terapi. Meskipun demikian, clozapine memiliki efek samping hematologis idiosinkratik yang khas dan berpotensi fatal berupa agranulositosis (neutropenia berat pada 1-2% pasien). Oleh karena itu, penggunaan clozapine mewajibkan pemantauan hitung neutroﬁl absolut (ANC) secara rutin sebelum dan selama terapi. Halaman 43 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Clozapine merupakan antipsikotik atipikal (generasi kedua) yang memiliki rasio blokade reseptor 5-HT2A terhadap D2 sangat tinggi serta aﬁnitas lemah pada reseptor D2 nigrostriatal, sehingga memiliki risiko sindrom ekstrapiramidal paling rendah dan menjadi pilihan pada skizofrenia resisten terapi. Meskipun demikian, clozapine memiliki efek samping hematologis idiosinkratik yang khas dan berpotensi fatal berupa agranulositosis (neutropenia berat pada 1-2% pasien). Oleh karena itu, penggunaan clozapine mewajibkan pemantauan hitung neutroﬁl absolut (ANC) secara rutin sebelum dan selama terapi. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah. Pemanjangan interval QT paling menonjol pada thioridazine, ziprasidone, atau haloperidol IV, bukan efek samping khas utama yang membatasi clozapine. Opsi B: Salah. Clozapine terutama dimetabolisme di hepar (CYP1A2) dan tidak dikenal memiliki nefrotoksisitas sebagai efek samping khas utama. Opsi C: Benar. Agranulositosis (penurunan berat sel neutroﬁl) adalah efek samping paling khas dan berpotensi fatal dari clozapine yang mengharuskan pemantauan darah berkala. Opsi D: Salah. Deep vein thrombosis bukan merupakan efek samping spesiﬁk utama clozapine dibandingkan agranulositosis, miokarditis, kejang, dan sindrom metabolik. Opsi E: Salah. Hiperkoagulopati bukan merupakan efek samping hematologis utama khas clozapine.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antipsikotik (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 29."
     },
@@ -82329,7 +82329,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "b. Miosis",
       "mekanisme": "Imipramin adalah antidepresan trisiklik (TCA) yang selain menghambat ambilan kembali serotonin dan norepinefrin, juga memiliki aktivitas antagonis kuat terhadap reseptor kolinergik muskarinik (efek antimuskarinik/antikolinergik). Blokade reseptor muskarinik pada mata menyebabkan paralisis otot sﬁngter pupil dan otot siliaris sehingga timbul midriasis (dilatasi pupil), penglihatan kabur (sikloplegia), serta dapat mencetuskan serangan glaukoma sudut tertutup akut. Selain itu, blokade muskarinik pada saluran cerna dan saluran kemih menyebabkan penurunan motilitas usus (obstipasi) dan relaksasi otot detrusor (retensi urin).",
-      "eliminasi": "Opsi A: Salah. Obstipasi (konstipasi) merupakan efek samping antimuskarinik klasik akibat penurunan peristaltik usus oleh imipramin. Opsi B: Benar. Imipramin menyebabkan midriasis (pelebaran pupil) akibat blokade reseptor muskarinik M3 pada otot sﬁngter iris, bukan miosis. Opsi C: Salah. Midriasis akibat efek antikolinergik imipramin dapat menyumbat aliran keluar humor akuos dan memicu serangan glaukoma sudut tertutup. Halaman 44 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Penglihatan kabur terjadi akibat sikloplegia (hilangnya akomodasi lensa) karena blokade muskarinik. Opsi E: Salah. Retensi urin adalah efek antimuskarinik khas TCA akibat penurunan kontraksi otot detrusor dan peningkatan tonus sﬁngter kandung kemih.",
+      "eliminasi": "Opsi A: Salah. Obstipasi (konstipasi) merupakan efek samping antimuskarinik klasik akibat penurunan peristaltik usus oleh imipramin. Opsi B: Benar. Imipramin menyebabkan midriasis (pelebaran pupil) akibat blokade reseptor muskarinik M3 pada otot sﬁngter iris, bukan miosis. Opsi C: Salah. Midriasis akibat efek antikolinergik imipramin dapat menyumbat aliran keluar humor akuos dan memicu serangan glaukoma sudut tertutup. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Penglihatan kabur terjadi akibat sikloplegia (hilangnya akomodasi lensa) karena blokade muskarinik. Opsi E: Salah. Retensi urin adalah efek antimuskarinik khas TCA akibat penurunan kontraksi otot detrusor dan peningkatan tonus sﬁngter kandung kemih.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antidepresan (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 30."
     },
     "id": "Q3421"
@@ -82356,7 +82356,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "d. Venlafaksin",
       "mekanisme": "Venlafaksin termasuk golongan Serotonin-Norepinephrine Reuptake Inhibitor (SNRI) yang bekerja secara ganda menghambat transporter ambilan kembali serotonin (SERT) dan norepinefrin (NET) di membran presinaps. Hambatan ini meningkatkan konsentrasi kedua neurotransmiter monoamin tersebut di celah sinaps tanpa menimbulkan efek antimuskarinik atau kardiotoksisitas seberat antidepresan trisiklik (TCA). Selain untuk gangguan depresi mayor, venlafaksin juga efektif untuk gangguan cemas menyeluruh dan nyeri neuropati.",
       "eliminasi": "Opsi A: Salah. Fluoksetin adalah golongan SSRI (Selective Serotonin Reuptake Inhibitor) yang bekerja selektif menghambat ambilan kembali serotonin saja. Opsi B: Salah. Trazodon adalah golongan antagonis serotonin (SARI) yang utamanya memblokade reseptor 5-HT2A dan menghambat reuptake serotonin secara lemah. Opsi C: Salah. Paroksetin adalah golongan SSRI yang bekerja selektif pada transporter serotonin (SERT). Opsi D: Benar. Venlafaksin adalah golongan SNRI yang menghambat ambilan kembali serotonin sekaligus norepinefrin di celah sinaps. Opsi E: Salah. Sertralin adalah golongan SSRI yang selektif menghambat reuptake serotonin.",
-      "rujukan": "Modul Kuliah Farmakologi SSP - Antidepresan (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 30. Halaman 45 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi SSP - Antidepresan (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 30. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3422"
   },
@@ -82395,7 +82395,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Farmakologi SSP",
     "subtopic": null,
-    "question": "Xeno (80 tahun) mengeluh terganggu dengan pola tidurnya yang tidak teratur. Karakteristik obat hipnotik yang paling ideal: mula kerja cepat, mempertahankan tidur sepanjang malam, dan tidak meninggalkan efek residu. Pilihan yang paling sesuai adalah: Halaman 46 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Xeno (80 tahun) mengeluh terganggu dengan pola tidurnya yang tidak teratur. Karakteristik obat hipnotik yang paling ideal: mula kerja cepat, mempertahankan tidur sepanjang malam, dan tidak meninggalkan efek residu. Pilihan yang paling sesuai adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Triazolam",
       "B. Alprazolam",
@@ -82426,7 +82426,7 @@ window.QUESTION_BANK = [
       "A. Diazepam 2 mg 2x/hari + obat golongan fenotiazin",
       "B. Diazepam 2,5 mg 3x/hari",
       "C. Diazepam 2 mg 2x/hari + obat golongan trisiklik depresan",
-      "D. Diazepam 2 mg 1x/hari  Halaman 47 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "D. Diazepam 2 mg 1x/hari Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "E. Diazepam 2 mg 3x/hari"
     ],
     "answer": 3,
@@ -82459,7 +82459,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "c. Valproic acid",
-      "mekanisme": "Asam valproat (valproic acid) merupakan antiepilepsi spektrum luas (broad-spectrum) pilihan utama pada epilepsi campuran yang mencakup kejang tonik-klonik umum (grand mal), kejang fokal/psikomotor, dan kejang absence. Spektrum luas ini berasal dari mekanisme kerja Halaman 48 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) multipelnya, yaitu memblokade kanal natrium bergerbang voltase, menghambat kanal kalsium tipe-T di neuron talamus (efektif untuk absence), serta meningkatkan kadar GABA melalui inhibisi GABA transaminase dan stimulasi glutamat dekarboksilase.",
+      "mekanisme": "Asam valproat (valproic acid) merupakan antiepilepsi spektrum luas (broad-spectrum) pilihan utama pada epilepsi campuran yang mencakup kejang tonik-klonik umum (grand mal), kejang fokal/psikomotor, dan kejang absence. Spektrum luas ini berasal dari mekanisme kerja Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) multipelnya, yaitu memblokade kanal natrium bergerbang voltase, menghambat kanal kalsium tipe-T di neuron talamus (efektif untuk absence), serta meningkatkan kadar GABA melalui inhibisi GABA transaminase dan stimulasi glutamat dekarboksilase.",
       "eliminasi": "Opsi A: Salah. Carbamazepine efektif untuk kejang fokal dan tonik-klonik umum, tetapi tidak efektif dan justru dapat memperburuk absence seizure. Opsi B: Salah. Phenobarbital tidak efektif untuk mengatasi absence seizure dan bukan pilihan utama epilepsi campuran. Opsi C: Benar. Valproic acid adalah antiepilepsi spektrum luas yang efektif secara bersamaan untuk grand mal, kejang psikomotor (fokal), dan absence seizure. Opsi D: Salah. Clonazepam merupakan benzodiazepin yang efektif untuk absence/mioklonik, tetapi cepat menimbulkan toleransi dan bukan monoterapi utama untuk grand mal serta psikomotor. Opsi E: Salah. Diazepam terutama digunakan untuk terminasi kejang akut/status epileptikus secara parenteral, bukan terapi rumatan epilepsi campuran.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antiepilepsi (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 24."
     },
@@ -82486,7 +82486,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "d. Triazolam",
       "mekanisme": "Pasien yang sukar memulai tidur namun dapat mempertahankan tidur nyenyak setelah tertidur mengalami sleep-onset insomnia (insomnia inisial). Obat hipnotik yang paling sesuai adalah agen dengan absorpsi oral cepat, mula kerja sangat cepat, dan durasi kerja singkat agar segera menginduksi tidur tanpa meninggalkan sedasi residu di pagi hari. Triazolam memenuhi kriteria tersebut karena memiliki mula kerja cepat (15-30 menit) dan waktu paruh eliminasi sangat singkat (1,5-5 jam).",
-      "eliminasi": "Opsi A: Salah. Oxazepam memiliki absorpsi oral dan mula kerja yang lambat sehingga kurang sesuai untuk pasien yang sulit memulai tidur. Halaman 49 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Salah. Lorazepam memiliki mula kerja sedang dan waktu paruh menengah (10-20 jam), lebih sering digunakan sebagai anxiolitik atau antikonvulsan akut. Opsi C: Salah. Chlordiazepoxide memiliki waktu paruh panjang dengan metabolit aktif dan terutama dipakai untuk gejala putus alkohol serta ansietas. Opsi D: Benar. Triazolam bekerja sangat cepat dan singkat sehingga ideal untuk mengatasi kesulitan memulai tidur (sleep-onset insomnia). Opsi E: Salah. Temazepam memiliki absorpsi yang relatif lebih lambat dan durasi menengah sehingga lebih cocok untuk insomnia pemeliharaan tidur (sleep-maintenance insomnia).",
+      "eliminasi": "Opsi A: Salah. Oxazepam memiliki absorpsi oral dan mula kerja yang lambat sehingga kurang sesuai untuk pasien yang sulit memulai tidur. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Salah. Lorazepam memiliki mula kerja sedang dan waktu paruh menengah (10-20 jam), lebih sering digunakan sebagai anxiolitik atau antikonvulsan akut. Opsi C: Salah. Chlordiazepoxide memiliki waktu paruh panjang dengan metabolit aktif dan terutama dipakai untuk gejala putus alkohol serta ansietas. Opsi D: Benar. Triazolam bekerja sangat cepat dan singkat sehingga ideal untuk mengatasi kesulitan memulai tidur (sleep-onset insomnia). Opsi E: Salah. Temazepam memiliki absorpsi yang relatif lebih lambat dan durasi menengah sehingga lebih cocok untuk insomnia pemeliharaan tidur (sleep-maintenance insomnia).",
       "rujukan": "Modul Kuliah Farmakologi SSP - Sedatif-Hipnotik (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 22."
     },
     "id": "Q3427"
@@ -82512,7 +82512,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "d. Flurazepam",
       "mekanisme": "Flurazepam merupakan benzodiazepin hipnotik yang mengalami metabolisme oksidatif di hepar membentuk metabolit aktif N-desalkylﬂurazepam dengan waktu paruh eliminasi sangat panjang, yaitu sekitar 40-100 jam (dapat melebihi 100 jam pada pasien lanjut usia). Waktu paruh yang sangat panjang ini membuat ﬂurazepam mudah terakumulasi pada pemakaian berulang dan menyebabkan efek hangover atau sedasi pada siang hari. Sebaliknya, lorazepam, temazepam, dan oksazepam (LOT) langsung mengalami glukuronidasi fase II menjadi metabolit inaktif dengan waktu paruh menengah.",
-      "eliminasi": "Opsi A: Salah. Lorazepam memiliki waktu paruh menengah (10-20 jam) dan tidak membentuk metabolit aktif. Opsi B: Salah. Temazepam memiliki waktu paruh menengah (8-20 jam) dan langsung dikonjugasi tanpa metabolit aktif. Opsi C: Salah. Oksazepam memiliki waktu paruh relatif singkat hingga menengah (5-15 jam) tanpa metabolit aktif. Opsi D: Benar. Flurazepam menghasilkan metabolit aktif N-desalkylﬂurazepam dengan waktu paruh eliminasi sangat panjang (40-100+ jam). Opsi E: Salah. Alprazolam memiliki waktu paruh menengah (~12 jam), jauh lebih singkat daripada ﬂurazepam. Halaman 50 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Lorazepam memiliki waktu paruh menengah (10-20 jam) dan tidak membentuk metabolit aktif. Opsi B: Salah. Temazepam memiliki waktu paruh menengah (8-20 jam) dan langsung dikonjugasi tanpa metabolit aktif. Opsi C: Salah. Oksazepam memiliki waktu paruh relatif singkat hingga menengah (5-15 jam) tanpa metabolit aktif. Opsi D: Benar. Flurazepam menghasilkan metabolit aktif N-desalkylﬂurazepam dengan waktu paruh eliminasi sangat panjang (40-100+ jam). Opsi E: Salah. Alprazolam memiliki waktu paruh menengah (~12 jam), jauh lebih singkat daripada ﬂurazepam. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi SSP - Sedatif-Hipnotik (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 22."
     },
     "id": "Q3428"
@@ -82539,7 +82539,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "e. (1), (2), (3), (4)",
       "mekanisme": "Selain indikasi utamanya pada gangguan depresi mayor, berbagai golongan antidepresan memiliki indikasi klinis luas yang berbasis bukti. Golongan SSRI dan SNRI merupakan lini pertama untuk gangguan kecemasan (GAD, panik, OCD, PTSD) serta Premenstrual Dysphoric Disorder (PMDD). Golongan TCA (seperti amitriptilin) dan SNRI (duloksetin, venlafaksin) efektif sebagai terapi nyeri neuropati melalui penguatan jalur inhibisi nyeri desendens, sedangkan bupropion (NDRI) disetujui untuk membantu penghentian kebiasaan merokok.",
       "eliminasi": "Opsi A: Salah. Mengabaikan pernyataan (4) yang benar karena bupropion digunakan secara resmi untuk penghentian kebiasaan merokok. Opsi B: Salah. Pernyataan (2) dan (4) juga benar. Opsi C: Salah. Pernyataan (1) dan (3) juga benar. Opsi D: Salah. Pernyataan (1), (2), dan (3) juga benar. Opsi E: Benar. Semua pernyataan (1) kecemasan (SSRI/SNRI), (2) nyeri neuropati (TCA/SNRI), (3) PMDD (SSRI), dan (4) berhenti merokok (bupropion) merupakan indikasi klinis obat golongan antidepresan.",
-      "rujukan": "Modul Kuliah Farmakologi SSP - Antidepresan (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 30. Halaman 51 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi SSP - Antidepresan (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 30. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3429"
   },
@@ -82580,7 +82580,7 @@ window.QUESTION_BANK = [
     "question": "Xeno (38 tahun) menggunakan tranylcypromine (penghambat MAO) untuk depresi. Setelah makan malam perayaan, ia mengalami sakit kepala parah dan nyeri dada dengan TD 190/135 mmHg. Krisis hipertensi tersebut kemungkinan besar karena konsumsi:",
     "options": [
       "A. Roti gandum",
-      "B. Salad hijau Halaman 52 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "B. Salad hijau Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "C. Salmon panggang",
       "D. Anggur merah",
       "E. Kue cokelat"
@@ -82615,7 +82615,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "d. Diazepam (IV)",
-      "mekanisme": "Status epileptikus adalah kegawatdaruratan neurologis berupa kejang berkepanjangan atau berulang tanpa pemulihan kesadaran yang harus segera dihentikan untuk mencegah kerusakan neuron permanen. Benzodiazepin intravena—seperti diazepam IV atau lorazepam IV— merupakan terapi lini pertama karena sangat lipoﬁlik sehingga cepat menembus sawar darah Halaman 53 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) otak dan bekerja dalam hitungan menit. Diazepam meningkatkan frekuensi pembukaan kanal klorida pada reseptor GABA-A sehingga memicu hiperpolarisasi neuron dan memutus aktivitas kejang akut.",
+      "mekanisme": "Status epileptikus adalah kegawatdaruratan neurologis berupa kejang berkepanjangan atau berulang tanpa pemulihan kesadaran yang harus segera dihentikan untuk mencegah kerusakan neuron permanen. Benzodiazepin intravena—seperti diazepam IV atau lorazepam IV— merupakan terapi lini pertama karena sangat lipoﬁlik sehingga cepat menembus sawar darah Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) otak dan bekerja dalam hitungan menit. Diazepam meningkatkan frekuensi pembukaan kanal klorida pada reseptor GABA-A sehingga memicu hiperpolarisasi neuron dan memutus aktivitas kejang akut.",
       "eliminasi": "Opsi A: Salah. Carbamazepine hanya tersedia secara oral dan tidak digunakan sebagai lini pertama untuk terminasi segera status epileptikus. Opsi B: Salah. Tiagabine adalah penghambat reuptake GABA oral untuk terapi tambahan kejang fokal, bukan untuk status epileptikus. Opsi C: Salah. Asam valproat IV merupakan terapi lini kedua (setelah benzodiazepin gagal atau untuk mencegah kekambuhan), bukan lini pertama. Opsi D: Benar. Diazepam IV adalah terapi lini pertama yang bekerja cepat untuk memutus kejang pada status epileptikus. Opsi E: Salah. Ethosuximide hanya efektif untuk absence seizure oral dan tidak memiliki peran dalam status epileptikus tonik-klonik.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antiepilepsi (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 24."
     },
@@ -82641,7 +82641,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "e. (1), (2), (3), (4)",
-      "mekanisme": "Phenytoin (golongan hidantoin) merupakan antiepilepsi blokade kanal Na+ yang memiliki beragam efek samping kronis khas. Pada kehamilan, phenytoin bersifat teratogenik dan dapat menimbulkan fetal hydantoin syndrome (gangguan pertumbuhan, dismorﬁsme kraniofasial, celah bibir/palatum). Pada penggunaan jangka panjang, phenytoin menyebabkan hiperplasia gingiva akibat peningkatan ekspresi PDGF pada makrofag gingiva, serta menginduksi enzim CYP450 hepar yang mempercepat katabolisme vitamin D menjadi metabolit inaktif sehingga berujung pada deﬁsiensi vitamin D dan osteomalasia. Halaman 54 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Phenytoin (golongan hidantoin) merupakan antiepilepsi blokade kanal Na+ yang memiliki beragam efek samping kronis khas. Pada kehamilan, phenytoin bersifat teratogenik dan dapat menimbulkan fetal hydantoin syndrome (gangguan pertumbuhan, dismorﬁsme kraniofasial, celah bibir/palatum). Pada penggunaan jangka panjang, phenytoin menyebabkan hiperplasia gingiva akibat peningkatan ekspresi PDGF pada makrofag gingiva, serta menginduksi enzim CYP450 hepar yang mempercepat katabolisme vitamin D menjadi metabolit inaktif sehingga berujung pada deﬁsiensi vitamin D dan osteomalasia. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah. Mengabaikan pernyataan (4) yang benar karena deﬁsiensi vitamin D merupakan mekanisme langsung terjadinya osteomalasia akibat induksi CYP450 oleh phenytoin. Opsi B: Salah. Pernyataan (2) dan (4) juga benar. Opsi C: Salah. Pernyataan (1) dan (3) juga benar. Opsi D: Salah. Pernyataan (1), (2), dan (3) juga benar. Opsi E: Benar. Keempat pernyataan benar: phenytoin menyebabkan teratogenesis (fetal hydantoin syndrome), hiperplasia gingiva, serta induksi metabolisme vitamin D yang memicu deﬁsiensi vitamin D dan osteomalasia.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antiepilepsi (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 24."
     },
@@ -82668,7 +82668,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "a. (1), (2), (3)",
       "mekanisme": "Overdosis antidepresan trisiklik (TCA) bersifat sangat fatal dengan manifestasi klasik dikenal sebagai '3 C' (Coma, Convulsions, Cardiotoxicity) disertai depresi napas akibat penekanan SSP berat. Pada sistem kardiovaskular, kombinasi efek antimuskarinik kuat dan blokade kanal natrium jantung (efek mirip kuinidin) menimbulkan sinus takikardia, pemanjangan interval QRS (>100 ms), hipotensi akibat blokade alfa-1, dan aritmia ventrikel maligna—bukan bradikardi. Tata laksana spesiﬁk untuk kardiotoksisitas TCA adalah alkalinisasi serum menggunakan natrium bikarbonat intravena.",
-      "eliminasi": "Opsi A: Benar. Pernyataan (1) koma, (2) konvulsi, dan (3) depresi napas benar merupakan manifestasi overdosis TCA, sedangkan pernyataan (4) salah karena overdosis TCA menyebabkan takikardia dan aritmia ventrikel, bukan bradikardi. Opsi B: Salah. Pernyataan (2) konvulsi juga merupakan manifestasi klasik overdosis TCA. Halaman 55 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah. Pernyataan (4) bradikardi salah, sementara (1) dan (3) benar. Opsi D: Salah. Pernyataan (4) bradikardi salah. Opsi E: Salah. Pernyataan (4) salah karena efek antimuskarinik TCA menimbulkan takikardia.",
+      "eliminasi": "Opsi A: Benar. Pernyataan (1) koma, (2) konvulsi, dan (3) depresi napas benar merupakan manifestasi overdosis TCA, sedangkan pernyataan (4) salah karena overdosis TCA menyebabkan takikardia dan aritmia ventrikel, bukan bradikardi. Opsi B: Salah. Pernyataan (2) konvulsi juga merupakan manifestasi klasik overdosis TCA. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah. Pernyataan (4) bradikardi salah, sementara (1) dan (3) benar. Opsi D: Salah. Pernyataan (4) bradikardi salah. Opsi E: Salah. Pernyataan (4) salah karena efek antimuskarinik TCA menimbulkan takikardia.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antidepresan (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 30."
     },
     "id": "Q3434"
@@ -82695,7 +82695,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "c. (2), (4)",
       "mekanisme": "Selective Serotonin Reuptake Inhibitors (SSRI) merupakan antidepresan lini pertama yang bekerja menghambat secara selektif transporter ambilan kembali serotonin (SERT) tanpa efek antimuskarinik atau kardiotoksik bermakna. Anggota golongan SSRI meliputi ﬂuoxetine, sertraline, paroxetine, citalopram, escitalopram, dan ﬂuvoxamine. Sementara itu, clomipramine dan imipramine termasuk golongan antidepresan trisiklik (TCA) yang menghambat reuptake serotonin maupun norepinefrin secara non-selektif.",
       "eliminasi": "Opsi A: Salah. Pernyataan (1) clomipramine dan (3) imipramine adalah golongan TCA, bukan SSRI. Opsi B: Salah. Clomipramine dan imipramine keduanya adalah golongan TCA. Opsi C: Benar. Hanya pernyataan (2) sertraline dan (4) ﬂuoxetine yang termasuk golongan SSRI. Opsi D: Salah. Sertraline pada pernyataan (2) juga merupakan golongan SSRI. Opsi E: Salah. Pernyataan (1) dan (3) bukan golongan SSRI.",
-      "rujukan": "Modul Kuliah Farmakologi SSP - Antidepresan (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 30. Halaman 56 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi SSP - Antidepresan (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 30. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3435"
   },
@@ -82733,7 +82733,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Farmakologi SSP",
     "subtopic": null,
-    "question": "Nava (43 tahun) mendapat obat haloperidol dan dibawa ke UGD dengan suhu tubuh meningkat cepat (40 C), otot kaku, tremor, kesadaran menurun, dan kadar serum kreatin kinase (CK) meningkat. Penjelasan paling tepat adalah: Halaman 57 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Nava (43 tahun) mendapat obat haloperidol dan dibawa ke UGD dengan suhu tubuh meningkat cepat (40 C), otot kaku, tremor, kesadaran menurun, dan kadar serum kreatin kinase (CK) meningkat. Penjelasan paling tepat adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Alergi",
       "B. Neuroleptic malignant syndrome (NMS)",
@@ -82765,7 +82765,7 @@ window.QUESTION_BANK = [
       "B. Chlorpromazine",
       "C. Thioridazine",
       "D. Risperidone",
-      "E. Fluphenazine Halaman 58 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Fluphenazine Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 3,
     "media": null,
@@ -82797,7 +82797,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "e. Chlorpromazine",
-      "mekanisme": "Chlorpromazine adalah antipsikotik tipe klasik/tipikal (generasi pertama, golongan fenotiazin alifatik) yang mekanisme antipsikotiknya terutama diperantarai oleh blokade reseptor dopamin D2 di jalur mesolimbik. Sebagai antipsikotik klasik pertama yang ditemukan, chlorpromazine juga memblokade reseptor H1, M1, dan alfa-1 sehingga menghasilkan efek sedasi dan hipotensi Halaman 59 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) ortostatik yang cukup menonjol. Keempat pilihan lainnya (quetiapine, risperidone, clozapine, olanzapine) merupakan antipsikotik atipikal (generasi kedua) dengan mekanisme dominan antagonisme 5-HT2A/D2.",
+      "mekanisme": "Chlorpromazine adalah antipsikotik tipe klasik/tipikal (generasi pertama, golongan fenotiazin alifatik) yang mekanisme antipsikotiknya terutama diperantarai oleh blokade reseptor dopamin D2 di jalur mesolimbik. Sebagai antipsikotik klasik pertama yang ditemukan, chlorpromazine juga memblokade reseptor H1, M1, dan alfa-1 sehingga menghasilkan efek sedasi dan hipotensi Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) ortostatik yang cukup menonjol. Keempat pilihan lainnya (quetiapine, risperidone, clozapine, olanzapine) merupakan antipsikotik atipikal (generasi kedua) dengan mekanisme dominan antagonisme 5-HT2A/D2.",
       "eliminasi": "Opsi A: Salah. Quetiapine adalah antipsikotik atipikal (generasi kedua) dengan aﬁnitas D2 yang rendah dan disosiasi cepat. Opsi B: Salah. Risperidone adalah antipsikotik atipikal (generasi kedua), bukan tipe klasik. Opsi C: Salah. Clozapine adalah antipsikotik atipikal dengan aﬁnitas dominan pada reseptor D4 dan 5-HT2A serta aﬁnitas rendah pada D2. Opsi D: Salah. Olanzapine merupakan golongan antipsikotik atipikal (generasi kedua). Opsi E: Benar. Chlorpromazine adalah antipsikotik tipe klasik (tipikal/generasi pertama) yang bekerja terutama melalui blokade reseptor D2.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antipsikotik (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 29."
     },
@@ -82824,7 +82824,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "c. Menurunnya densitas reseptor Morﬁn",
       "mekanisme": "Toleransi terhadap efek analgesik morﬁn pada penggunaan berulang terutama bersifat farmakodinamik (seluler), bukan farmakokinetik. Paparan agonis opioid secara kontinu memicu fosforilasi reseptor opioid mu oleh G-protein-coupled receptor kinase (GRK), perekrutan beta- arrestin, pelepasan kopling (uncoupling) dari protein Gi/o, serta internalisasi dan degradasi reseptor sehingga densitas reseptor fungsional di permukaan membran neuron menurun (down- regulation). Akibatnya, diperlukan dosis yang semakin tinggi untuk mencapai derajat analgesia yang sama.",
-      "eliminasi": "Opsi A: Salah. Peningkatan aﬁnitas reseptor justru akan meningkatkan respons obat, bukan menimbulkan toleransi. Opsi B: Salah. Toleransi morﬁn tidak terutama disebabkan oleh induksi enzim metabolisme (toleransi metabolik/farmakokinetik minimal). Halaman 60 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Benar. Desensitisasi dan internalisasi/down-regulation yang menurunkan densitas reseptor opioid mu fungsional merupakan mekanisme utama toleransi morﬁn. Opsi D: Salah. Penurunan ikatan protein plasma justru meningkatkan fraksi obat bebas yang aktif, bukan menyebabkan toleransi. Opsi E: Salah. Konsentrasi morﬁn di otak pada dosis tetap tidak menurun secara bermakna; perubahan utama terjadi pada tingkat reseptor dan jalur sinyal intraselular.",
+      "eliminasi": "Opsi A: Salah. Peningkatan aﬁnitas reseptor justru akan meningkatkan respons obat, bukan menimbulkan toleransi. Opsi B: Salah. Toleransi morﬁn tidak terutama disebabkan oleh induksi enzim metabolisme (toleransi metabolik/farmakokinetik minimal). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Benar. Desensitisasi dan internalisasi/down-regulation yang menurunkan densitas reseptor opioid mu fungsional merupakan mekanisme utama toleransi morﬁn. Opsi D: Salah. Penurunan ikatan protein plasma justru meningkatkan fraksi obat bebas yang aktif, bukan menyebabkan toleransi. Opsi E: Salah. Konsentrasi morﬁn di otak pada dosis tetap tidak menurun secara bermakna; perubahan utama terjadi pada tingkat reseptor dan jalur sinyal intraselular.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Analgesik Opioid (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 31."
     },
     "id": "Q3440"
@@ -82850,7 +82850,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "a. Miosis",
       "mekanisme": "Pada penggunaan agonis opioid kronis seperti morﬁn, toleransi berkembang dengan kecepatan berbeda terhadap berbagai efek farmakologisnya. Toleransi berkembang relatif cepat dan nyata terhadap efek analgesia, euforia, sedasi, mual/muntah, serta depresi pernapasan. Sebaliknya, hanya terdapat dua efek utama opioid yang hampir tidak pernah mengalami toleransi meskipun digunakan dalam jangka panjang, yaitu miosis (konstriksi pupil / pinpoint pupil melalui stimulasi nukleus Edinger-Westphal) dan konstipasi (penurunan motilitas usus).",
-      "eliminasi": "Opsi A: Benar. Miosis (bersama konstipasi) adalah efek morﬁn yang tidak mengalami toleransi meskipun pada penggunaan kronis. Opsi B: Salah. Depresi pernapasan mengalami toleransi seiring pemakaian morﬁn jangka panjang. Opsi C: Salah. Mual dan muntah akibat stimulasi CTZ biasanya mengalami toleransi dalam beberapa hari hingga minggu pertama terapi. Opsi D: Salah. Efek sedatif morﬁn mengalami toleransi cukup cepat pada penggunaan rutin. Opsi E: Salah. Efek analgesia mengalami toleransi sehingga pasien nyeri kanker sering memerlukan eskalasi dosis. Halaman 61 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Benar. Miosis (bersama konstipasi) adalah efek morﬁn yang tidak mengalami toleransi meskipun pada penggunaan kronis. Opsi B: Salah. Depresi pernapasan mengalami toleransi seiring pemakaian morﬁn jangka panjang. Opsi C: Salah. Mual dan muntah akibat stimulasi CTZ biasanya mengalami toleransi dalam beberapa hari hingga minggu pertama terapi. Opsi D: Salah. Efek sedatif morﬁn mengalami toleransi cukup cepat pada penggunaan rutin. Opsi E: Salah. Efek analgesia mengalami toleransi sehingga pasien nyeri kanker sering memerlukan eskalasi dosis. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi SSP - Analgesik Opioid (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 31."
     },
     "id": "Q3441"
@@ -82877,7 +82877,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "e. Morﬁn",
       "mekanisme": "Morﬁn (dan beberapa opioid fenantren seperti kodein dan meperidin) mampu merangsang degranulasi sel mast secara langsung melalui mekanisme non-IgE (pseudoalergi) sehingga melepaskan histamin. Pelepasan histamin tersebut menimbulkan pruritus lokal di sekitar tempat suntikan, pruritus generalisata, urtikaria, kemerahan kulit (ﬂushing), hingga bronkokonstriksi dan vasodilatasi. Sebaliknya, opioid sintetik golongan fenilpiperidin seperti fentanyl hampir tidak memicu pelepasan histamin.",
       "eliminasi": "Opsi A: Salah. Asetaminofen (parasetamol) bukan pemicu khas degranulasi sel mast pascainjeksi intramuskular. Opsi B: Salah. Indomethacin adalah NSAID yang tidak secara khas menimbulkan pruritus lokal- generalisata akibat pelepasan histamin pascainjeksi IM. Opsi C: Salah. Fentanyl adalah opioid sintetik yang memiliki risiko pelepasan histamin sangat minimal dibandingkan morﬁn. Opsi D: Salah. Ibuprofen adalah NSAID yang tidak menimbulkan degranulasi sel mast langsung seperti morﬁn. Opsi E: Benar. Morﬁn menginduksi pelepasan histamin langsung dari sel mast sehingga khas menyebabkan gatal di tempat injeksi dan pruritus generalisata.",
-      "rujukan": "Modul Kuliah Farmakologi SSP - Analgesik Opioid (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 31. Halaman 62 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi SSP - Analgesik Opioid (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 31. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3442"
   },
@@ -82915,7 +82915,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Farmakologi SSP",
     "subtopic": null,
-    "question": "Pernyataan yang BENAR mengenai cara kerja dan karakteristik dekstrometorfan HBr adalah: (1) Tidak berefek analgesik dan tidak bersifat adiktif (2) Meningkatkan ambang rangsang reﬂeks batuk secara sentral dengan kekuatan setara kodein (3) Jarang menimbulkan kantuk dan gangguan saluran cerna Halaman 63 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (4) Dosis besar dapat menimbulkan depresi napas",
+    "question": "Pernyataan yang BENAR mengenai cara kerja dan karakteristik dekstrometorfan HBr adalah: (1) Tidak berefek analgesik dan tidak bersifat adiktif (2) Meningkatkan ambang rangsang reﬂeks batuk secara sentral dengan kekuatan setara kodein (3) Jarang menimbulkan kantuk dan gangguan saluran cerna Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (4) Dosis besar dapat menimbulkan depresi napas",
     "options": [
       "A. (1), (2), (3)",
       "B. (1), (3)",
@@ -82946,7 +82946,7 @@ window.QUESTION_BANK = [
       "A. Anestetik lokal golongan amida dengan masa kerja obat medium",
       "B. Anestetik lokal golongan ester",
       "C. Anestetik lokal golongan ester yang kurang poten + vasokonstriktor",
-      "D. Anestetik lokal golongan amida + vasokonstriktor  Halaman 64 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "D. Anestetik lokal golongan amida + vasokonstriktor Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "E. Anestetik lokal golongan ester surface use only"
     ],
     "answer": 3,
@@ -82979,7 +82979,7 @@ window.QUESTION_BANK = [
     "answer": 2,
     "media": null,
     "discussion": {
-      "jawabanTepat": "c. Voltage-gated natrium Halaman 65 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "c. Voltage-gated natrium Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Anestetik lokal bekerja dengan menembus membran akson saraf dalam bentuk basa non-ionik yang larut lemak, lalu terionisasi kembali di sitoplasma dan berikatan secara reversibel dengan sisi intraselular kanal natrium bergerbang voltase (voltage-gated Na+ channel). Ikatan ini memblokade inﬂuks ion natrium (Na+) sehingga mencegah depolarisasi membran dan menghentikan inisiasi maupun propagasi potensial aksi pada serabut saraf nosiseptif (terutama serabut A-delta dan C). Akibatnya, impuls nyeri tidak dapat dihantarkan ke susunan saraf pusat.",
       "eliminasi": "Opsi A: Salah. Penghambatan kanal kalsium bukan mekanisme primer anestetik lokal (lebih berperan pada obat antiepilepsi tertentu atau penghambat kanal kalsium kardiovaskular). Opsi B: Salah. Blokade kanal kalium memperlambat repolarisasi, bukan mekanisme utama penghentian konduksi impuls anestetik lokal. Opsi C: Benar. Anestetik lokal memblokade kanal natrium bergerbang voltase (voltage-gated Na+ channel) sehingga mencegah depolarisasi dan konduksi impuls nyeri. Opsi D: Salah. Depolarisasi akson bergantung pada inﬂuks natrium, bukan inﬂuks kalium. Opsi E: Salah. Pengeluaran kalsium bukan mekanisme kerja anestetik lokal.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Anestesi Lokal (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 26."
@@ -83006,7 +83006,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "b. (1), (3)",
-      "mekanisme": "Obat anestesi umum yang ideal harus menghasilkan induksi yang cepat dan mulus agar pasien segera melewati stadium II (stadium eksitasi/delirium) yang rawan laringospasme, muntah, dan aritmia. Selain itu, kedalaman anestesi harus mudah diatur dan pemulihan kesadaran harus berlangsung cepat setelah pemberian obat dihentikan tanpa efek residu toksik. Hilangnya rasa nyeri yang tetap menetap setelah anestesi dihentikan tidak termasuk kriteria anestesi umum Halaman 66 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) ideal karena sifat anestesi harus reversibel penuh dan cepat, sedangkan nyeri pascaoperasi dikelola terpisah dengan analgesik.",
+      "mekanisme": "Obat anestesi umum yang ideal harus menghasilkan induksi yang cepat dan mulus agar pasien segera melewati stadium II (stadium eksitasi/delirium) yang rawan laringospasme, muntah, dan aritmia. Selain itu, kedalaman anestesi harus mudah diatur dan pemulihan kesadaran harus berlangsung cepat setelah pemberian obat dihentikan tanpa efek residu toksik. Hilangnya rasa nyeri yang tetap menetap setelah anestesi dihentikan tidak termasuk kriteria anestesi umum Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) ideal karena sifat anestesi harus reversibel penuh dan cepat, sedangkan nyeri pascaoperasi dikelola terpisah dengan analgesik.",
       "eliminasi": "Opsi A: Salah. Pernyataan (2) salah karena induksi/hilangnya kesadaran seharusnya cepat dan mulus, bukan perlahan. Opsi B: Benar. Pernyataan (1) induksi cepat dan (3) pemulihan cepat setelah penghentian obat adalah kriteria anestesi umum ideal, sedangkan (2) dan (4) salah. Opsi C: Salah. Baik pernyataan (2) maupun (4) salah. Opsi D: Salah. Pernyataan (4) salah karena efek anestesi umum ideal bersifat reversibel cepat setelah obat dihentikan. Opsi E: Salah. Pernyataan (2) dan (4) salah.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Anestesi Umum (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 25."
     },
@@ -83032,7 +83032,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Tidak dapat ditentukan huruf pastinya tanpa graﬁk/tabel asli (pilih kurva linear / kinetika eliminasi orde pertama)",
-      "mekanisme": "Phenytoin (golongan hidantoin) terkenal memiliki kelemahan farmakokinetik berupa eliminasi yang dapat jenuh (saturable / kinetika Michaelis-Menten / mendekati orde nol) pada rentang konsentrasi terapeutik (10-20 mcg/mL) karena kapasitas enzim hidroksilasi hepar (CYP2C9/CYP2C19) terbatas; akibatnya, peningkatan dosis harian yang kecil saja dapat memicu lonjakan kadar plasma secara eksponensial (kurva melengkung tajam ke atas) dan toksisitas berat (nistagmus, ataksia, diplopia). Sebaliknya, obat dengan proﬁl farmakokinetik terbaik mengikuti kinetika eliminasi orde pertama (ﬁrst-order kinetics), di mana klirens tetap konstan sehingga hubungan antara dosis harian dan kadar tunak (Css) membentuk garis lurus proporsional (linear). Catatan keterbatasan: graﬁk atau tabel pembanding Obat A sampai Obat E dari naskah asli UAB tidak terlampir pada dokumen tabulasi, sehingga pemilihan huruf opsi secara spesiﬁk tidak dapat dipastikan tanpa melihat graﬁk asli tersebut. Halaman 67 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Phenytoin (golongan hidantoin) terkenal memiliki kelemahan farmakokinetik berupa eliminasi yang dapat jenuh (saturable / kinetika Michaelis-Menten / mendekati orde nol) pada rentang konsentrasi terapeutik (10-20 mcg/mL) karena kapasitas enzim hidroksilasi hepar (CYP2C9/CYP2C19) terbatas; akibatnya, peningkatan dosis harian yang kecil saja dapat memicu lonjakan kadar plasma secara eksponensial (kurva melengkung tajam ke atas) dan toksisitas berat (nistagmus, ataksia, diplopia). Sebaliknya, obat dengan proﬁl farmakokinetik terbaik mengikuti kinetika eliminasi orde pertama (ﬁrst-order kinetics), di mana klirens tetap konstan sehingga hubungan antara dosis harian dan kadar tunak (Css) membentuk garis lurus proporsional (linear). Catatan keterbatasan: graﬁk atau tabel pembanding Obat A sampai Obat E dari naskah asli UAB tidak terlampir pada dokumen tabulasi, sehingga pemilihan huruf opsi secara spesiﬁk tidak dapat dipastikan tanpa melihat graﬁk asli tersebut. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Tidak dapat dipastikan tanpa graﬁk/tabel asli. Obat A benar hanya jika pada graﬁk aslinya menunjukkan hubungan dosis terhadap kadar plasma (Css) yang linear (kinetika orde pertama, tidak mengalami kejenuhan enzim). Opsi B: Tidak dapat dipastikan tanpa graﬁk/tabel asli. Obat B benar hanya jika pada graﬁk aslinya menunjukkan proﬁl kinetika orde pertama (kurva linear dengan waktu paruh konstan). Opsi C: Tidak dapat dipastikan tanpa graﬁk/tabel asli. Obat C benar hanya jika pada graﬁk aslinya menunjukkan kinetika eliminasi orde pertama, bukan kurva melengkung jenuh seperti phenytoin. Opsi D: Tidak dapat dipastikan tanpa graﬁk/tabel asli. Obat D benar hanya jika pada graﬁk aslinya menampilkan garis lurus proporsional antara peningkatan dosis dan kadar plasma. Opsi E: Tidak dapat dipastikan tanpa graﬁk/tabel asli. Obat E benar hanya jika pada graﬁk aslinya memiliki klirens konstan (kinetika orde pertama) sepanjang rentang dosis terapi.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antiepilepsi & Farmakokinetik Klinis (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 3 & Ch. 24."
     },
@@ -83060,7 +83060,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "e. (1), (2), (3), (4)",
       "mekanisme": "Antipsikotik tipikal (generasi pertama) memblokade reseptor dopamin D2 secara poten tidak hanya di jalur mesolimbik, tetapi juga di jalur nigrostriatal yang mengatur koordinasi motorik ekstrapiramidal. Deﬁsiensi transmisi dopaminergik relatif terhadap aktivitas kolinergik di striatum tersebut memicu drug-induced parkinsonism (salah satu manifestasi sindrom ekstrapiramidal). Gejala klinisnya meniru penyakit Parkinson idiopatik dengan tetrad klasik TRAP, yaitu resting tremor, rigiditas (cogwheel rigidity), bradikinesia/akinesia, dan postural instability.",
-      "eliminasi": "Opsi A: Salah. Pernyataan (4) postural instability juga merupakan bagian dari tetrad klasik drug- induced parkinsonism. Halaman 68 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Salah. Pernyataan (2) dan (4) juga benar. Opsi C: Salah. Pernyataan (1) dan (3) juga benar. Opsi D: Salah. Pernyataan (1), (2), dan (3) juga benar. Opsi E: Benar. Keempat gejala (bradikinesia, resting tremor, rigiditas, dan postural instability) merupakan manifestasi drug-induced parkinsonism akibat antipsikotik tipikal.",
+      "eliminasi": "Opsi A: Salah. Pernyataan (4) postural instability juga merupakan bagian dari tetrad klasik drug- induced parkinsonism. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Salah. Pernyataan (2) dan (4) juga benar. Opsi C: Salah. Pernyataan (1) dan (3) juga benar. Opsi D: Salah. Pernyataan (1), (2), dan (3) juga benar. Opsi E: Benar. Keempat gejala (bradikinesia, resting tremor, rigiditas, dan postural instability) merupakan manifestasi drug-induced parkinsonism akibat antipsikotik tipikal.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antipsikotik (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 29."
     },
     "id": "Q3449"
@@ -83088,7 +83088,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "a. Haloperidol",
       "mekanisme": "Pasien mengalami skizofrenia dengan gejala psikotik positif berat (halusinasi auditori-visual, waham kebesaran) disertai agitasi akut (mengamuk). Haloperidol merupakan antipsikotik golongan tipikal (generasi pertama, butirofenon) yang tersedia dalam sediaan injeksi intramuskular kerja cepat dan menjadi pilihan utama di layanan kegawatdaruratan/puskesmas untuk menenangkan agitasi psikotik akut melalui blokade kuat reseptor dopamin D2.",
       "eliminasi": "Opsi A: Benar. Haloperidol adalah antipsikotik tipikal pilihan utama dalam bentuk injeksi untuk menangani agitasi akut pada skizofrenia. Opsi B: Salah. Phenytoin adalah obat antiepilepsi golongan hidantoin, bukan antipsikotik. Opsi C: Salah. Clozapine adalah antipsikotik atipikal sediaan oral untuk skizofrenia resisten terapi, bukan injeksi tipikal lini pertama agitasi akut. Opsi D: Salah. Olanzapine termasuk golongan antipsikotik atipikal (generasi kedua), bukan tipikal. Opsi E: Salah. Risperidone termasuk golongan antipsikotik atipikal (generasi kedua), bukan tipikal.",
-      "rujukan": "Modul Kuliah Farmakologi SSP - Antipsikotik (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 29. Halaman 69 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi SSP - Antipsikotik (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 29. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3450"
   },
@@ -83130,7 +83130,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Farmakologi SSP",
     "subtopic": null,
-    "question": "Efek psikotomimetik obat golongan opioid diperantarai oleh reseptor: Halaman 70 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Efek psikotomimetik obat golongan opioid diperantarai oleh reseptor: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Reseptor kappa",
       "B. Reseptor mu",
@@ -83168,7 +83168,7 @@ window.QUESTION_BANK = [
     "answer": 2,
     "media": null,
     "discussion": {
-      "jawabanTepat": "c. Parkinsonisme Halaman 71 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "c. Parkinsonisme Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Sistem dopaminergik di SSP memiliki empat jalur utama yang dipengaruhi antipsikotik: mesolimbik (target efek antipsikotik untuk gejala positif), mesokortikal (berkaitan dengan gejala negatif/kognitif), nigrostriatal (pengatur kontrol motorik ekstrapiramidal), dan tuberoinfundibular (inhibisi sekresi prolaktin). Blokade reseptor D2 pada jalur nigrostriatal (substansia nigra ke striatum) menimbulkan gejala ekstrapiramidal (EPS), termasuk parkinsonisme imbas obat (bradikinesia, rigiditas, resting tremor), distonia akut, dan akatisia.",
       "eliminasi": "Opsi A: Salah. Hiperprolaktinemia disebabkan oleh blokade reseptor D2 di jalur tuberoinfundibular (hipoﬁsis anterior), bukan nigrostriatal. Opsi B: Salah. Efek antiemesis terjadi akibat blokade reseptor D2 di chemoreceptor trigger zone (CTZ) area postrema medula. Opsi C: Benar. Inhibisi reseptor D2 di jalur nigrostriatal menimbulkan sindroma ekstrapiramidal berupa parkinsonisme. Opsi D: Salah. Efek sedasi antipsikotik terutama diperantarai oleh blokade reseptor histamin H1 di SSP. Opsi E: Salah. Perburukan gejala negatif/kognitif lebih berkaitan dengan hipoaktivitas dopamin di jalur mesokortikal.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antipsikotik (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 29."
@@ -83197,7 +83197,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "a. (1), (2), (3)",
-      "mekanisme": "Analgesik opioid berikatan dengan reseptor opioid (terutama mu) yang terhubung dengan protein Gi/o penghambat adenilil siklase. Pada tingkat seluler di kornu dorsalis medula spinalis, aktivasi reseptor ini menutup kanal Ca2+ bergerbang voltase di presinaps sehingga menghambat pelepasan neurotransmiter eksitatorik (glutamat dan substansi P), serta membuka Halaman 72 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) kanal K+ di postsinaps (meningkatkan eﬂuks K+) yang memicu hiperpolarisasi. Pada tingkat supraspinal, opioid mengaktivasi jalur inhibisi nyeri desendens serotonergik dan noradrenergik dari periaqueductal grey (PAG) dan rostral ventromedial medulla (RVM) melalui disinhibisi interneuron GABAergik.",
+      "mekanisme": "Analgesik opioid berikatan dengan reseptor opioid (terutama mu) yang terhubung dengan protein Gi/o penghambat adenilil siklase. Pada tingkat seluler di kornu dorsalis medula spinalis, aktivasi reseptor ini menutup kanal Ca2+ bergerbang voltase di presinaps sehingga menghambat pelepasan neurotransmiter eksitatorik (glutamat dan substansi P), serta membuka Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) kanal K+ di postsinaps (meningkatkan eﬂuks K+) yang memicu hiperpolarisasi. Pada tingkat supraspinal, opioid mengaktivasi jalur inhibisi nyeri desendens serotonergik dan noradrenergik dari periaqueductal grey (PAG) dan rostral ventromedial medulla (RVM) melalui disinhibisi interneuron GABAergik.",
       "eliminasi": "Opsi A: Benar. Pernyataan (1), (2), dan (3) merupakan mekanisme kerja analgesik opioid yang tepat, sedangkan pernyataan (4) salah karena opioid justru menurunkan (bukan meningkatkan) inﬂuks kalsium. Opsi B: Salah. Pernyataan (2) peningkatan eﬂuks kalium dan hiperpolarisasi postsinaps juga benar. Opsi C: Salah. Pernyataan (4) salah sementara (1) dan (3) benar. Opsi D: Salah. Pernyataan (4) salah. Opsi E: Salah. Pernyataan (4) salah karena opioid menutup kanal Ca2+ presinaps untuk menekan pelepasan neurotransmiter.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Analgesik Opioid (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 31."
     },
@@ -83226,7 +83226,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "a. (1), (2), (3)",
-      "mekanisme": "Obat antikonvulsan (antiepilepsi) bekerja menekan cetusan listrik abnormal yang sinkron dan berlebihan di korteks serebri melalui tiga mekanisme utama: (1) memperkuat transmisi inhibitorik GABAergik (mis. benzodiazepin, barbiturat, vigabatrin, tiagabin), (2) menurunkan transmisi eksitatorik glutamatergik (mis. topiramat, felbamat, perampanel), dan (3) memodiﬁkasi konduksi kanal ion, yakni memblokade kanal Na+ bergerbang voltase (fenitoin, karbamazepin, lamotrigin) atau menghambat kanal Ca2+ tipe-T/presinaps (etosuksimid, Halaman 73 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) valproat, gabapentin). Peningkatan inﬂuks kalsium justru memicu eksitabilitas neuron dan kejang.",
+      "mekanisme": "Obat antikonvulsan (antiepilepsi) bekerja menekan cetusan listrik abnormal yang sinkron dan berlebihan di korteks serebri melalui tiga mekanisme utama: (1) memperkuat transmisi inhibitorik GABAergik (mis. benzodiazepin, barbiturat, vigabatrin, tiagabin), (2) menurunkan transmisi eksitatorik glutamatergik (mis. topiramat, felbamat, perampanel), dan (3) memodiﬁkasi konduksi kanal ion, yakni memblokade kanal Na+ bergerbang voltase (fenitoin, karbamazepin, lamotrigin) atau menghambat kanal Ca2+ tipe-T/presinaps (etosuksimid, Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) valproat, gabapentin). Peningkatan inﬂuks kalsium justru memicu eksitabilitas neuron dan kejang.",
       "eliminasi": "Opsi A: Benar. Pernyataan (1), (2), dan (3) merupakan tiga pilar mekanisme kerja obat antikonvulsan, sedangkan (4) salah karena antikonvulsan menghambat—bukan meningkatkan— inﬂuks kalsium. Opsi B: Salah. Pernyataan (2) menurunkan transmisi glutamat juga merupakan mekanisme kerja antikonvulsan. Opsi C: Salah. Pernyataan (4) salah sedangkan (1) dan (3) benar. Opsi D: Salah. Pernyataan (4) salah. Opsi E: Salah. Pernyataan (4) salah karena peningkatan inﬂuks kalsium bersifat pro-konvulsan.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antiepilepsi (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 24."
     },
@@ -83256,7 +83256,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "d. (4) saja",
       "mekanisme": "Kejang absence (petit mal) disebabkan oleh osilasi abnormal sirkuit talamokortikal yang bergantung pada arus kanal kalsium tipe-T (T-type Ca2+ current) di neuron talamus. Obat pilihan utama untuk absence seizure adalah ethosuximide (lini pertama untuk absence murni) dan asam valproat (valproic acid, efektif memblokade kanal Ca2+ tipe-T sekaligus berspektrum luas bila disertai kejang umum lain). Sebaliknya, carbamazepine, gabapentin, dan phenobarbital tidak efektif untuk absence seizure dan bahkan carbamazepine serta gabapentin dapat memperburuk frekuensi kejang absence.",
-      "eliminasi": "Opsi A: Salah. Carbamazepine, phenobarbital, dan gabapentin tidak efektif untuk absence seizure. Halaman 74 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Salah. Carbamazepine dan gabapentin justru dapat memperburuk absence seizure. Opsi C: Salah. Phenobarbital pada pernyataan (2) tidak efektif untuk absence seizure. Opsi D: Benar. Hanya pernyataan (4) valproic acid yang efektif dan sesuai untuk terapi epilepsi absence di antara keempat pilihan tersebut. Opsi E: Salah. Pernyataan (1), (2), dan (3) salah.",
+      "eliminasi": "Opsi A: Salah. Carbamazepine, phenobarbital, dan gabapentin tidak efektif untuk absence seizure. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Salah. Carbamazepine dan gabapentin justru dapat memperburuk absence seizure. Opsi C: Salah. Phenobarbital pada pernyataan (2) tidak efektif untuk absence seizure. Opsi D: Benar. Hanya pernyataan (4) valproic acid yang efektif dan sesuai untuk terapi epilepsi absence di antara keempat pilihan tersebut. Opsi E: Salah. Pernyataan (1), (2), dan (3) salah.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antiepilepsi (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 24."
     },
     "id": "Q3456"
@@ -83285,7 +83285,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "e. (1), (2), (3), (4)",
       "mekanisme": "Sebagian besar obat yang bekerja di susunan saraf pusat (SSP) memodulasi sintesis, pelepasan, ambilan kembali, atau reseptor neurotransmiter utama. Sistem dopaminergik menjadi target antipsikotik dan antiparkinson; sistem GABAergik (inhibitorik utama) menjadi target sedatif- hipnotik, anestesi umum, dan antiepilepsi; sistem glutamatergik (eksitatorik utama) menjadi target antikonvulsan, ketamin, dan memantin; serta sistem serotonergik menjadi target antidepresan (SSRI/SNRI), anxiolitik, dan antipsikotik atipikal.",
-      "eliminasi": "Opsi A: Salah. Mengabaikan pernyataan (4) serotonin yang merupakan target utama antidepresan dan antipsikotik atipikal. Opsi B: Salah. Pernyataan (2) GABA dan (4) serotonin juga merupakan target penting obat SSP. Opsi C: Salah. Pernyataan (1) dopamin dan (3) glutamat juga benar. Opsi D: Salah. Pernyataan (1), (2), dan (3) juga benar. Opsi E: Benar. Keempat neurotransmiter (dopamin, GABA, glutamat, dan serotonin) merupakan target farmakologis utama obat-obatan SSP. Halaman 75 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Mengabaikan pernyataan (4) serotonin yang merupakan target utama antidepresan dan antipsikotik atipikal. Opsi B: Salah. Pernyataan (2) GABA dan (4) serotonin juga merupakan target penting obat SSP. Opsi C: Salah. Pernyataan (1) dopamin dan (3) glutamat juga benar. Opsi D: Salah. Pernyataan (1), (2), dan (3) juga benar. Opsi E: Benar. Keempat neurotransmiter (dopamin, GABA, glutamat, dan serotonin) merupakan target farmakologis utama obat-obatan SSP. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi SSP - Neurotransmiter SSP (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 21."
     },
     "id": "Q3457"
@@ -83315,7 +83315,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "a. Glutamat",
       "mekanisme": "Glutamat (L-glutamat) adalah neurotransmiter asam amino eksitatorik paling dominan di seluruh susunan saraf pusat (otak dan medula spinalis). Glutamat berikatan dengan reseptor ionotropik (AMPA, Kainate, NMDA) yang memicu inﬂuks kation (Na+ dan Ca2+) sehingga menghasilkan excitatory postsynaptic potential (EPSP), serta reseptor metabotropik (mGluR). Keseimbangan antara eksitasi glutamat dan inhibisi GABA sangat penting dalam ﬁsiologi normal maupun patoﬁsiologi epilepsi dan eksitotoksisitas.",
       "eliminasi": "Opsi A: Benar. Glutamat merupakan neurotransmiter eksitatorik utama dan terbanyak di sinaps susunan saraf pusat. Opsi B: Salah. GABA (gamma-aminobutyric acid) adalah neurotransmiter inhibitorik utama di otak. Opsi C: Salah. Serotonin (5-HT) adalah neurotransmiter monoamin yang bersifat modulatorik (eksitatorik atau inhibitorik tergantung subtipe reseptor), bukan neurotransmiter eksitatorik dominan. Opsi D: Salah. Malonat adalah asam dikarboksilat (inhibitor suksinat dehidrogenase), bukan neurotransmiter SSP. Opsi E: Salah. Glisin merupakan neurotransmiter inhibitorik utama di medula spinalis dan batang otak.",
-      "rujukan": "Modul Kuliah Farmakologi SSP - Neurotransmiter SSP (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 21. Halaman 76 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi SSP - Neurotransmiter SSP (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 21. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3458"
   },
@@ -83359,7 +83359,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Farmakologi SSP",
     "subtopic": null,
-    "question": "Efek terapi obat antipsikotik meliputi: Halaman 77 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (1) Menurunkan rasa cemas (2) Memperbaiki mood (3) Memperbaiki gangguan tidur (4) Menurunkan gejala psikotik",
+    "question": "Efek terapi obat antipsikotik meliputi: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (1) Menurunkan rasa cemas (2) Memperbaiki mood (3) Memperbaiki gangguan tidur (4) Menurunkan gejala psikotik",
     "options": [
       "A. (1), (2), (3)",
       "B. (1), (3)",
@@ -83392,7 +83392,7 @@ window.QUESTION_BANK = [
       "A. Zolpidem",
       "B. Zaleplon",
       "C. Buspiron",
-      "D. Diazepam  Halaman 78 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "D. Diazepam Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "E. Ramelteon"
     ],
     "answer": 3,
@@ -83426,7 +83426,7 @@ window.QUESTION_BANK = [
     "answer": 0,
     "media": null,
     "discussion": {
-      "jawabanTepat": "a. (1), (2), (3) Halaman 79 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "a. (1), (2), (3) Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Benzodiazepin (seperti alprazolam, triazolam, diazepam, lorazepam, midazolam) adalah modulator alosterik positif reseptor GABA-A yang meningkatkan frekuensi pembukaan kanal ion klorida (Cl-) dengan adanya GABA endogen. Karena bergantung pada keberadaan GABA, benzodiazepin memiliki indeks terapi jauh lebih aman dibandingkan barbiturat. Phenobarbital bukan golongan benzodiazepin, melainkan golongan barbiturat kerja panjang yang meningkatkan durasi pembukaan kanal Cl- dan pada dosis tinggi dapat mengaktifkan reseptor GABA-A secara langsung (GABA-mimetik).",
       "eliminasi": "Opsi A: Benar. Pernyataan (1) alprazolam, (2) triazolam, dan (3) diazepam termasuk golongan benzodiazepin, sedangkan (4) phenobarbital adalah golongan barbiturat. Opsi B: Salah. Triazolam pada pernyataan (2) juga merupakan benzodiazepin (golongan triazolobenzodiazepin). Opsi C: Salah. Phenobarbital adalah barbiturat, bukan benzodiazepin. Opsi D: Salah. Phenobarbital bukan benzodiazepin. Opsi E: Salah. Pernyataan (4) salah.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Sedatif-Hipnotik (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 22."
@@ -83456,7 +83456,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "a. Inhibisi reuptake monoamin (serotonin dan norepinefrin)",
-      "mekanisme": "Amitriptilin merupakan antidepresan trisiklik (TCA) yang bekerja terutama melalui inhibisi non- selektif transporter ambilan kembali (reuptake) neurotransmiter monoamin, yakni serotonin (SERT) dan norepinefrin (NET), pada terminal saraf presinaps. Penghambatan ini meningkatkan ketersediaan serotonin dan norepinefrin di celah sinaps sehingga memperbaiki transmisi aminergik yang menurun pada depresi (hipotesis monoamin). Selain efek terapeutik utamanya, amitriptilin juga memblokade reseptor H1, M1, dan alfa-1 yang mendasari proﬁl efek samping sedasi, antikolinergik, dan hipotensi ortostatik. Halaman 80 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Amitriptilin merupakan antidepresan trisiklik (TCA) yang bekerja terutama melalui inhibisi non- selektif transporter ambilan kembali (reuptake) neurotransmiter monoamin, yakni serotonin (SERT) dan norepinefrin (NET), pada terminal saraf presinaps. Penghambatan ini meningkatkan ketersediaan serotonin dan norepinefrin di celah sinaps sehingga memperbaiki transmisi aminergik yang menurun pada depresi (hipotesis monoamin). Selain efek terapeutik utamanya, amitriptilin juga memblokade reseptor H1, M1, dan alfa-1 yang mendasari proﬁl efek samping sedasi, antikolinergik, dan hipotensi ortostatik. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Benar. Amitriptilin sebagai TCA bekerja menghambat reuptake monoamin (serotonin dan norepinefrin) di celah sinaps. Opsi B: Salah. Penghambatan enzim MAO adalah mekanisme kerja golongan MAOI (seperti phenelzine, tranylcypromine, moclobemide), bukan amitriptilin. Opsi C: Salah. Antagonisme reseptor D2 mesolimbik merupakan mekanisme kerja obat antipsikotik. Opsi D: Salah. Modulasi alosterik reseptor GABA-A merupakan mekanisme kerja benzodiazepin dan barbiturat. Opsi E: Salah. Blokade kanal Na+ jantung memang terjadi pada overdosis TCA sebagai mekanisme kardiotoksisitas, tetapi bukan mekanisme antidepresan utamanya.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antidepresan (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 30."
     },
@@ -83484,7 +83484,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "b. (1), (3)",
       "mekanisme": "Metadon adalah analgesik opioid sintetik kerja panjang (t1/2 24-36 jam) yang bekerja terutama sebagai agonis kuat reseptor opioid mu serta memiliki aktivitas antagonis reseptor NMDA. Karena bioavailabilitas oral yang baik dan eliminasi lambat, perkembangan toleransi dan ketergantungan ﬁsik metadon lebih lambat dibandingkan morﬁn, puncak euforia oral lebih rendah (kecenderungan penyalahgunaan/adiksi lebih kecil), serta gejala putus obatnya lebih ringan meski berlangsung lebih lama—sehingga metadon digunakan luas dalam terapi substitusi/rumatan adiksi heroin/opioid. Metadon berbeda dengan naltrekson yang merupakan antagonis opioid murni.",
-      "eliminasi": "Opsi A: Salah. Pernyataan (2) salah karena naltrekson adalah antagonis opioid murni, sedangkan metadon adalah agonis opioid kuat. Halaman 81 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Benar. Pernyataan (1) toleransi lebih lambat dan (3) kecenderungan adiksi/euforia puncak lebih kecil dari morﬁn adalah benar, sedangkan (2) dan (4) salah. Opsi C: Salah. Pernyataan (2) dan (4) keduanya salah (metadon adalah agonis reseptor mu, bukan delta). Opsi D: Salah. Metadon bekerja terutama sebagai agonis reseptor mu, bukan reseptor delta. Opsi E: Salah. Pernyataan (2) dan (4) salah.",
+      "eliminasi": "Opsi A: Salah. Pernyataan (2) salah karena naltrekson adalah antagonis opioid murni, sedangkan metadon adalah agonis opioid kuat. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Benar. Pernyataan (1) toleransi lebih lambat dan (3) kecenderungan adiksi/euforia puncak lebih kecil dari morﬁn adalah benar, sedangkan (2) dan (4) salah. Opsi C: Salah. Pernyataan (2) dan (4) keduanya salah (metadon adalah agonis reseptor mu, bukan delta). Opsi D: Salah. Metadon bekerja terutama sebagai agonis reseptor mu, bukan reseptor delta. Opsi E: Salah. Pernyataan (2) dan (4) salah.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Analgesik Opioid (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 31."
     },
     "id": "Q3464"
@@ -83511,7 +83511,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "a. (1), (2), (3)",
       "mekanisme": "Reseptor glutamat di susunan saraf pusat terbagi menjadi reseptor ionotropik (kanal ion bergerbang ligan) dan reseptor metabotropik (GPCR/mGluR). Tiga subtipe utama reseptor ionotropik glutamat adalah NMDA (N-methyl-D-aspartate), AMPA (alpha-amino-3-hydroxy-5- methyl-4-isoxazolepropionic acid), dan Kainate, yang semuanya memperantarai transmisi eksitatorik cepat melalui inﬂuks Na+ (dan Ca2+ khususnya pada NMDA). Sementara itu, reseptor D2 adalah reseptor dopamin yang terhubung protein Gi/o, bukan reseptor glutamat.",
-      "eliminasi": "Opsi A: Benar. NMDA, Kainate, dan AMPA merupakan tiga subtipe reseptor ionotropik glutamat, sedangkan D2 adalah reseptor dopamin. Opsi B: Salah. Kainate pada pernyataan (2) juga merupakan reseptor ionotropik glutamat. Opsi C: Salah. Pernyataan (4) D2 adalah reseptor dopamin, bukan glutamat. Opsi D: Salah. D2 bukan reseptor glutamat. Opsi E: Salah. Pernyataan (4) salah. Halaman 82 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Benar. NMDA, Kainate, dan AMPA merupakan tiga subtipe reseptor ionotropik glutamat, sedangkan D2 adalah reseptor dopamin. Opsi B: Salah. Kainate pada pernyataan (2) juga merupakan reseptor ionotropik glutamat. Opsi C: Salah. Pernyataan (4) D2 adalah reseptor dopamin, bukan glutamat. Opsi D: Salah. D2 bukan reseptor glutamat. Opsi E: Salah. Pernyataan (4) salah. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi SSP - Neurotransmiter SSP (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 21."
     },
     "id": "Q3465"
@@ -83552,7 +83552,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Farmakologi SSP",
     "subtopic": null,
-    "question": "Antikonvulsan yang juga memiliki efek muscle relaxant adalah: Halaman 83 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Antikonvulsan yang juga memiliki efek muscle relaxant adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Ramelteon",
       "B. Diazepam",
@@ -83584,7 +83584,7 @@ window.QUESTION_BANK = [
     "options": [
       "A. (1), (2), (3)",
       "B. (1), (3)",
-      "C. (2), (4)  Halaman 84 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "C. (2), (4) Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "D. (4) saja",
       "E. (1), (2), (3), (4)"
     ],
@@ -83619,7 +83619,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "a. (1), (2), (3)",
-      "mekanisme": "Antipsikotik atipikal (generasi kedua)—terutama clozapine dan olanzapine—memiliki risiko tinggi menimbulkan sindrom metabolik meskipun risiko EPS-nya lebih rendah dibandingkan tipikal. Efek samping metabolik utamanya meliputi penambahan berat badan signiﬁkan (diperantarai Halaman 85 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) blokade reseptor histamin H1 dan serotonin 5-HT2C di hipotalamus), hiperglikemia/resistensi insulin hingga diabetes melitus tipe 2, serta dislipidemia (peningkatan trigliserida dan kolesterol LDL). Hiperurisemia bukan merupakan efek samping metabolik khas dari obat antipsikotik.",
+      "mekanisme": "Antipsikotik atipikal (generasi kedua)—terutama clozapine dan olanzapine—memiliki risiko tinggi menimbulkan sindrom metabolik meskipun risiko EPS-nya lebih rendah dibandingkan tipikal. Efek samping metabolik utamanya meliputi penambahan berat badan signiﬁkan (diperantarai Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) blokade reseptor histamin H1 dan serotonin 5-HT2C di hipotalamus), hiperglikemia/resistensi insulin hingga diabetes melitus tipe 2, serta dislipidemia (peningkatan trigliserida dan kolesterol LDL). Hiperurisemia bukan merupakan efek samping metabolik khas dari obat antipsikotik.",
       "eliminasi": "Opsi A: Benar. Pernyataan (1) weight gain, (2) hiperglikemia, dan (3) dislipidemia merupakan trias efek samping metabolik utama antipsikotik atipikal, sedangkan (4) hiperurisemia bukan efek samping khasnya. Opsi B: Salah. Peningkatan kadar glukosa darah pada pernyataan (2) juga merupakan efek samping metabolik utama antipsikotik atipikal. Opsi C: Salah. Pernyataan (4) hiperurisemia salah, sedangkan (1) dan (3) benar. Opsi D: Salah. Hiperurisemia bukan efek samping metabolik khas antipsikotik. Opsi E: Salah. Pernyataan (4) salah.",
       "rujukan": "Modul Kuliah Farmakologi SSP - Antipsikotik (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 29."
     },
@@ -83645,7 +83645,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "c. Drug receptor interaction",
-      "mekanisme": "Diphenhydramine adalah antagonis reseptor histamin H1 generasi pertama yang bersifat sangat lipoﬁlik sehingga mudah menembus sawar darah otak (blood-brain barrier). Rasa mengantuk (sedasi) timbul akibat interaksi langsung obat memblokir reseptor H1 di susunan saraf pusat yang berperan menjaga kewaspadaan, sedangkan mulut kering (xerostomia) timbul akibat interaksi silang obat memblokir reseptor kolinergik muskarinik (efek antimuskarinik). Oleh karena itu, kedua efek samping tersebut merupakan reaksi farmakologis yang dapat diprediksi (tipe A) akibat drug-receptor interaction. Halaman 86 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Diphenhydramine adalah antagonis reseptor histamin H1 generasi pertama yang bersifat sangat lipoﬁlik sehingga mudah menembus sawar darah otak (blood-brain barrier). Rasa mengantuk (sedasi) timbul akibat interaksi langsung obat memblokir reseptor H1 di susunan saraf pusat yang berperan menjaga kewaspadaan, sedangkan mulut kering (xerostomia) timbul akibat interaksi silang obat memblokir reseptor kolinergik muskarinik (efek antimuskarinik). Oleh karena itu, kedua efek samping tersebut merupakan reaksi farmakologis yang dapat diprediksi (tipe A) akibat drug-receptor interaction. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah. Predisposisi genetik menyebabkan reaksi idiosinkrasi (misalnya anemia hemolitik pada deﬁsiensi G6PD), bukan efek samping umum yang dialami hampir semua pengguna diphenhydramine. Opsi B: Salah. Sitotoksisitas nonspesiﬁk tidak terjadi pada pemberian diphenhydramine dosis terapeutik. Opsi C: Benar. Sedasi terjadi akibat blokade reseptor H1 sentral dan mulut kering terjadi akibat blokade reseptor muskarinik perifer (drug-receptor interaction). Opsi D: Salah. Toksisitas imunologik (reaksi hipersensitivitas/alergi obat) memiliki mekanisme antigen-antibodi, bukan blokade reseptor H1 atau muskarinik. Opsi E: Salah. Keluhan muncul langsung akibat proﬁl farmakodinamik diphenhydramine, bukan disebabkan oleh penyakit penyerta pasien.",
       "rujukan": "Modul Kuliah Histamine, Serotonin, and Ergot Alkaloids (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 16 (Histamine, Serotonin, & the Ergot Alkaloids)."
     },
@@ -83672,7 +83672,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "d. Sedasi",
       "mekanisme": "Diphenhydramine termasuk antihistamin H1 generasi pertama golongan etanolamin yang memiliki struktur lipoﬁlik sehingga berpenetrasi tinggi ke dalam susunan saraf pusat. Blokade reseptor H1 sentral di nukleus tuberomamilaris hipotalamus menekan sistem aktivasi kewaspadaan sehingga menimbulkan efek sedasi (rasa kantuk) yang sangat menonjol. Selain sedasi, diphenhydramine juga memiliki aktivitas antimuskarinik kuat yang justru menurunkan tonus detrusor kandung kemih (berisiko retensi urine) dan bersifat antiemetik.",
-      "eliminasi": "Opsi A: Salah. Diphenhydramine justru menekan SSP dan menimbulkan kantuk/sedasi (eksitasi paradoksal jarang terjadi dan terutama pada anak-anak atau overdosis). Opsi B: Salah. Diphenhydramine bersifat antagonis muskarinik (antikolinergik), sehingga justru menurunkan tonus otot detrusor kandung kemih dan dapat menyebabkan retensi urine. Opsi C: Salah. Diphenhydramine justru memiliki efek antiemetik dan digunakan untuk mencegah mual pada mabuk perjalanan. Halaman 87 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Benar. Sedasi merupakan efek samping paling umum dan kuat dari diphenhydramine akibat blokade reseptor H1 di SSP. Opsi E: Salah. Diphenhydramine justru menekan eksitabilitas sistem vestibular sehingga dapat meredakan vertigo dan motion sickness.",
+      "eliminasi": "Opsi A: Salah. Diphenhydramine justru menekan SSP dan menimbulkan kantuk/sedasi (eksitasi paradoksal jarang terjadi dan terutama pada anak-anak atau overdosis). Opsi B: Salah. Diphenhydramine bersifat antagonis muskarinik (antikolinergik), sehingga justru menurunkan tonus otot detrusor kandung kemih dan dapat menyebabkan retensi urine. Opsi C: Salah. Diphenhydramine justru memiliki efek antiemetik dan digunakan untuk mencegah mual pada mabuk perjalanan. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Benar. Sedasi merupakan efek samping paling umum dan kuat dari diphenhydramine akibat blokade reseptor H1 di SSP. Opsi E: Salah. Diphenhydramine justru menekan eksitabilitas sistem vestibular sehingga dapat meredakan vertigo dan motion sickness.",
       "rujukan": "Modul Kuliah Histamine, Serotonin, and Ergot Alkaloids (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 16 (Histamine, Serotonin, & the Ergot Alkaloids)."
     },
     "id": "Q3471"
@@ -83699,7 +83699,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "c. Cyproheptadine",
       "mekanisme": "Cyproheptadine merupakan antihistamin H1 generasi pertama golongan piperidin yang juga bersifat antagonis kuat reseptor serotonin (5-HT2). Sebagai antihistamin generasi pertama yang lipoﬁlik, cyproheptadine mudah menembus sawar darah otak dan memblokir reseptor H1 sentral sehingga menghasilkan efek samping sedasi jauh lebih besar dibandingkan antihistamin generasi kedua. Sebaliknya, loratadine, fexofenadine, dan cetirizine adalah antihistamin H1 generasi kedua yang lebih polar dan menjadi substrat P-glikoprotein sehingga penetrasinya ke SSP sangat minimal.",
       "eliminasi": "Opsi A: Salah. Cimetidine adalah antagonis reseptor histamin H2 yang bekerja di lambung untuk menghambat sekresi asam, bukan antihistamin H1 sedatif. Opsi B: Salah. Loratadine adalah antihistamin H1 generasi kedua non-sedatif dengan penetrasi SSP minimal. Opsi C: Benar. Cyproheptadine adalah antihistamin H1 generasi pertama yang menembus sawar darah otak sehingga menimbulkan efek sedasi lebih besar dibanding generasi kedua. Opsi D: Salah. Fexofenadine adalah antihistamin H1 generasi kedua yang praktis tidak menimbulkan sedasi karena tidak menembus sawar darah otak. Opsi E: Salah. Cetirizine adalah antihistamin H1 generasi kedua dengan efek sedasi jauh lebih ringan dibandingkan antihistamin generasi pertama seperti cyproheptadine.",
-      "rujukan": "Modul Kuliah Histamine, Serotonin, and Ergot Alkaloids (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 16 (Histamine, Serotonin, & the Ergot Alkaloids). Halaman 88 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Histamine, Serotonin, and Ergot Alkaloids (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 16 (Histamine, Serotonin, & the Ergot Alkaloids). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3472"
   },
@@ -83738,7 +83738,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Histamin / Serotonin / Ergot",
     "subtopic": null,
-    "question": "Xeno terkena urtikaria. Obat antihistamin yang tidak mengganggu pekerjaannya sebagai pengemudi ojek online adalah: Halaman 89 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Xeno terkena urtikaria. Obat antihistamin yang tidak mengganggu pekerjaannya sebagai pengemudi ojek online adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Betahistine",
       "B. Cetirizine",
@@ -83770,7 +83770,7 @@ window.QUESTION_BANK = [
       "B. Zolmitriptan",
       "C. Cyproheptadine",
       "D. Amitriptyline",
-      "E. Aspirin Halaman 90 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Aspirin Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 2,
     "media": null,
@@ -83801,7 +83801,7 @@ window.QUESTION_BANK = [
     "answer": 4,
     "media": null,
     "discussion": {
-      "jawabanTepat": "e. (1), (2), (3), (4) Halaman 91 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "e. (1), (2), (3), (4) Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Antihistamin H1 generasi pertama efektif mencegah dan mengatasi mabuk perjalanan (motion sickness) karena mampu menembus sawar darah otak untuk memblokir reseptor H1 dan reseptor muskarinik di nukleus vestibular serta pusat muntah medula. Diphenhydramine (1) dan garam 8-kloroteoﬁlinatnya yaitu dimenhydrinate (3) adalah golongan etanolamin yang sangat efektif sebagai anti motion-sickness. Demikian pula cyclizine (2) dari golongan piperazin dan promethazine (4) dari golongan fenotiazin sama-sama memiliki aktivitas antivertigo/antiemetik kuat dan tercantum sebagai antihistamin H1 generasi I untuk motion sickness.",
       "eliminasi": "Opsi A: Salah. Pernyataan (4) promethazine juga merupakan antihistamin H1 generasi I yang sangat poten untuk motion sickness. Opsi B: Salah. Pernyataan (2) cyclizine dan (4) promethazine juga benar sebagai anti motion- sickness. Opsi C: Salah. Pernyataan (1) diphenhydramine dan (3) dimenhydrinate juga benar sebagai anti motion-sickness. Opsi D: Salah. Tidak hanya promethazine, ketiga obat lainnya juga merupakan antihistamin H1 generasi I untuk mabuk perjalanan. Opsi E: Benar. Seluruh obat—diphenhydramine (1), cyclizine (2), dimenhydrinate (3), dan promethazine (4)—adalah antihistamin H1 generasi pertama yang efektif untuk pencegahan dan terapi motion sickness.",
       "rujukan": "Modul Kuliah Histamine, Serotonin, and Ergot Alkaloids (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 16 (Histamine, Serotonin, & the Ergot Alkaloids)."
@@ -83827,7 +83827,7 @@ window.QUESTION_BANK = [
     "answer": 3,
     "media": null,
     "discussion": {
-      "jawabanTepat": "d. (4) saja Halaman 92 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "d. (4) saja Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Kemoterapi sitotoksik memicu pelepasan serotonin (5-HT) dari sel enterokromaﬁn saluran cerna yang menstimulasi reseptor 5-HT3 pada serabut aferen nervus vagus dan chemoreceptor trigger zone (CTZ) sehingga menimbulkan mual-muntah hebat (CINV). Granisetron (4) adalah antagonis reseptor 5-HT3 selektif (bersama ondansetron, dolasetron, dan palonosetron) yang secara spesiﬁk diindikasikan sebagai antiemetik untuk CINV. Meskipun alosetron (2) juga merupakan antagonis reseptor 5-HT3, indikasi klinisnya adalah sindrom iritasi usus besar tipe diare (IBS-D) pada wanita dan bukan sebagai obat antiemetik kemoterapi; sedangkan cyproheptadine (1) dan ketanserin (3) adalah antagonis reseptor 5-HT2.",
       "eliminasi": "Opsi A: Salah. Pernyataan (1) cyproheptadine dan (3) ketanserin adalah antagonis 5-HT2 (bukan 5-HT3), sedangkan (2) alosetron bukan obat antiemetik kemoterapi. Opsi B: Salah. Baik (1) cyproheptadine maupun (3) ketanserin merupakan antagonis reseptor 5- HT2, bukan 5-HT3. Opsi C: Salah. Meskipun (2) alosetron adalah antagonis 5-HT3, obat ini khusus digunakan untuk IBS dengan diare (IBS-D), bukan sebagai antiemetik pascakemoterapi. Opsi D: Benar. Hanya (4) granisetron yang merupakan penghambat reseptor 5-HT3 selektif yang diindikasikan sebagai obat antiemetik untuk mual-muntah akibat kemoterapi. Opsi E: Salah. Pernyataan (1), (2), dan (3) tidak memenuhi kriteria sebagai antiemetik antagonis 5-HT3 untuk kemoterapi.",
       "rujukan": "Modul Kuliah Histamine, Serotonin, and Ergot Alkaloids (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 16 (Histamine, Serotonin, & the Ergot Alkaloids)."
@@ -83854,7 +83854,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "b. Antagonis 5-HT3",
-      "mekanisme": "Ondansetron merupakan prototipe antagonis selektif reseptor serotonin 5-HT3 (satu-satunya subtipe reseptor serotonin yang berupa kanal ion bergerbang ligan). Dengan memblokir reseptor 5-HT3 baik di perifer pada ujung saraf aferen vagus di mukosa saluran cerna maupun di sentral pada area postrema (chemoreceptor trigger zone/CTZ) dan nukleus traktus solitarius, Halaman 93 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) ondansetron secara efektif mencegah sinyal emetogenik akibat kemoterapi, radioterapi, maupun pascaoperasi.",
+      "mekanisme": "Ondansetron merupakan prototipe antagonis selektif reseptor serotonin 5-HT3 (satu-satunya subtipe reseptor serotonin yang berupa kanal ion bergerbang ligan). Dengan memblokir reseptor 5-HT3 baik di perifer pada ujung saraf aferen vagus di mukosa saluran cerna maupun di sentral pada area postrema (chemoreceptor trigger zone/CTZ) dan nukleus traktus solitarius, Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) ondansetron secara efektif mencegah sinyal emetogenik akibat kemoterapi, radioterapi, maupun pascaoperasi.",
       "eliminasi": "Opsi A: Salah. Agonis reseptor 5-HT1B/1D adalah mekanisme kerja golongan triptan (sumatriptan, zolmitriptan) untuk serangan migrain akut. Opsi B: Benar. Ondansetron bekerja sebagai antagonis selektif reseptor 5-HT3 di perifer (aferen vagal) dan sentral (CTZ) untuk mengatasi emesis pascakemoterapi. Opsi C: Salah. Antagonis 5-HT2C bukan target ondansetron (lebih terkait efek metabolik antipsikotik atipikal atau antidepresan tertentu). Opsi D: Salah. Agonis reseptor 5-HT4 (seperti cisapride, prucalopride, tegaserod) bekerja sebagai agen prokinetik saluran cerna. Opsi E: Salah. Aktivasi reseptor 5-HT2B justru dikaitkan dengan efek samping ﬁbrosis katup jantung (seperti pada fenﬂuramin atau ergot tertentu), bukan tempat kerja ondansetron.",
       "rujukan": "Modul Kuliah Histamine, Serotonin, and Ergot Alkaloids (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 16 (Histamine, Serotonin, & the Ergot Alkaloids)."
     },
@@ -83882,7 +83882,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "b. Dimenhydrinate",
       "mekanisme": "Dimenhydrinate adalah garam 8-kloroteoﬁlinat dari diphenhydramine yang merupakan obat antihistamin H1 generasi pertama pilihan lini pertama untuk proﬁlaksis dan terapi mabuk perjalanan (motion sickness), termasuk perjalanan laut. Mekanismenya melibatkan penghambatan reseptor H1 dan reseptor muskarinik di jalur vestibular-serebelar dan pusat muntah medula sehingga menekan sensasi pusing, mual, dan muntah akibat rangsangan gerak. Dibandingkan promethazine, dimenhydrinate memiliki proﬁl efek samping sedasi dan risiko efek ekstrapiramidal yang lebih ringan sehingga lebih direkomendasikan untuk pencegahan rutin mabuk perjalanan.",
-      "eliminasi": "Opsi A: Salah. Loratadine adalah antihistamin H1 generasi kedua yang tidak menembus sawar darah otak dan tidak memiliki aktivitas antimuskarinik sehingga tidak efektif untuk mabuk perjalanan. Halaman 94 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Benar. Dimenhydrinate adalah antihistamin H1 generasi pertama pilihan utama untuk mencegah mabuk perjalanan dengan efektivitas antivertigo/antiemetik yang baik. Opsi C: Salah. Meskipun promethazine juga memiliki aktivitas anti motion-sickness, efek sedasi berat serta risiko efek ekstrapiramidalnya (blokade D2) menjadikannya pilihan cadangan untuk kasus berat, bukan pilihan pertama dibanding dimenhydrinate. Opsi D: Salah. Chlorpheniramine (golongan alkilamin) memiliki aktivitas antivertigo/antiemetik yang lemah sehingga tidak efektif untuk proﬁlaksis mabuk perjalanan. Opsi E: Salah. Fexofenadine adalah antihistamin H1 generasi kedua non-sedatif yang tidak masuk ke SSP sehingga tidak berguna untuk motion sickness.",
+      "eliminasi": "Opsi A: Salah. Loratadine adalah antihistamin H1 generasi kedua yang tidak menembus sawar darah otak dan tidak memiliki aktivitas antimuskarinik sehingga tidak efektif untuk mabuk perjalanan. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Benar. Dimenhydrinate adalah antihistamin H1 generasi pertama pilihan utama untuk mencegah mabuk perjalanan dengan efektivitas antivertigo/antiemetik yang baik. Opsi C: Salah. Meskipun promethazine juga memiliki aktivitas anti motion-sickness, efek sedasi berat serta risiko efek ekstrapiramidalnya (blokade D2) menjadikannya pilihan cadangan untuk kasus berat, bukan pilihan pertama dibanding dimenhydrinate. Opsi D: Salah. Chlorpheniramine (golongan alkilamin) memiliki aktivitas antivertigo/antiemetik yang lemah sehingga tidak efektif untuk proﬁlaksis mabuk perjalanan. Opsi E: Salah. Fexofenadine adalah antihistamin H1 generasi kedua non-sedatif yang tidak masuk ke SSP sehingga tidak berguna untuk motion sickness.",
       "rujukan": "Modul Kuliah Histamine, Serotonin, and Ergot Alkaloids (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 16 (Histamine, Serotonin, & the Ergot Alkaloids)."
     },
     "id": "Q3479"
@@ -83909,7 +83909,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "a. Cyproheptadine",
       "mekanisme": "Cyproheptadine adalah antihistamin H1 generasi pertama golongan piperidin yang memiliki keunikan farmakodinamik berupa aktivitas antagonis kuat terhadap reseptor serotonin (terutama subtipe 5-HT2A dan 5-HT2C). Berkat kerja gandanya tersebut, selain digunakan untuk alergi (termasuk urtikaria dingin), cyproheptadine dimanfaatkan secara klinis untuk mengatasi sindrom serotonin, manifestasi saluran cerna sindrom karsinoid, postgastrectomy dumping syndrome, proﬁlaksis migrain, serta stimulasi nafsu makan.",
-      "eliminasi": "Opsi A: Benar. Cyproheptadine memiliki aktivitas ganda yang kuat sebagai antagonis reseptor histamin H1 dan antagonis reseptor serotonin (5-HT2). Opsi B: Salah. Cetirizine adalah antagonis selektif reseptor H1 generasi kedua tanpa aktivitas antagonis serotonin yang bermakna. Opsi C: Salah. Loratadine adalah antagonis selektif reseptor H1 generasi kedua yang tidak memblokir reseptor serotonin. Opsi D: Salah. Fexofenadine adalah antagonis selektif reseptor H1 generasi kedua tanpa efek antiserotonin. Opsi E: Salah. Cimetidine adalah antagonis reseptor histamin H2 di lambung, tidak bekerja pada reseptor H1 maupun serotonin. Halaman 95 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Benar. Cyproheptadine memiliki aktivitas ganda yang kuat sebagai antagonis reseptor histamin H1 dan antagonis reseptor serotonin (5-HT2). Opsi B: Salah. Cetirizine adalah antagonis selektif reseptor H1 generasi kedua tanpa aktivitas antagonis serotonin yang bermakna. Opsi C: Salah. Loratadine adalah antagonis selektif reseptor H1 generasi kedua yang tidak memblokir reseptor serotonin. Opsi D: Salah. Fexofenadine adalah antagonis selektif reseptor H1 generasi kedua tanpa efek antiserotonin. Opsi E: Salah. Cimetidine adalah antagonis reseptor histamin H2 di lambung, tidak bekerja pada reseptor H1 maupun serotonin. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Histamine, Serotonin, and Ergot Alkaloids (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 16 (Histamine, Serotonin, & the Ergot Alkaloids)."
     },
     "id": "Q3480"
@@ -83937,7 +83937,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "d. Bromocriptine",
       "mekanisme": "Bromocriptine adalah turunan alkaloid ergot semisintetik yang bekerja sebagai agonis poten reseptor dopamin D2 (dan antagonis parsial D1) di susunan saraf pusat. Pada penyakit Parkinson, stimulasi langsung reseptor D2 di korpus striatum menggantikan deﬁsiensi dopamin nigrostriatal sehingga memperbaiki bradikinesia, rigiditas, dan tremor serupa dengan levodopa. Selain untuk penyakit Parkinson, bromocriptine juga digunakan untuk menekan sekresi prolaktin pada hiperprolaktinemia/prolaktinoma serta akromegali.",
       "eliminasi": "Opsi A: Salah. Ergotamine bekerja terutama sebagai agonis parsial reseptor alfa-adrenergik dan 5-HT1 untuk vasokonstriksi pada serangan migrain akut, bukan agonis dopamin untuk Parkinson. Opsi B: Salah. Dihydroergotamine adalah alkaloid ergot vasokonstriktor (agonis 5-HT1B/1D dan alfa) untuk terapi abortif migrain akut. Opsi C: Salah. Methysergide adalah antagonis reseptor 5-HT2 yang dulu digunakan untuk proﬁlaksis migrain (kini jarang dipakai karena risiko ﬁbrosis retroperitoneal). Opsi D: Benar. Bromocriptine adalah derivat alkaloid ergot yang bekerja sebagai agonis reseptor dopamin D2 untuk terapi penyakit Parkinson dan hiperprolaktinemia. Opsi E: Salah. Ergonovine (ergometrin) bekerja selektif merangsang kontraksi kuat otot polos uterus (uterotonika) untuk mencegah dan mengatasi perdarahan pascapersalinan.",
-      "rujukan": "Modul Kuliah Histamine, Serotonin, and Ergot Alkaloids (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 16 (Histamine, Serotonin, & the Ergot Alkaloids). Halaman 96 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Histamine, Serotonin, and Ergot Alkaloids (FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 16 (Histamine, Serotonin, & the Ergot Alkaloids). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3481"
   },
@@ -83978,7 +83978,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Histamin / Serotonin / Ergot",
     "subtopic": null,
-    "question": "Obat antihistamin generasi pertama yang dapat menyebabkan efek samping antikolinergik berupa gangguan penglihatan (penglihatan kabur) adalah: Halaman 97 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Obat antihistamin generasi pertama yang dapat menyebabkan efek samping antikolinergik berupa gangguan penglihatan (penglihatan kabur) adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Diphenhydramine",
       "B. Loratadine",
@@ -84010,7 +84010,7 @@ window.QUESTION_BANK = [
       "A. Naproxen",
       "B. Amitriptilin",
       "C. Valproic acid",
-      "D. Propranolol Halaman 98 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "D. Propranolol Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "E. Dihydroergotamine"
     ],
     "answer": 4,
@@ -84038,7 +84038,7 @@ window.QUESTION_BANK = [
       "B. Diphenhydramine",
       "C. Promethazine",
       "D. Chlorpheniramine",
-      "E. Hydroxyzine Halaman 99 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Hydroxyzine Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 0,
     "media": null,
@@ -84064,7 +84064,7 @@ window.QUESTION_BANK = [
       "B. Aminophylline menyebabkan hipersensitivitas otot jantung",
       "C. Pergeseran ikatan antara Aminophylline dengan albumin oleh Ketoconazole",
       "D. Ketoconazole menghambat metabolisme Aminophylline di hepar",
-      "E. Ketoconazole menghambat sekresi tubulus dari Aminophylline Halaman 100 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Ketoconazole menghambat sekresi tubulus dari Aminophylline Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 3,
     "media": null,
@@ -84096,7 +84096,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Ketoconazole",
-      "mekanisme": "Ketoconazole adalah penghambat kuat isoenzim CYP3A4 di hepar dan saluran cerna. Antihistamin generasi kedua lama seperti astemizole dan terfenadine merupakan Halaman 101 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) prodrug/substrat CYP3A4 yang bila metabolismenya dihambat akan terakumulasi dalam bentuk senyawa induknya di sirkulasi sistemik. Akumulasi senyawa induk tersebut memblok kanal kalium hERG di miokardium, memperpanjang interval QT, dan memicu aritmia ventrikel fatal berupa torsades de pointes. Oleh karena risiko kardiotoksisitas serius ini, kombinasi ketoconazole (serta itraconazole) dengan astemizole atau terfenadine dikontraindikasikan.",
+      "mekanisme": "Ketoconazole adalah penghambat kuat isoenzim CYP3A4 di hepar dan saluran cerna. Antihistamin generasi kedua lama seperti astemizole dan terfenadine merupakan Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) prodrug/substrat CYP3A4 yang bila metabolismenya dihambat akan terakumulasi dalam bentuk senyawa induknya di sirkulasi sistemik. Akumulasi senyawa induk tersebut memblok kanal kalium hERG di miokardium, memperpanjang interval QT, dan memicu aritmia ventrikel fatal berupa torsades de pointes. Oleh karena risiko kardiotoksisitas serius ini, kombinasi ketoconazole (serta itraconazole) dengan astemizole atau terfenadine dikontraindikasikan.",
       "eliminasi": "Opsi A: Benar; ketoconazole menghambat CYP3A4 secara poten sehingga kadar astemizole/terfenadine meningkat drastis dan menimbulkan pemanjangan QT serta torsades de pointes. Opsi B: Salah; micafungin adalah golongan echinocandin yang tidak menghambat enzim CYP3A4 secara bermakna. Opsi C: Salah; terbinaﬁne terutama menghambat CYP2D6, bukan penghambat poten CYP3A4 yang memetabolisme astemizole dan terfenadine. Opsi D: Salah; nystatin hanya digunakan secara topikal/oral lokal dan praktis tidak diabsorpsi ke sirkulasi sistemik. Opsi E: Salah; griseofulvin justru merupakan penginduksi (inducer) enzim CYP450 hepatik, bukan penghambat CYP3A4.",
       "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents)."
     },
@@ -84122,7 +84122,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Voriconazole",
-      "mekanisme": "Voriconazole merupakan antijamur golongan triazole generasi kedua yang menjadi obat pilihan utama (drug of choice) untuk infeksi aspergillosis invasif. Obat ini bekerja menghambat enzim 14-alfa-demetilase jamur sehingga mengganggu sintesis ergosterol membran sel jamur dan menunjukkan aktivitas fungisidal terhadap spesies Aspergillus. Uji klinis menunjukkan voriconazole memiliki eﬁkasi lebih unggul dan toksisitas lebih rendah dibandingkan amphotericin B konvensional pada aspergillosis invasif. Bioavailabilitas oralnya sangat tinggi (>90%) dengan penetrasi jaringan yang baik, meskipun perlu dipantau efek samping khas berupa gangguan visual sementara dan hepatotoksisitas. Halaman 102 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Voriconazole merupakan antijamur golongan triazole generasi kedua yang menjadi obat pilihan utama (drug of choice) untuk infeksi aspergillosis invasif. Obat ini bekerja menghambat enzim 14-alfa-demetilase jamur sehingga mengganggu sintesis ergosterol membran sel jamur dan menunjukkan aktivitas fungisidal terhadap spesies Aspergillus. Uji klinis menunjukkan voriconazole memiliki eﬁkasi lebih unggul dan toksisitas lebih rendah dibandingkan amphotericin B konvensional pada aspergillosis invasif. Bioavailabilitas oralnya sangat tinggi (>90%) dengan penetrasi jaringan yang baik, meskipun perlu dipantau efek samping khas berupa gangguan visual sementara dan hepatotoksisitas. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah; ketoconazole tidak efektif untuk aspergillosis invasif dan memiliki proﬁl hepatotoksisitas serta gangguan steroidogenesis yang tinggi. Opsi B: Salah; ﬂuconazole tidak memiliki aktivitas terhadap spesies Aspergillus (spektrumnya terbatas pada Candida dan Cryptococcus). Opsi C: Benar; voriconazole adalah antijamur golongan azole pilihan lini pertama untuk terapi aspergillosis invasif. Opsi D: Salah; miconazole hanya digunakan sebagai antijamur topikal untuk infeksi mukokutan dan tidak digunakan untuk aspergillosis invasif. Opsi E: Salah; clotrimazole merupakan azole topikal untuk dermatoﬁtosis dan kandidiasis mukokutan, tidak efektif untuk aspergillosis sistemik.",
       "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents)."
     },
@@ -84149,7 +84149,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Micafungin",
       "mekanisme": "Micafungin adalah antijamur golongan echinocandin intravena yang bekerja menghambat sintesis beta-(1,3)-D-glukan, komponen struktural esensial dinding sel jamur. Golongan echinocandin (caspofungin, micafungin, anidulafungin) memiliki aktivitas yang baik terhadap Aspergillus spp. (bersifat fungistatik) dan Candida spp. (bersifat fungisidal), sehingga menjadi pilihan terapi atau terapi penyelamatan (salvage therapy) pada aspergillosis invasif/bronkopulmonal ketika golongan azole tidak tersedia atau kontraindikasi. Karena dinding sel manusia tidak memiliki beta-glukan, micafungin memiliki proﬁl toksisitas sistemik yang sangat rendah dibandingkan poliena.",
-      "eliminasi": "Opsi A: Salah; ﬂuconazole tidak aktif terhadap Aspergillus spp. Opsi B: Benar; micafungin (echinocandin) aktif menghambat sintesis dinding sel Aspergillus dan menjadi satu-satunya opsi yang efektif pada aspergillosis sistemik/bronkopulmonal. Halaman 103 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah; griseofulvin hanya aktif terhadap dermatoﬁta (Microsporum, Trichophyton, Epidermophyton) dan tidak efektif untuk Aspergillus. Opsi D: Salah; butenaﬁne adalah antijamur topikal golongan benzilamin yang hanya digunakan untuk dermatoﬁtosis superﬁsial kulit. Opsi E: Salah; nystatin hanya digunakan secara topikal/lokal untuk kandidiasis mukokutan dan terlalu toksik untuk pemberian sistemik.",
+      "eliminasi": "Opsi A: Salah; ﬂuconazole tidak aktif terhadap Aspergillus spp. Opsi B: Benar; micafungin (echinocandin) aktif menghambat sintesis dinding sel Aspergillus dan menjadi satu-satunya opsi yang efektif pada aspergillosis sistemik/bronkopulmonal. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah; griseofulvin hanya aktif terhadap dermatoﬁta (Microsporum, Trichophyton, Epidermophyton) dan tidak efektif untuk Aspergillus. Opsi D: Salah; butenaﬁne adalah antijamur topikal golongan benzilamin yang hanya digunakan untuk dermatoﬁtosis superﬁsial kulit. Opsi E: Salah; nystatin hanya digunakan secara topikal/lokal untuk kandidiasis mukokutan dan terlalu toksik untuk pemberian sistemik.",
       "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents)."
     },
     "id": "Q3489"
@@ -84177,7 +84177,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Terbinaﬁne",
       "mekanisme": "Terbinaﬁne oral adalah obat pilihan utama untuk tinea unguium (onikomikosis akibat dermatoﬁta) karena bersifat keratoﬁlik dan lipoﬁlik sehingga terakumulasi dalam konsentrasi tinggi di lempeng kuku dan kulit. Obat golongan alilamin ini bekerja secara fungisidal dengan menghambat enzim squalene epoxidase jamur, yang menyebabkan akumulasi skualen toksik dan deﬁsiensi ergosterol pada membran sel jamur. Dibandingkan griseofulvin atau itraconazole, terbinaﬁne memiliki angka kesembuhan mikologis yang lebih tinggi serta durasi terapi yang lebih singkat (6 minggu untuk kuku tangan, 12 minggu untuk kuku kaki).",
-      "eliminasi": "Opsi A: Benar; terbinaﬁne oral adalah terapi lini pertama yang paling efektif untuk onikomikosis akibat dermatoﬁta (tinea unguium). Opsi B: Salah; tolnaftate hanya tersedia dalam sediaan topikal dan tidak efektif menembus lempeng kuku pada onikomikosis. Opsi C: Salah; miconazole merupakan antijamur topikal dengan penetrasi kuku yang buruk untuk onikomikosis. Opsi D: Salah; ﬂucytosine hanya digunakan dalam kombinasi dengan amphotericin B untuk infeksi sistemik seperti meningitis kriptokokus atau kandidiasis berat, tidak aktif terhadap dermatoﬁta. Halaman 104 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah; nystatin hanya efektif terhadap Candida secara topikal/lokal dan tidak memiliki aktivitas terhadap dermatoﬁta.",
+      "eliminasi": "Opsi A: Benar; terbinaﬁne oral adalah terapi lini pertama yang paling efektif untuk onikomikosis akibat dermatoﬁta (tinea unguium). Opsi B: Salah; tolnaftate hanya tersedia dalam sediaan topikal dan tidak efektif menembus lempeng kuku pada onikomikosis. Opsi C: Salah; miconazole merupakan antijamur topikal dengan penetrasi kuku yang buruk untuk onikomikosis. Opsi D: Salah; ﬂucytosine hanya digunakan dalam kombinasi dengan amphotericin B untuk infeksi sistemik seperti meningitis kriptokokus atau kandidiasis berat, tidak aktif terhadap dermatoﬁta. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah; nystatin hanya efektif terhadap Candida secara topikal/lokal dan tidak memiliki aktivitas terhadap dermatoﬁta.",
       "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents)."
     },
     "id": "Q3490"
@@ -84204,7 +84204,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Itraconazole",
       "mekanisme": "Kandidiasis esofagus membutuhkan terapi antijamur sistemik karena infeksi melibatkan mukosa esofagus yang tidak dapat dijangkau secara adekuat oleh terapi topikal. Itraconazole oral (khususnya larutan oral) atau ﬂuconazole oral merupakan pilihan terapi sistemik per oral yang efektif mengeradikasi Candida albicans pada esofagus. Itraconazole bekerja menghambat enzim 14-alfa-demetilase dependen CYP450 jamur sehingga menghentikan sintesis ergosterol dan merusak integritas membran sel jamur.",
       "eliminasi": "Opsi A: Salah; meskipun caspofungin efektif untuk kandidiasis esofagus, obat golongan echinocandin ini hanya dapat diberikan secara intravena (tidak tersedia per oral). Opsi B: Benar; itraconazole merupakan azole sistemik yang dapat diberikan per oral dan efektif untuk terapi kandidiasis esofagus. Opsi C: Salah; nystatin tidak diabsorpsi secara sistemik dan hanya efektif untuk kandidiasis orofaringeal superﬁsial, bukan kandidiasis esofagus. Opsi D: Salah; butenaﬁne adalah antijamur topikal untuk dermatoﬁtosis kulit, bukan untuk kandidiasis esofagus. Opsi E: Salah; griseofulvin hanya aktif melawan dermatoﬁta dan tidak memiliki aktivitas terhadap Candida spp.",
-      "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents). Halaman 105 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3491"
   },
@@ -84242,7 +84242,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Antimikobakterium / Antifungal / Antiparasit",
     "subtopic": null,
-    "question": "Pernyataan yang tepat mengenai perbandingan ketoconazole dan itraconazole adalah: Halaman 106 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Pernyataan yang tepat mengenai perbandingan ketoconazole dan itraconazole adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Bioavailabilitas itraconazole lebih baik daripada ketoconazole",
       "B. Ketoconazole tidak memengaruhi sintesis hormon steroid dibandingkan itraconazole",
@@ -84274,7 +84274,7 @@ window.QUESTION_BANK = [
     "options": [
       "A. Memiliki waktu paruh yang lama",
       "B. Tidak dapat menembus blood brain barrier",
-      "C. Bersifat larut lemak Halaman 107 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "C. Bersifat larut lemak Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "D. Broad spectrum",
       "E. Eliminasinya melalui hepar"
     ],
@@ -84308,7 +84308,7 @@ window.QUESTION_BANK = [
     "answer": 0,
     "media": null,
     "discussion": {
-      "jawabanTepat": "Tidak menembus blood brain barrier Halaman 108 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "Tidak menembus blood brain barrier Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Fluconazole secara farmakokinetik sangat khas karena bersifat larut air (water-soluble), mampu menembus sawar darah otak (blood-brain barrier) dengan sangat baik (>70% kadar plasma di CSS), memiliki waktu paruh panjang (22–31 jam), serta diekskresikan terutama dalam bentuk utuh melalui ginjal (>80%). Oleh karena itu, pernyataan bahwa ﬂuconazole tidak menembus sawar darah otak adalah tidak benar—justru penetrasi SSP yang tinggi inilah yang membuat ﬂuconazole sangat efektif untuk meningitis kriptokokus. Catatan kritis: pada soal tabulasi ini, opsi (b) dan (c) secara farmakologis juga keliru untuk ﬂuconazole karena ﬂuconazole larut air dan minimal dimetabolisme di hepar, namun (a) merupakan kontradiksi paling menonjol terhadap indikasi klinis utama ﬂuconazole.",
       "eliminasi": "Opsi A: Benar (pernyataan TIDAK benar); ﬂuconazole justru memiliki penetrasi sawar darah otak (BBB) sangat tinggi (>70%), sehingga efektif untuk infeksi jamur SSP. Opsi B: Catatan: secara farmakologis juga keliru karena ﬂuconazole bersifat larut air (water- soluble), bukan sangat larut lemak. Opsi C: Catatan: secara farmakologis juga keliru karena ﬂuconazole hanya sedikit dimetabolisme di hepar dan >80% diekskresikan utuh lewat ginjal. Opsi D: Salah (pernyataan BENAR); ﬂuconazole memang memiliki waktu paruh yang panjang (22– 31 jam). Opsi E: Salah (pernyataan BENAR); ﬂuconazole memang diekskresikan terutama dalam bentuk tidak berubah melalui ginjal.",
       "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents)."
@@ -84334,7 +84334,7 @@ window.QUESTION_BANK = [
     "answer": 2,
     "media": null,
     "discussion": {
-      "jawabanTepat": "(2), (4) Halaman 109 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "(2), (4) Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Dibandingkan dengan ketoconazole (imidazole), itraconazole (triazole) memiliki waktu paruh eliminasi yang jauh lebih panjang (24–42 jam vs ~8 jam) sehingga kadar jaringan bertahan lama. Selain itu, karena selektivitasnya lebih tinggi terhadap enzim 14-alfa-demetilase jamur daripada CYP450 mamalia, penggunaan itraconazole jangka panjang tidak menyebabkan gangguan hormonal (seperti inhibisi sintesis testosteron/kortisol dan ginekomastia) sebagaimana ketoconazole. Sebaliknya, itraconazole memiliki penetrasi sawar darah otak (CSS) yang sangat buruk dan absorpsi kapsulnya tetap membutuhkan lingkungan pH lambung yang asam.",
       "eliminasi": "Opsi A: Salah; pernyataan (1) dan (3) keliru karena itraconazole buruk menembus sawar darah otak dan absorpsi kapsulnya bergantung pada pH asam lambung. Opsi B: Salah; kedua pernyataan (1) dan (3) salah untuk itraconazole (lebih menggambarkan sifat ﬂuconazole). Opsi C: Benar; pernyataan (2) waktu paruh lebih panjang dan (4) tidak menimbulkan gangguan hormonal pada penggunaan lama merupakan keunggulan itraconazole dibanding ketoconazole. Opsi D: Salah; pernyataan (2) juga benar sehingga tidak hanya (4) saja. Opsi E: Salah; pernyataan (1) dan (3) tidak benar untuk itraconazole.",
       "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents)."
@@ -84361,7 +84361,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Flucytosine",
-      "mekanisme": "Obat antijamur intravena yang berikatan dengan ergosterol dan membentuk pori-pori pada membran sel jamur adalah amphotericin B. Flucytosine (5-ﬂuorocytosine) bekerja secara sinergis dengan amphotericin B karena kerusakan permeabilitas membran oleh amphotericin B meningkatkan penetrasi ﬂucytosine ke dalam sel jamur. Di dalam sel jamur, ﬂucytosine diubah Halaman 110 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) oleh enzim sitosin deaminase menjadi 5-ﬂuorourasil (5-FU) yang menghambat sintesis DNA dan RNA jamur; kombinasi keduanya juga mencegah timbulnya resistensi cepat yang sering terjadi bila ﬂucytosine diberikan sebagai monoterapi.",
+      "mekanisme": "Obat antijamur intravena yang berikatan dengan ergosterol dan membentuk pori-pori pada membran sel jamur adalah amphotericin B. Flucytosine (5-ﬂuorocytosine) bekerja secara sinergis dengan amphotericin B karena kerusakan permeabilitas membran oleh amphotericin B meningkatkan penetrasi ﬂucytosine ke dalam sel jamur. Di dalam sel jamur, ﬂucytosine diubah Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) oleh enzim sitosin deaminase menjadi 5-ﬂuorourasil (5-FU) yang menghambat sintesis DNA dan RNA jamur; kombinasi keduanya juga mencegah timbulnya resistensi cepat yang sering terjadi bila ﬂucytosine diberikan sebagai monoterapi.",
       "eliminasi": "Opsi A: Salah; amphotericin B adalah obat utama yang dideskripsikan mekanismenya pada soal, bukan pasangan sinergisnya. Opsi B: Salah; terbinaﬁne adalah penghambat squalene epoxidase untuk dermatoﬁta dan tidak digunakan secara sinergis IV dengan amphotericin B untuk kandidiasis invasif. Opsi C: Benar; ﬂucytosine bekerja sinergis dengan amphotericin B karena peningkatan permeabilitas membran mempercepat masuknya ﬂucytosine ke intrasel jamur. Opsi D: Salah; golongan azole (ketoconazole/ﬂuconazole) menghambat sintesis ergosterol sehingga secara teoretis justru dapat bersifat antagonistik terhadap amphotericin B yang membutuhkan ergosterol sebagai target ikatan. Opsi E: Salah; griseofulvin hanya aktif untuk dermatoﬁta dan tidak memiliki efek sinergis terhadap Candida albicans.",
       "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents)."
     },
@@ -84388,7 +84388,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Nystatin",
-      "mekanisme": "Kandidiasis vulvovaginalis pada ibu hamil harus diterapi dengan antijamur topikal/intravaginal yang tidak diabsorpsi secara sistemik untuk menjamin keamanan janin. Nystatin topikal (ovula/supositoria intravaginal) bersifat fungisidal terhadap Candida spp. melalui pengikatan ergosterol membran jamur dan hampir tidak diserap melalui mukosa maupun saluran cerna, sehingga sangat aman pada seluruh trimester kehamilan. Sebaliknya, golongan azole oral (ﬂuconazole, itraconazole) dihindari pada kehamilan karena risiko teratogenisitas dan abortus spontan. Halaman 111 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Kandidiasis vulvovaginalis pada ibu hamil harus diterapi dengan antijamur topikal/intravaginal yang tidak diabsorpsi secara sistemik untuk menjamin keamanan janin. Nystatin topikal (ovula/supositoria intravaginal) bersifat fungisidal terhadap Candida spp. melalui pengikatan ergosterol membran jamur dan hampir tidak diserap melalui mukosa maupun saluran cerna, sehingga sangat aman pada seluruh trimester kehamilan. Sebaliknya, golongan azole oral (ﬂuconazole, itraconazole) dihindari pada kehamilan karena risiko teratogenisitas dan abortus spontan. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah; terbinaﬁne terutama aktif terhadap dermatoﬁta, tidak efektif untuk kandidiasis vulvovaginalis, dan tidak direkomendasikan pada kehamilan. Opsi B: Benar; nystatin topikal/intravaginal sangat efektif melawan Candida dan aman untuk ibu hamil karena tidak mengalami absorpsi sistemik. Opsi C: Salah; ﬂuconazole oral dihindari pada ibu hamil karena potensi efek teratogenik (terutama dosis tinggi) dan risiko keguguran. Opsi D: Salah; itraconazole oral bersifat embriotoksik/teratogenik pada studi hewan dan dikontraindikasikan pada kehamilan. Opsi E: Salah; caspofungin hanya diberikan secara intravena untuk infeksi jamur invasif berat dan tidak digunakan untuk kandidiasis vulvovaginalis.",
       "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents)."
     },
@@ -84415,7 +84415,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Hipomagnesemia dan hipokalemia",
       "mekanisme": "Toksisitas amphotericin B dibagi menjadi dua kelompok utama: reaksi terkait infus (infusion- related toxicity) yang muncul segera saat/setelah infus, dan toksisitas lambat (kumulatif) yang muncul setelah beberapa hari pemberian. Toksisitas lambat yang paling khas adalah nefrotoksisitas (azotemia dan kerusakan tubulus ginjal) yang menyebabkan kehilangan elektrolit urin secara masif sehingga terjadi hipokalemia, hipomagnesemia, dan asidosis tubulus renalis. Sementara itu, demam, menggigil, hipotensi, mual, muntah, dan spasme otot merupakan reaksi akut terkait infus yang dapat dikurangi dengan premedikasi antipiretik/antihistamin atau formulasi liposomal.",
-      "eliminasi": "Opsi A: Salah; hipotensi merupakan reaksi akut terkait infus (infusion-related reaction) yang terjadi segera selama pemberian infus. Opsi B: Salah; mual dan muntah termasuk reaksi akut terkait infus amphotericin B. Opsi C: Benar; hipomagnesemia dan hipokalemia merupakan manifestasi toksisitas lambat (nefrotoksisitas tubuler) yang muncul setelah beberapa hari terapi amphotericin B. Halaman 112 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah; demam dan menggigil adalah reaksi akut terkait infus akibat pelepasan sitokin proinﬂamasi, bukan toksisitas lambat. Opsi E: Salah; spasme otot (rigor) terjadi secara akut saat infus berlangsung.",
+      "eliminasi": "Opsi A: Salah; hipotensi merupakan reaksi akut terkait infus (infusion-related reaction) yang terjadi segera selama pemberian infus. Opsi B: Salah; mual dan muntah termasuk reaksi akut terkait infus amphotericin B. Opsi C: Benar; hipomagnesemia dan hipokalemia merupakan manifestasi toksisitas lambat (nefrotoksisitas tubuler) yang muncul setelah beberapa hari terapi amphotericin B. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah; demam dan menggigil adalah reaksi akut terkait infus akibat pelepasan sitokin proinﬂamasi, bukan toksisitas lambat. Opsi E: Salah; spasme otot (rigor) terjadi secara akut saat infus berlangsung.",
       "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents)."
     },
     "id": "Q3499"
@@ -84442,7 +84442,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Tidak tepat lama pengobatan",
       "mekanisme": "Pada terapi vulvovaginal candidiasis (VVC) menggunakan ketoconazole oral (rejimen klasik), dosis yang digunakan adalah 200 mg dua kali sehari selama 5 hari. Pemberian selama 14 hari jauh melebihi durasi terapi yang dibutuhkan sehingga meningkatkan risiko efek samping serius ketoconazole oral seperti hepatotoksisitas dan supresi hormon steroid tanpa menambah manfaat klinis. Dengan demikian, isu penggunaan obat yang tidak rasional pada kasus ini adalah tidak tepat lama pengobatan.",
       "eliminasi": "Opsi A: Salah; kekuatan sediaan tablet ketoconazole 200 mg sudah sesuai dengan sediaan standar yang tersedia. Opsi B: Salah; interval pemberian 2 kali sehari sesuai dengan regimen dosis ketoconazole untuk VVC. Opsi C: Salah; ketoconazole memiliki spektrum aktivitas terhadap Candida albicans, meskipun secara klinis modern ﬂuconazole atau azole topikal lebih dianjurkan. Opsi D: Benar; durasi pemberian 14 hari terlalu lama untuk VVC tanpa komplikasi (seharusnya cukup 5 hari), sehingga meningkatkan risiko hepatotoksisitas. Opsi E: Salah; tidak ada kesalahan waktu administrasi (misalnya keterkaitan dengan makan) yang dinyatakan pada kasus.",
-      "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents). Halaman 113 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3500"
   },
@@ -84484,7 +84484,7 @@ window.QUESTION_BANK = [
     "subtopic": null,
     "question": "Seorang pasien mengonsumsi Griseofulvin. Untuk meningkatkan absorpsinya, obat ini sebaiknya dikonsumsi:",
     "options": [
-      "A. Bersama makanan berlemak  Halaman 114 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "A. Bersama makanan berlemak Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "B. Malam hari sebelum tidur",
       "C. Sebelum makan saat perut kosong",
       "D. Setelah makan dengan air dingin",
@@ -84520,7 +84520,7 @@ window.QUESTION_BANK = [
     "answer": 0,
     "media": null,
     "discussion": {
-      "jawabanTepat": "Nystatin Halaman 115 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "Nystatin Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Nystatin adalah antijamur poliena topikal pilihan untuk kandidiasis oral (stomatitis kandida/oral thrush) yang diberikan dalam bentuk suspensi oral (swish and swallow atau swish and spit). Mekanisme kerjanya sama dengan amphotericin B—berikatan dengan ergosterol membentuk pori-pori pada membran sel jamur sehingga bersifat fungisidal. Meskipun sangat toksik bila masuk ke sirkulasi sistemik, absorpsi nystatin melalui mukosa mulut dan saluran cerna hampir nol sehingga aman digunakan secara lokal bahkan bila tertelan.",
       "eliminasi": "Opsi A: Benar; nystatin adalah poliena topikal fungisidal untuk stomatitis kandida yang tidak diabsorpsi di saluran cerna sehingga bebas toksisitas sistemik. Opsi B: Salah; griseofulvin diberikan sistemik untuk dermatoﬁta, bersifat fungistatik, dan tidak aktif terhadap Candida. Opsi C: Salah; ﬂucytosine diabsorpsi sangat baik di saluran cerna dan digunakan sebagai antijamur sistemik, bukan topikal. Opsi D: Salah; ketoconazole oral diabsorpsi secara sistemik dan memiliki risiko hepatotoksisitas berat. Opsi E: Salah; amphotericin B adalah antijamur parenteral utama untuk mikosis sistemik, bukan pilihan topikal rutin untuk stomatitis kandida pada anak.",
       "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents)."
@@ -84548,7 +84548,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Itraconazole",
-      "mekanisme": "Absorpsi kapsul itraconazole (serta ketoconazole) di saluran cerna sangat bergantung pada suasana asam lambung untuk melarutkan obat secara optimal. Pada pasien yang rutin mengonsumsi obat maag (antasida, antagonis reseptor H2, atau penghambat pompa proton/PPI), peningkatan pH lambung akan menurunkan bioavailabilitas kapsul itraconazole secara drastis sehingga terapi berisiko gagal. Oleh sebab itu, pada pasien pengguna obat Halaman 116 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) penekan asam lambung, ﬂuconazole lebih dipilih karena absorpsinya tidak dipengaruhi pH lambung.",
+      "mekanisme": "Absorpsi kapsul itraconazole (serta ketoconazole) di saluran cerna sangat bergantung pada suasana asam lambung untuk melarutkan obat secara optimal. Pada pasien yang rutin mengonsumsi obat maag (antasida, antagonis reseptor H2, atau penghambat pompa proton/PPI), peningkatan pH lambung akan menurunkan bioavailabilitas kapsul itraconazole secara drastis sehingga terapi berisiko gagal. Oleh sebab itu, pada pasien pengguna obat Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) penekan asam lambung, ﬂuconazole lebih dipilih karena absorpsinya tidak dipengaruhi pH lambung.",
       "eliminasi": "Opsi A: Salah; ﬂuconazole bersifat larut air dan absorpsi oralnya sangat baik serta tidak dipengaruhi oleh pH lambung maupun obat maag. Opsi B: Salah; bioavailabilitas oral voriconazole tinggi (>90%) dan tidak bergantung pada keasaman lambung. Opsi C: Salah; meskipun suspensi posaconazole lebih baik diminum dengan makanan berlemak/asam, tablet lepas tunda (delayed-release) posaconazole tidak terpengaruh pH lambung; di antara opsi, itraconazole adalah contoh klasik azole yang absorpsinya membutuhkan pH asam. Opsi D: Benar; absorpsi kapsul itraconazole memerlukan pH lambung yang asam sehingga menurun drastis bila diberikan bersama obat maag (antasida/H2RA/PPI). Opsi E: Salah; miconazole umumnya digunakan secara topikal sehingga tidak relevan dengan absorpsi pH lambung.",
       "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents)."
     },
@@ -84576,7 +84576,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Voriconazole",
       "mekanisme": "Voriconazole memiliki efek samping khas dan sangat sering terjadi (~30% pasien) berupa gangguan visual reversibel (visual disturbance) yang meliputi pandangan kabur, perubahan persepsi warna/kecerahan cahaya, serta fotofobia. Keluhan ini biasanya muncul segera dalam 30 menit setelah pemberian dosis dan mereda dalam beberapa jam tanpa menyebabkan kerusakan retina permanen. Selain gangguan visual, voriconazole juga dapat menimbulkan fotosensitivitas kulit dan peningkatan enzim hepar.",
-      "eliminasi": "Opsi A: Benar; voriconazole secara khas menimbulkan gangguan visual sementara (pandangan kabur, perubahan warna, fotofobia) pada sekitar 30% pasien. Opsi B: Salah; efek samping khas ketoconazole adalah hepatotoksisitas dan gangguan sintesis hormon steroid (ginekomastia, insuﬁsiensi adrenal). Halaman 117 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah; efek samping khas itraconazole meliputi gangguan saluran cerna, hepatotoksisitas, dan efek inotropik negatif (memperberat gagal jantung). Opsi D: Salah; isavuconazole memiliki proﬁl tolerabilitas lebih baik dengan kejadian gangguan visual jauh lebih rendah dibanding voriconazole (dapat memendekkan interval QT). Opsi E: Salah; efek samping tersering posaconazole adalah gangguan saluran cerna dan peningkatan enzim transaminase, bukan gangguan visual.",
+      "eliminasi": "Opsi A: Benar; voriconazole secara khas menimbulkan gangguan visual sementara (pandangan kabur, perubahan warna, fotofobia) pada sekitar 30% pasien. Opsi B: Salah; efek samping khas ketoconazole adalah hepatotoksisitas dan gangguan sintesis hormon steroid (ginekomastia, insuﬁsiensi adrenal). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah; efek samping khas itraconazole meliputi gangguan saluran cerna, hepatotoksisitas, dan efek inotropik negatif (memperberat gagal jantung). Opsi D: Salah; isavuconazole memiliki proﬁl tolerabilitas lebih baik dengan kejadian gangguan visual jauh lebih rendah dibanding voriconazole (dapat memendekkan interval QT). Opsi E: Salah; efek samping tersering posaconazole adalah gangguan saluran cerna dan peningkatan enzim transaminase, bukan gangguan visual.",
       "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents)."
     },
     "id": "Q3505"
@@ -84603,7 +84603,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Efek samping utama berupa hepatotoksisitas",
       "mekanisme": "Amphotericin B merupakan antijamur poliena spektrum luas untuk infeksi jamur sistemik berat yang memiliki ikatan protein plasma sangat tinggi (>90%) dan diekskresikan secara sangat lambat melalui ginjal (waktu paruh eliminasi sekitar 15 hari). Efek samping utama yang paling membatasi dosis amphotericin B adalah nefrotoksisitas/azotemia (disertai hipokalemia dan hipomagnesemia) serta reaksi akut terkait infus, BUKAN hepatotoksisitas. Selain itu, kombinasi amphotericin B dengan azole seperti ﬂuconazole secara farmakodinamik umumnya dihindari/dianggap antagonistik karena azole mengurangi ergosterol yang menjadi target ikatan amphotericin B.",
-      "eliminasi": "Opsi A: Salah (pernyataan BENAR); amphotericin B memang terikat sangat kuat pada protein plasma (>90%). Opsi B: Salah (pernyataan BENAR dalam konteks interaksi farmakodinamik); penggunaan bersamaan dengan ﬂuconazole dapat bersifat antagonistik karena deplesi ergosterol target. Opsi C: Salah (pernyataan BENAR); amphotericin B diekskresikan sangat lambat melalui ginjal dalam jangka waktu panjang. Opsi D: Benar (pernyataan TIDAK benar); efek samping utama amphotericin B adalah nefrotoksisitas (azotemia, hipokalemia, hipomagnesemia) dan reaksi infus, bukan hepatotoksisitas. Opsi E: Salah (pernyataan BENAR); amphotericin B memang merupakan obat pilihan penting untuk infeksi jamur sistemik yang mengancam jiwa. Halaman 118 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah (pernyataan BENAR); amphotericin B memang terikat sangat kuat pada protein plasma (>90%). Opsi B: Salah (pernyataan BENAR dalam konteks interaksi farmakodinamik); penggunaan bersamaan dengan ﬂuconazole dapat bersifat antagonistik karena deplesi ergosterol target. Opsi C: Salah (pernyataan BENAR); amphotericin B diekskresikan sangat lambat melalui ginjal dalam jangka waktu panjang. Opsi D: Benar (pernyataan TIDAK benar); efek samping utama amphotericin B adalah nefrotoksisitas (azotemia, hipokalemia, hipomagnesemia) dan reaksi infus, bukan hepatotoksisitas. Opsi E: Salah (pernyataan BENAR); amphotericin B memang merupakan obat pilihan penting untuk infeksi jamur sistemik yang mengancam jiwa. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Antifungal Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 48 (Antifungal Agents)."
     },
     "id": "Q3506"
@@ -84630,7 +84630,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "(1), (3)",
       "mekanisme": "Isoniazid (INH) dan rifampicin merupakan dua obat antituberkulosis (OAT) lini pertama yang paling poten dan wajib menjadi tulang punggung (backbone) dalam setiap regimen standar TB sensitif obat, baik pada fase intensif maupun fase lanjutan. Isoniazid memiliki aktivitas bakterisidal dini tertinggi terhadap basil yang membelah cepat, sedangkan rifampicin memiliki daya sterilisasi kuat terhadap populasi basil semidorman sehingga mencegah kekambuhan. Sementara itu, pyrazinamide hanya diberikan pada fase intensif (2 bulan pertama), dan ethambutol dapat dihilangkan pada fase lanjutan kasus baru atau pada anak kecil tertentu.",
       "eliminasi": "Opsi A: Salah; pyrazinamide (2) hanya diberikan pada 2 bulan pertama (fase intensif), tidak pada seluruh fase regimen TB. Opsi B: Benar; isoniazid (1) dan rifampicin (3) adalah dua obat paling aktif yang harus ada dalam setiap regimen TB sensitif obat (fase intensif dan lanjutan). Opsi C: Salah; pyrazinamide dan ethambutol bukan tulang punggung tunggal yang wajib ada di seluruh fase tanpa INH dan rifampicin. Opsi D: Salah; ethambutol hanya bersifat bakteriostatik sebagai pelindung resistensi, bukan obat aktif utama yang wajib tunggal. Opsi E: Salah; pyrazinamide dan ethambutol tidak selalu ada pada setiap fase/regimen (seperti fase lanjutan 4HR atau TB anak tanpa E).",
-      "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs). Halaman 119 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3507"
   },
@@ -84655,7 +84655,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Ethambutol diberikan pada fase intensif dan lanjutan karena merupakan obat yang aktif untuk TB",
       "mekanisme": "Pada regimen TB kategori II (2HRZES/1HRZE/5HRE), ethambutol diberikan baik pada fase intensif maupun fase lanjutan karena aktif melawan Mycobacterium tuberculosis (menghambat enzim arabinosil transferase sintesis dinding sel) untuk mencegah munculnya resistensi obat. Isoniazid dan rifampin diberikan di kedua fase karena potensi bakterisidal dan sterilisasinya yang paling kuat, bukan karena efek sampingnya minimal (keduanya bersifat hepatotoksik). Sementara itu, pyrazinamide justru menembus sawar darah otak dengan sangat baik dan hanya efektif pada 2 bulan pertama, sedangkan piridoksin (vitamin B6) diberikan untuk mencegah neuropati perifer akibat isoniazid, bukan hepatotoksisitas.",
-      "eliminasi": "Opsi A: Salah; isoniazid dan rifampin bukan obat berefek samping minimal (keduanya berisiko hepatotoksisitas), melainkan dipilih karena paling aktif secara bakterisidal dan sterilisasi. Opsi B: Salah; pyrazinamide mampu menembus sawar darah otak (CSS) dengan sangat baik, dan ethambutol juga dapat menembus meninges yang meradang. Opsi C: Salah; pyrazinamide hanya efektif memperpendek durasi terapi bila diberikan selama 2 bulan pertama fase intensif (bukan 3 bulan). Opsi D: Benar; pada TB kategori II, ethambutol diberikan sepanjang fase intensif dan lanjutan karena aktif terhadap M. tuberculosis dan menekan risiko resistensi. Opsi E: Salah; piridoksin (vitamin B6) diberikan untuk mencegah neuropati perifer akibat deﬁsiensi piridoksin oleh isoniazid, bukan untuk mencegah hepatotoksisitas. Halaman 120 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah; isoniazid dan rifampin bukan obat berefek samping minimal (keduanya berisiko hepatotoksisitas), melainkan dipilih karena paling aktif secara bakterisidal dan sterilisasi. Opsi B: Salah; pyrazinamide mampu menembus sawar darah otak (CSS) dengan sangat baik, dan ethambutol juga dapat menembus meninges yang meradang. Opsi C: Salah; pyrazinamide hanya efektif memperpendek durasi terapi bila diberikan selama 2 bulan pertama fase intensif (bukan 3 bulan). Opsi D: Benar; pada TB kategori II, ethambutol diberikan sepanjang fase intensif dan lanjutan karena aktif terhadap M. tuberculosis dan menekan risiko resistensi. Opsi E: Salah; piridoksin (vitamin B6) diberikan untuk mencegah neuropati perifer akibat deﬁsiensi piridoksin oleh isoniazid, bukan untuk mencegah hepatotoksisitas. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs)."
     },
     "id": "Q3508"
@@ -84683,7 +84683,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Isoniazid; perlu tambahan terapi pyridoxine",
       "mekanisme": "Keluhan kesemutan (parestesia) pada pasien tuberkulosis yang sedang menjalani pengobatan OAT merupakan manifestasi khas neuropati perifer akibat isoniazid (INH). Isoniazid bereaksi dengan piridoksal fosfat (bentuk aktif vitamin B6) membentuk hidrazon yang cepat diekskresikan melalui ginjal sehingga terjadi deﬁsiensi piridoksin relatif yang mengganggu fungsi saraf perifer. Tatalaksana dan pencegahan kondisi ini adalah dengan menambahkan suplementasi piridoksin (vitamin B6) dosis 25–50 mg/hari (atau hingga 100 mg/hari untuk terapi neuropati) tanpa perlu menghentikan isoniazid.",
       "eliminasi": "Opsi A: Salah; efek samping khas ethambutol adalah neuritis optik (penurunan tajam penglihatan dan buta warna merah-hijau), bukan kesemutan. Opsi B: Benar; isoniazid menyebabkan neuropati perifer (kesemutan) melalui deplesi vitamin B6 sehingga tatalaksananya adalah pemberian tambahan pyridoxine. Opsi C: Salah; efek samping khas rifampin adalah pewarnaan merah-oranye cairan tubuh, hepatotoksisitas, dan induksi enzim CYP450. Opsi D: Salah; efek samping khas pyrazinamide adalah hiperurisemia/artralgia dan hepatotoksisitas, bukan neuropati perifer. Opsi E: Salah; efek samping khas streptomycin adalah ototoksisitas (gangguan pendengaran/keseimbangan) dan nefrotoksisitas.",
-      "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs). Halaman 121 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3509"
   },
@@ -84726,7 +84726,7 @@ window.QUESTION_BANK = [
     "question": "Xeno (50 tahun) didiagnosis tuberkulosis kasus baru. Regimen obat yang diberikan untuk 2 bulan pertama dengan sediaan kombipak adalah:",
     "options": [
       "A. Isoniazid, Rifampin, Pyrazinamide, Pyridoxine",
-      "B. Isoniazid, Ethambutol, Streptomycin, Pyridoxine Halaman 122 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "B. Isoniazid, Ethambutol, Streptomycin, Pyridoxine Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "C. Isoniazid, Rifampin, Rifabutin, Pyridoxine",
       "D. Streptomycin, Pyrazinamide, Ethambutol, Pyridoxine",
       "E. Isoniazid, Rifabutin, Streptomycin, Pyridoxine"
@@ -84756,7 +84756,7 @@ window.QUESTION_BANK = [
       "B. Ethambutol dapat menyebabkan gangguan penglihatan",
       "C. Streptomycin dapat menyebabkan hepatotoksik",
       "D. Isoniazid dapat menyebabkan nefrotoksik",
-      "E. Rifampin dapat menyebabkan gangguan pendengaran Halaman 123 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Rifampin dapat menyebabkan gangguan pendengaran Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 1,
     "media": null,
@@ -84789,7 +84789,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Lama pengobatan pasien tersebut menjadi memanjang",
-      "mekanisme": "Pyrazinamide berperan penting sebagai agen sterilisasi yang bekerja optimal di lingkungan asam intrasel makrofag pada 2 bulan pertama pengobatan, sehingga memungkinkan regimen Halaman 124 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) standar TB diselesaikan dalam 6 bulan (short-course chemotherapy). Apabila pyrazinamide terpaksa dihentikan lebih awal akibat efek samping berat seperti hepatotoksisitas, efek sterilisasi tersebut hilang sehingga total durasi terapi harus diperpanjang dari 6 bulan menjadi 9 bulan (misalnya regimen 2HRE/7HR). Penghentian akibat efek samping bukan merupakan kriteria TB-MDR dan tidak mewajibkan pengulangan terapi dari nol.",
+      "mekanisme": "Pyrazinamide berperan penting sebagai agen sterilisasi yang bekerja optimal di lingkungan asam intrasel makrofag pada 2 bulan pertama pengobatan, sehingga memungkinkan regimen Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) standar TB diselesaikan dalam 6 bulan (short-course chemotherapy). Apabila pyrazinamide terpaksa dihentikan lebih awal akibat efek samping berat seperti hepatotoksisitas, efek sterilisasi tersebut hilang sehingga total durasi terapi harus diperpanjang dari 6 bulan menjadi 9 bulan (misalnya regimen 2HRE/7HR). Penghentian akibat efek samping bukan merupakan kriteria TB-MDR dan tidak mewajibkan pengulangan terapi dari nol.",
       "eliminasi": "Opsi A: Benar; penghentian pyrazinamide menghilangkan efek pemendekan durasi terapi sehingga lama pengobatan memanjang dari 6 bulan menjadi 9 bulan. Opsi B: Salah; pengobatan tidak perlu diulang dari awal, cukup dilanjutkan dengan regimen tanpa pyrazinamide hingga total 9 bulan. Opsi C: Salah; ethambutol memang sudah termasuk dalam regimen 4 obat fase intensif (RHZE), bukan konsekuensi khusus utama yang paling tepat dibanding perpanjangan durasi menjadi 9 bulan. Opsi D: Salah; penghentian pyrazinamide berdampak langsung pada perpanjangan durasi terapi. Opsi E: Salah; TB-MDR dideﬁnisikan sebagai resistensi terhadap minimal isoniazid dan rifampin secara bersamaan, bukan akibat intoleransi/efek samping pyrazinamide.",
       "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs)."
     },
@@ -84816,7 +84816,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Pyrazinamide",
-      "mekanisme": "Peningkatan SGOT dan SGPT (transaminase hepar) menandakan terjadinya hepatotoksisitas imbas OAT (drug-induced liver injury/DILI), dengan pyrazinamide sebagai salah satu penyebab paling hepatotoksik di antara OAT lini pertama. Karena fungsi utama pyrazinamide dalam regimen 6 bulan adalah memperpendek lama pengobatan melalui aktivitas sterilisasi pada 2 bulan pertama, penghentian pyrazinamide secara spesiﬁk menyebabkan durasi pengobatan TB memanjang menjadi 9 bulan (regimen 2HRE/7HR). Halaman 125 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Peningkatan SGOT dan SGPT (transaminase hepar) menandakan terjadinya hepatotoksisitas imbas OAT (drug-induced liver injury/DILI), dengan pyrazinamide sebagai salah satu penyebab paling hepatotoksik di antara OAT lini pertama. Karena fungsi utama pyrazinamide dalam regimen 6 bulan adalah memperpendek lama pengobatan melalui aktivitas sterilisasi pada 2 bulan pertama, penghentian pyrazinamide secara spesiﬁk menyebabkan durasi pengobatan TB memanjang menjadi 9 bulan (regimen 2HRE/7HR). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah; penghentian isoniazid bukan penyebab klasik perpanjangan durasi dari 6 menjadi 9 bulan akibat kehilangan efek sterilisasi fase intensif seperti pyrazinamide. Opsi B: Salah; jika rifampin yang dihentikan, regimen harus berubah total menjadi regimen tanpa rifampin (12–18 bulan), bukan sekadar kehilangan pemendek durasi 6->9 bulan. Opsi C: Benar; pyrazinamide sangat hepatotoksik dan penghentiannya secara khas mengakibatkan lama pengobatan TB memanjang dari 6 bulan menjadi 9 bulan. Opsi D: Salah; streptomycin tidak bersifat hepatotoksik dan bukan bagian dari regimen lini pertama standar kasus baru. Opsi E: Salah; ethambutol tidak bersifat hepatotoksik.",
       "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs)."
     },
@@ -84843,7 +84843,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Isoniazid dan Rifampin, pemberian sehari sekali selama 3 bulan",
       "mekanisme": "Terapi infeksi tuberkulosis laten (LTBI) bertujuan mengeradikasi basil dorman guna mencegah progresi menjadi TB aktif. Regimen terapi pencegahan TB (TPT) yang direkomendasikan WHO dan CDC meliputi isoniazid + rifampin harian selama 3 bulan (3HR), isoniazid + rifapentine mingguan selama 3 bulan (3HP), rifampin harian selama 4 bulan (4R), atau isoniazid harian selama 6–9 bulan (6H/9H). Oleh karena itu, kombinasi isoniazid dan rifampin sehari sekali selama 3 bulan merupakan satu-satunya regimen yang tepat dari pilihan yang ada.",
-      "eliminasi": "Opsi A: Salah; rifabutin tidak digunakan sebagai monoterapi 6 bulan untuk LTBI rutin. Opsi B: Salah; regimen mingguan 3 bulan menggunakan rifapentine (3HP), bukan rifabutin. Opsi C: Benar; isoniazid + rifampin sehari sekali selama 3 bulan (3HR) adalah regimen standar yang efektif untuk terapi infeksi laten TB (LTBI). Halaman 126 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah; monoterapi isoniazid untuk LTBI diberikan setiap hari (bukan seminggu sekali) selama 6–9 bulan. Opsi E: Salah; monoterapi rifampin untuk LTBI diberikan selama 4 bulan (4R), bukan 6 bulan.",
+      "eliminasi": "Opsi A: Salah; rifabutin tidak digunakan sebagai monoterapi 6 bulan untuk LTBI rutin. Opsi B: Salah; regimen mingguan 3 bulan menggunakan rifapentine (3HP), bukan rifabutin. Opsi C: Benar; isoniazid + rifampin sehari sekali selama 3 bulan (3HR) adalah regimen standar yang efektif untuk terapi infeksi laten TB (LTBI). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah; monoterapi isoniazid untuk LTBI diberikan setiap hari (bukan seminggu sekali) selama 6–9 bulan. Opsi E: Salah; monoterapi rifampin untuk LTBI diberikan selama 4 bulan (4R), bukan 6 bulan.",
       "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs)."
     },
     "id": "Q3515"
@@ -84870,7 +84870,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "(1), (2), (3)",
       "mekanisme": "Regimen standar pengobatan tuberkulosis sensitif obat (TB-SO) kasus baru terdiri atas fase intensif (intensive phase/IP) selama 2 bulan dengan 4 obat (RHZE: Rifampin, Isoniazid, Pyrazinamide, Ethambutol) diikuti fase lanjutan (continuation phase/CP) selama 4 bulan dengan 2 obat (RH: Rifampin dan Isoniazid). Sesuai pedoman WHO dan Kemenkes RI terkini, pemberian obat pada fase intensif maupun fase lanjutan dilakukan setiap hari (2HRZE/4HR) untuk memaksimalkan angka kesembuhan dan menekan risiko kekambuhan serta resistensi. Pemberian intermiten setiap 2 hari sekali pada fase lanjutan tidak direkomendasikan.",
       "eliminasi": "Opsi A: Benar; pernyataan (1) durasi 2 bulan IP dan 4 bulan CP, (2) diberikan setiap hari di kedua fase, serta (3) kombinasi RHZE pada IP dan RH pada CP semuanya tepat. Opsi B: Salah; pernyataan (2) juga benar sesuai pedoman pengobatan TB harian (daily dosing). Opsi C: Salah; pernyataan (4) keliru karena fase lanjutan tidak diberikan setiap 2 hari sekali. Opsi D: Salah; pernyataan (4) tidak sesuai pedoman terapi TB. Opsi E: Salah; pernyataan (4) salah.",
-      "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs). Halaman 127 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3516"
   },
@@ -84896,7 +84896,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Pasien diharapkan kontrol yang pertama 2 bulan lagi setelah fase intensif selesai",
       "mekanisme": "Pada pasien TB baru yang memulai terapi OAT, pemantauan klinis awal (kontrol pertama) harus dilakukan dalam 1–2 minggu pertama (bukan menunggu 2 bulan) untuk menilai kepatuhan minum obat, respons klinis awal, serta mendeteksi dini efek samping serius seperti hepatotoksisitas atau reaksi alergi kulit. Edukasi penting lainnya meliputi informasi bahwa rifampin mewarnai urine/cairan tubuh menjadi merah-oranye yang tidak berbahaya, anjuran minum obat malam sebelum tidur bila timbul mual ringan, dukungan nutrisi bergizi, serta fakta bahwa regimen RHZE tetap diberikan penuh pada ibu hamil (hanya streptomycin yang dikontraindikasikan karena ototoksik pada janin).",
       "eliminasi": "Opsi A: Salah (pernyataan BENAR); bila timbul mual ringan, OAT dapat diminum malam hari menjelang tidur untuk meningkatkan tolerabilitas. Opsi B: Salah (pernyataan BENAR); rifampin memang menyebabkan perubahan warna urine, keringat, dan air mata menjadi merah-oranye. Opsi C: Salah (pernyataan BENAR); status gizi yang baik mendukung imunitas dan keberhasilan penyembuhan TB. Opsi D: Salah (pernyataan BENAR); regimen lini pertama RHZE aman bagi ibu hamil tanpa pengurangan obat atau dosis. Opsi E: Benar (pernyataan TIDAK benar); kontrol pertama harus dilakukan dalam 1–2 minggu (atau berkala tiap 2 minggu di fase intensif), bukan baru datang 2 bulan kemudian.",
-      "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs). Halaman 128 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3517"
   },
@@ -84934,7 +84934,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Antimikobakterium / Antifungal / Antiparasit",
     "subtopic": null,
-    "question": "Seorang pasien didiagnosis tuberkulosis dan memiliki riwayat gangguan fungsi ginjal (peningkatan BUN dan kreatinin). Obat antituberkulosis yang paling aman tanpa perlu penyesuaian dosis karena diekskresikan terutama lewat hepar adalah: Halaman 129 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Seorang pasien didiagnosis tuberkulosis dan memiliki riwayat gangguan fungsi ginjal (peningkatan BUN dan kreatinin). Obat antituberkulosis yang paling aman tanpa perlu penyesuaian dosis karena diekskresikan terutama lewat hepar adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Isoniazid dan Rifampin",
       "B. Streptomycin dan Ethambutol",
@@ -84966,7 +84966,7 @@ window.QUESTION_BANK = [
       "B. Isoniazid dan Pyrazinamide",
       "C. Rifampin dan Pyrazinamide",
       "D. Isoniazid dan Rifampin",
-      "E. Pyrazinamide dan Ethionamide Halaman 130 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Pyrazinamide dan Ethionamide Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 0,
     "media": null,
@@ -85000,7 +85000,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Pyrazinamide",
-      "mekanisme": "Pyrazinamide dimetabolisme di hepar menjadi asam pirazinoat (pyrazinoic acid), yang kemudian menghambat sekresi asam urat di tubulus ginjal (melalui stimulasi reabsorpsi urat pada transporter URAT1). Akibatnya, kadar asam urat dalam serum meningkat (hiperurisemia) yang sering menimbulkan keluhan artralgia non-gout hingga mencetuskan serangan gout artritis akut. Meskipun ethambutol juga dapat sedikit meningkatkan asam urat pada sebagian kecil Halaman 131 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) kasus, pyrazinamide merupakan penyebab hiperurisemia yang paling kuat dan klasik di antara OAT lini pertama.",
+      "mekanisme": "Pyrazinamide dimetabolisme di hepar menjadi asam pirazinoat (pyrazinoic acid), yang kemudian menghambat sekresi asam urat di tubulus ginjal (melalui stimulasi reabsorpsi urat pada transporter URAT1). Akibatnya, kadar asam urat dalam serum meningkat (hiperurisemia) yang sering menimbulkan keluhan artralgia non-gout hingga mencetuskan serangan gout artritis akut. Meskipun ethambutol juga dapat sedikit meningkatkan asam urat pada sebagian kecil Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) kasus, pyrazinamide merupakan penyebab hiperurisemia yang paling kuat dan klasik di antara OAT lini pertama.",
       "eliminasi": "Opsi A: Benar; metabolit pyrazinamide (asam pirazinoat) menghambat ekskresi asam urat di tubulus ginjal sehingga menimbulkan hiperurisemia dan artralgia. Opsi B: Salah; efek samping utama isoniazid adalah hepatotoksisitas dan neuropati perifer, bukan hiperurisemia. Opsi C: Salah; efek samping utama rifampicin adalah pewarnaan cairan tubuh merah-oranye, hepatotoksisitas, dan induksi enzim CYP450. Opsi D: Salah; efek samping utama ethambutol adalah neuritis optik (gangguan penglihatan/buta warna). Opsi E: Salah; efek samping utama streptomycin adalah ototoksisitas dan nefrotoksisitas.",
       "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs)."
     },
@@ -85028,7 +85028,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Rifampin; tidak perlu tambahan terapi apa pun",
       "mekanisme": "Rifampin (rifampicin) dan metabolitnya memiliki pigmen merah-oranye yang diekskresikan melalui berbagai cairan tubuh seperti urine, keringat, air mata, sputum, dan feses. Perubahan warna urine menjadi merah-oranye atau coklat kemerahan merupakan efek samping yang sepenuhnya jinak (harmless) dan tidak berbahaya. Oleh karena itu, pasien cukup diberi edukasi dan ketenangan (reassurance) tanpa perlu menghentikan obat, mengganti regimen, atau memberikan terapi tambahan apa pun (tetapi disarankan tidak memakai lensa kontak lunak karena dapat ternoda permanen).",
-      "eliminasi": "Opsi A: Salah; ethambutol menyebabkan gangguan penglihatan (neuritis optik), bukan perubahan warna urine. Opsi B: Salah; isoniazid menyebabkan neuropati perifer (memerlukan piridoksin), bukan pewarnaan urine merah-oranye. Halaman 132 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Benar; rifampin menyebabkan pewarnaan merah-oranye/coklat kemerahan pada urine yang tidak berbahaya sehingga terapi cukup dilanjutkan tanpa obat tambahan. Opsi D: Salah; pyrazinamide menyebabkan hiperurisemia/nyeri sendi dan hepatotoksisitas, bukan perubahan warna urine. Opsi E: Salah; streptomycin menyebabkan ototoksisitas/nefrotoksisitas, bukan pewarnaan urine merah-oranye.",
+      "eliminasi": "Opsi A: Salah; ethambutol menyebabkan gangguan penglihatan (neuritis optik), bukan perubahan warna urine. Opsi B: Salah; isoniazid menyebabkan neuropati perifer (memerlukan piridoksin), bukan pewarnaan urine merah-oranye. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Benar; rifampin menyebabkan pewarnaan merah-oranye/coklat kemerahan pada urine yang tidak berbahaya sehingga terapi cukup dilanjutkan tanpa obat tambahan. Opsi D: Salah; pyrazinamide menyebabkan hiperurisemia/nyeri sendi dan hepatotoksisitas, bukan perubahan warna urine. Opsi E: Salah; streptomycin menyebabkan ototoksisitas/nefrotoksisitas, bukan pewarnaan urine merah-oranye.",
       "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs)."
     },
     "id": "Q3522"
@@ -85055,7 +85055,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Salah, efek samping utama rifampin adalah hepatotoksisitas dan pewarnaan merah-oranye pada cairan tubuh",
       "mekanisme": "Rifampin terutama dimetabolisme di hepar dan diekskresikan melalui empedu (sirkulasi enterohepatik), sehingga tidak bersifat nefrotoksik langsung dan bahkan aman digunakan tanpa penyesuaian dosis pada pasien gangguan ginjal. Efek samping utama rifampin adalah hepatotoksisitas (terutama bila dikombinasikan dengan isoniazid/pyrazinamide), pewarnaan merah-oranye pada cairan tubuh, ruam kulit, serta induksi kuat enzim CYP450 hepatik. Nefritis interstisial akibat rifampin sangat jarang terjadi (reaksi imunologis pada pemberian intermiten), bukan efek samping utamanya.",
-      "eliminasi": "Opsi A: Salah; rifampin diekskresikan terutama melalui hepar dan empedu, bukan utuh melalui ﬁltrasi glomerulus. Opsi B: Benar; pernyataan tersebut salah karena efek samping utama rifampin adalah hepatotoksisitas dan pewarnaan merah-oranye cairan tubuh, bukan nefrotoksisitas. Opsi C: Salah; dosis rifampin tidak perlu diturunkan pada gagal ginjal. Opsi D: Salah; neuritis optik dan buta warna merupakan efek samping khas ethambutol, bukan rifampin. Opsi E: Salah; toksisitas langsung tubulus proksimal ginjal merupakan ciri khas aminoglikosida (streptomycin), bukan rifampin. Halaman 133 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah; rifampin diekskresikan terutama melalui hepar dan empedu, bukan utuh melalui ﬁltrasi glomerulus. Opsi B: Benar; pernyataan tersebut salah karena efek samping utama rifampin adalah hepatotoksisitas dan pewarnaan merah-oranye cairan tubuh, bukan nefrotoksisitas. Opsi C: Salah; dosis rifampin tidak perlu diturunkan pada gagal ginjal. Opsi D: Salah; neuritis optik dan buta warna merupakan efek samping khas ethambutol, bukan rifampin. Opsi E: Salah; toksisitas langsung tubulus proksimal ginjal merupakan ciri khas aminoglikosida (streptomycin), bukan rifampin. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs)."
     },
     "id": "Q3523"
@@ -85082,7 +85082,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Dapsone",
       "mekanisme": "Pasien mengalami reaksi kusta tipe 2 berupa eritema nodosum leprosum (ENL) yang ditandai nodul eritematosa nyeri di ekstremitas, demam, dan artralgia akibat reaksi kompleks imun (hipersensitivitas tipe III) terhadap antigen basil Mycobacterium leprae yang lisis. Sesuai Katzung dan modul kuliah FK UNAIR, ENL sering berkembang pada pasien lepra multibasiler/lepromatosa yang mendapat terapi dapsone. Penanganannya dilakukan dengan pemberian kortikosteroid atau thalidomide (serta clofazimine yang memiliki sifat antiinﬂamasi penekan ENL) sambil tetap melanjutkan MDT.",
       "eliminasi": "Opsi A: Salah; clofazimine menyebabkan pigmentasi kulit merah-kecokelatan, tetapi justru bersifat antiinﬂamasi yang membantu mencegah dan mengobati ENL. Opsi B: Benar; terapi dapsone pada lepra lepromatosa/multibasiler secara klasik sering memicu timbulnya eritema nodosum leprosum (ENL). Opsi C: Salah; ethionamide adalah obat TB lini kedua/alternatif lepra yang bukan komponen regimen MDT standar dan bukan pemicu khas ENL. Opsi D: Salah; rifampin memang bakterisidal kuat terhadap M. leprae, namun dalam literatur farmakologi klasik (Katzung Ch. 47) dapsone secara spesiﬁk diidentiﬁkasi sebagai pencetus ENL. Opsi E: Salah; thalidomide justru merupakan obat pilihan untuk mengobati ENL berat (kontraindikasi pada wanita hamil karena teratogenik), bukan penyebabnya.",
-      "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs). Halaman 134 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3524"
   },
@@ -85125,7 +85125,7 @@ window.QUESTION_BANK = [
     "subtopic": null,
     "question": "Nava datang dengan mutilasi tangan dan hasil pemeriksaan BTA +2 (lepra multibasiler). Obat yang diminum di depan petugas setiap bulan (hari ke-1) adalah:",
     "options": [
-      "A. Rifampin 2 x 300 mg + Clofazimine 300 mg + Dapsone 100 mg  Halaman 135 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "A. Rifampin 2 x 300 mg + Clofazimine 300 mg + Dapsone 100 mg Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "B. Rifampin 300 mg + Dapsone 100 mg",
       "C. Clofazimine 100 mg + Dapsone 50 mg",
       "D. Rifampin 300 mg + Clofazimine 50 mg + Dapsone 50 mg",
@@ -85161,7 +85161,7 @@ window.QUESTION_BANK = [
     "answer": 1,
     "media": null,
     "discussion": {
-      "jawabanTepat": "Rifampisin, clofazimine, dan dapsone diminum depan petugas, clofazimine dan dapsone dibawa pulang, terapi 12 bulan Halaman 136 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "Rifampisin, clofazimine, dan dapsone diminum depan petugas, clofazimine dan dapsone dibawa pulang, terapi 12 bulan Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Regimen MDT standar WHO untuk lepra multibasiler (MB) dewasa diberikan selama 12 bulan (dapat diselesaikan maksimal dalam 18 bulan). Pada hari pertama setiap bulan, ketiga obat— rifampisin (600 mg), clofazimine (300 mg), dan dapsone (100 mg)—diminum langsung di depan petugas kesehatan. Selanjutnya, clofazimine (50 mg/hari) dan dapsone (100 mg/hari) dibawa pulang untuk diminum sendiri setiap hari pada hari ke-2 sampai ke-28.",
       "eliminasi": "Opsi A: Salah; pada hari ke-1 depan petugas tidak hanya rifampisin melainkan ketiga obat, dan durasi standar adalah 12 bulan (bukan 15 bulan). Opsi B: Benar; ketiga obat (rifampisin, clofazimine, dapsone) diminum di depan petugas hari ke-1, lalu clofazimine dan dapsone dibawa pulang untuk harian selama total 12 bulan. Opsi C: Salah; dapsone juga harus dibawa pulang untuk diminum harian, dan durasi standar adalah 12 bulan (bukan 18 bulan). Opsi D: Salah; dapsone juga diminum depan petugas, clofazimine juga dibawa pulang, dan durasi terapi bukan 9 bulan. Opsi E: Salah; durasi 6 bulan adalah untuk lepra pausibasiler (PB), sedangkan pada MB durasinya 12 bulan dengan komposisi harian clofazimine + dapsone.",
       "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs)."
@@ -85190,7 +85190,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Rifampin 2 x 300 mg dan Dapsone 100 mg",
-      "mekanisme": "Lepra pausibasiler (PB) ditandai oleh jumlah lesi kulit hipopigmentasi/anestesi <= 5 buah dengan hasil pemeriksaan BTA negatif. Regimen MDT klasik untuk lepra PB dewasa terdiri atas dua obat selama 6 bulan, yaitu Rifampin 600 mg (2 kapsul x 300 mg) diminum sekali sebulan di depan petugas kesehatan, ditambah Dapsone 100 mg diminum setiap hari (hari ke-1 di depan petugas, hari ke-2 sampai ke-28 di rumah). Penggunaan kombinasi ini mencegah resistensi terhadap dapsone yang sering terjadi pada monoterapi. Halaman 137 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Lepra pausibasiler (PB) ditandai oleh jumlah lesi kulit hipopigmentasi/anestesi <= 5 buah dengan hasil pemeriksaan BTA negatif. Regimen MDT klasik untuk lepra PB dewasa terdiri atas dua obat selama 6 bulan, yaitu Rifampin 600 mg (2 kapsul x 300 mg) diminum sekali sebulan di depan petugas kesehatan, ditambah Dapsone 100 mg diminum setiap hari (hari ke-1 di depan petugas, hari ke-2 sampai ke-28 di rumah). Penggunaan kombinasi ini mencegah resistensi terhadap dapsone yang sering terjadi pada monoterapi. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah; dosis rifampin 450 mg dan dapsone 50 mg merupakan dosis untuk pasien anak (usia 10–14 tahun), bukan dewasa 20 tahun. Opsi B: Benar; dosis standar lepra pausibasiler dewasa adalah Rifampin 600 mg (2 x 300 mg) bulanan dan Dapsone 100 mg harian selama 6 bulan. Opsi C: Salah; dosis rifampin 400 mg tidak sesuai standar dosis dewasa (600 mg). Opsi D: Salah; dosis rifampin terlalu rendah (200 mg) dan dapsone terlalu tinggi (200 mg). Opsi E: Salah; dosis rifampin 300 mg (untuk anak <10 tahun) dan dapsone 150 mg tidak sesuai protokol MDT dewasa.",
       "rujukan": "Modul Kuliah Antimycobacterial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 47 (Antimycobacterial Drugs)."
     },
@@ -85216,7 +85216,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "(1), (2), (3)",
-      "mekanisme": "Untuk daerah endemis Plasmodium falciparum yang resisten klorokuin (seperti Flores/NTT), pilihan kemoproﬁlaksis meliputi atovaquone-proguanil (diminum harian 1–2 hari sebelum hingga 1 minggu setelah pulang karena bersifat proﬁlaksis kausal terhadap stadium hati), meﬂoquine (diminum mingguan 1–2 minggu sebelum hingga 4 minggu setelah pulang), atau doxycycline (diminum harian 1–2 hari sebelum hingga 4 minggu setelah pulang). Primaquine juga memiliki aktivitas proﬁlaksis kausal harian (1–2 hari sebelum hingga 1 minggu setelah pulang) bila kadar G6PD normal. Pernyataan (4) salah karena doxycycline bekerja pada stadium darah sehingga wajib dilanjutkan hingga 4 minggu setelah keluar dari daerah endemis, bukan 1 minggu. Halaman 138 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Untuk daerah endemis Plasmodium falciparum yang resisten klorokuin (seperti Flores/NTT), pilihan kemoproﬁlaksis meliputi atovaquone-proguanil (diminum harian 1–2 hari sebelum hingga 1 minggu setelah pulang karena bersifat proﬁlaksis kausal terhadap stadium hati), meﬂoquine (diminum mingguan 1–2 minggu sebelum hingga 4 minggu setelah pulang), atau doxycycline (diminum harian 1–2 hari sebelum hingga 4 minggu setelah pulang). Primaquine juga memiliki aktivitas proﬁlaksis kausal harian (1–2 hari sebelum hingga 1 minggu setelah pulang) bila kadar G6PD normal. Pernyataan (4) salah karena doxycycline bekerja pada stadium darah sehingga wajib dilanjutkan hingga 4 minggu setelah keluar dari daerah endemis, bukan 1 minggu. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Benar; pernyataan (1), (2), dan (3) memiliki kesesuaian obat dan durasi pascapajanan yang tepat, sedangkan (4) salah durasi. Opsi B: Salah; pernyataan (2) meﬂoquine (1 minggu sebelum hingga 4 minggu sesudah) juga tepat untuk daerah resisten klorokuin. Opsi C: Salah; pernyataan (4) salah karena doxycycline harus diminum hingga 4 minggu setelah pulang, bukan 1 minggu. Opsi D: Salah; pernyataan (4) keliru dari segi lama pemberian pascapajanan. Opsi E: Salah; pernyataan (4) salah durasi pascapajanan.",
       "rujukan": "Modul Kuliah Antiparasitic/Antimalarial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs)."
     },
@@ -85245,7 +85245,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Doxycycline, 2 hari sebelum dan 4 minggu sesudah dari daerah endemis",
       "mekanisme": "Doxycycline 100 mg per hari merupakan obat kemoproﬁlaksis malaria pilihan utama di Indonesia (sesuai pedoman Kemenkes RI) untuk pelancong menuju daerah endemis Plasmodium falciparum yang resisten klorokuin seperti Flores. Karena doxycycline adalah skizontosida darah, konsumsinya dimulai 1–2 hari sebelum keberangkatan, dilanjutkan setiap hari selama berada di daerah endemis, dan diteruskan hingga 4 minggu setelah meninggalkan daerah tersebut untuk mengeradikasi parasit yang keluar dari hati. Efek samping yang perlu diedukasikan mencakup fotosensitivitas, esofagitis (minum dengan banyak air dan tidak langsung berbaring), serta kontraindikasi pada ibu hamil dan anak <8 tahun.",
-      "eliminasi": "Opsi A: Salah; atovaquone tidak diberikan tunggal melainkan harus dikombinasikan dengan proguanil, dan jadwalnya 1–2 hari sebelum hingga 1 minggu sesudah. Opsi B: Salah; clindamycin bukan obat untuk kemoproﬁlaksis malaria. Halaman 139 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah; chloroquine tidak efektif karena daerah tujuan bersifat endemis P. falciparum yang resisten klorokuin. Opsi D: Salah; proguanil tidak efektif sebagai monoterapi untuk P. falciparum resisten klorokuin. Opsi E: Benar; doxycycline diminum harian mulai 1–2 hari sebelum berangkat hingga 4 minggu sesudah pulang dari daerah endemis resisten klorokuin.",
+      "eliminasi": "Opsi A: Salah; atovaquone tidak diberikan tunggal melainkan harus dikombinasikan dengan proguanil, dan jadwalnya 1–2 hari sebelum hingga 1 minggu sesudah. Opsi B: Salah; clindamycin bukan obat untuk kemoproﬁlaksis malaria. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah; chloroquine tidak efektif karena daerah tujuan bersifat endemis P. falciparum yang resisten klorokuin. Opsi D: Salah; proguanil tidak efektif sebagai monoterapi untuk P. falciparum resisten klorokuin. Opsi E: Benar; doxycycline diminum harian mulai 1–2 hari sebelum berangkat hingga 4 minggu sesudah pulang dari daerah endemis resisten klorokuin.",
       "rujukan": "Modul Kuliah Antiparasitic/Antimalarial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs)."
     },
     "id": "Q3530"
@@ -85271,7 +85271,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Doxycycline dengan regimen dosis per hari",
       "mekanisme": "Pemilihan kemoproﬁlaksis malaria menuntut kesesuaian jenis obat sekaligus frekuensi regimen dosisnya. Doxycycline memiliki waktu paruh sekitar 18–22 jam sehingga diberikan dengan regimen dosis harian (100 mg satu kali sehari) mulai 1–2 hari sebelum berangkat hingga 4 minggu pascapulang. Sebaliknya, meﬂoquine dan chloroquine memiliki waktu paruh sangat panjang sehingga diberikan seminggu sekali (bukan per hari), atovaquone tidak digunakan tunggal tanpa proguanil, dan derivat artemisinin tidak digunakan untuk kemoproﬁlaksis karena waktu paruhnya sangat singkat dan berisiko memicu resistensi.",
-      "eliminasi": "Opsi A: Salah; artemisinin tidak digunakan untuk kemoproﬁlaksis malaria karena waktu paruh sangat pendek. Opsi B: Salah; meﬂoquine sebagai proﬁlaksis diberikan dengan regimen mingguan (1 kali seminggu), bukan harian. Opsi C: Benar; doxycycline merupakan kemoproﬁlaksis malaria yang diberikan dengan regimen dosis harian (1x100 mg/hari). Opsi D: Salah; atovaquone tidak boleh diberikan sebagai monoterapi melainkan harus kombinasi tetap atovaquone-proguanil. Opsi E: Salah; chloroquine sebagai proﬁlaksis (di daerah sensitif) diberikan seminggu sekali, bukan per hari. Halaman 140 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah; artemisinin tidak digunakan untuk kemoproﬁlaksis malaria karena waktu paruh sangat pendek. Opsi B: Salah; meﬂoquine sebagai proﬁlaksis diberikan dengan regimen mingguan (1 kali seminggu), bukan harian. Opsi C: Benar; doxycycline merupakan kemoproﬁlaksis malaria yang diberikan dengan regimen dosis harian (1x100 mg/hari). Opsi D: Salah; atovaquone tidak boleh diberikan sebagai monoterapi melainkan harus kombinasi tetap atovaquone-proguanil. Opsi E: Salah; chloroquine sebagai proﬁlaksis (di daerah sensitif) diberikan seminggu sekali, bukan per hari. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Antiparasitic/Antimalarial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs)."
     },
     "id": "Q3531"
@@ -85300,7 +85300,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Meﬂoquine",
       "mekanisme": "Proﬁlaksis malaria tahap darah (blood-stage/suppressive prophylaxis) menggunakan obat skizontosida darah yang membunuh parasit aseksual saat keluar dari hati ke eritrosit, sehingga harus diminum hingga 4 minggu setelah meninggalkan daerah endemis. Meﬂoquine (bersama doxycycline dan chloroquine) merupakan obat utama untuk proﬁlaksis tahap darah dengan pemberian dosis mingguan (250 mg/minggu) yang efektif terhadap sebagian besar strain P. falciparum resisten klorokuin. Sebaliknya, primaquine dan tafenoquine bekerja terutama pada stadium hati (causal prophylaxis/anti-relaps), sedangkan artesunate dan piperaquine digunakan untuk terapi kuratif.",
       "eliminasi": "Opsi A: Salah; primaquine bekerja terutama sebagai skizontosida jaringan/hati (causal prophylaxis dan radikal anti-hipnozoit) serta gametosidal. Opsi B: Benar; meﬂoquine adalah skizontosida darah kerja panjang yang digunakan sebagai blood-stage prophylaxis malaria. Opsi C: Salah; piperaquine digunakan sebagai obat pasangan dalam ACT (DHP) untuk terapi kuratif malaria, bukan proﬁlaksis rutin. Opsi D: Salah; tafenoquine bekerja pada stadium hati (causal prophylaxis dan pencegahan relaps P. vivax). Opsi E: Salah; artesunate memiliki waktu paruh sangat singkat sehingga digunakan untuk terapi malaria akut/berat, bukan proﬁlaksis.",
-      "rujukan": "Modul Kuliah Antiparasitic/Antimalarial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs). Halaman 141 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Antiparasitic/Antimalarial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3532"
   },
@@ -85327,7 +85327,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Dihydroartemisinin-piperaquine dan Primaquine",
       "mekanisme": "Terapi lini pertama untuk malaria Plasmodium falciparum tanpa komplikasi di Indonesia dan pedoman WHO adalah Artemisinin-based Combination Therapy (ACT), dengan regimen utama berupa Dihydroartemisinin-Piperaquine (DHP) selama 3 hari ditambah Primaquine dosis tunggal (0,25 mg/kgBB pada hari pertama). Derivat artemisinin dengan cepat menurunkan biomassa parasit aseksual dalam darah, piperaquine yang berwaktu paruh panjang mengeradikasi sisa parasit, sedangkan primaquine membunuh gametosit P. falciparum untuk memutus rantai penularan. Quinine + doxycycline hanya menjadi terapi lini kedua apabila ACT gagal atau tidak tersedia.",
       "eliminasi": "Opsi A: Benar; Dihydroartemisinin-piperaquine (ACT) ditambah Primaquine dosis tunggal adalah regimen lini pertama standar untuk malaria P. falciparum tanpa komplikasi. Opsi B: Salah; quinine + doxycycline (ditambah primaquine) merupakan regimen lini kedua, bukan lini pertama. Opsi C: Salah; artemisinin tidak dikombinasikan dengan quinine-doxycycline pada tata laksana standar. Opsi D: Salah; kombinasi artesunate-SP dengan clindamycin bukan regimen lini pertama standar di Indonesia. Opsi E: Salah; meskipun artemether-lumefantrine termasuk golongan ACT, opsi ini tidak menyertakan primaquine sebagai gametosidal untuk memutus penularan P. falciparum.",
-      "rujukan": "Modul Kuliah Antiparasitic/Antimalarial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs). Halaman 142 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Antiparasitic/Antimalarial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3533"
   },
@@ -85368,7 +85368,7 @@ window.QUESTION_BANK = [
     "subtopic": null,
     "question": "Nava (20 tahun) terkena malaria P. vivax. Penanganan yang tepat adalah:",
     "options": [
-      "A. Quinin + Doxycycline + Primaquin Halaman 143 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "A. Quinin + Doxycycline + Primaquin Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "B. Artesunat + Lefu + Primaquin",
       "C. Chloroquin + Primaquin",
       "D. Artemether + Lumefantrine",
@@ -85399,7 +85399,7 @@ window.QUESTION_BANK = [
       "B. Artemether + Lumefantrine",
       "C. Quinine + Doxycycline",
       "D. Dihydroartemisinin + Primaquine",
-      "E. Chloroquine + Primaquine Halaman 144 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Chloroquine + Primaquine Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 0,
     "media": null,
@@ -85431,7 +85431,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Primaquine",
-      "mekanisme": "Primaquine (golongan 8-aminokuinolin) merupakan obat antimalaria utama yang bekerja sebagai skizontosida jaringan (tissue schizonticide) untuk membunuh stadium hipnozoit dorman Halaman 145 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Plasmodium vivax dan Plasmodium ovale di hepatosit. Eradikasi hipnozoit (penyembuhan radikal/radical cure) ini sangat krusial untuk mencegah kekambuhan (relaps) malaria. Sebelum memberikan primaquine dosis penuh 14 hari, perlu diwaspadai status enzim G6PD pasien karena primaquine dapat memicu stres oksidatif dan anemia hemolitik berat pada deﬁsiensi G6PD.",
+      "mekanisme": "Primaquine (golongan 8-aminokuinolin) merupakan obat antimalaria utama yang bekerja sebagai skizontosida jaringan (tissue schizonticide) untuk membunuh stadium hipnozoit dorman Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Plasmodium vivax dan Plasmodium ovale di hepatosit. Eradikasi hipnozoit (penyembuhan radikal/radical cure) ini sangat krusial untuk mencegah kekambuhan (relaps) malaria. Sebelum memberikan primaquine dosis penuh 14 hari, perlu diwaspadai status enzim G6PD pasien karena primaquine dapat memicu stres oksidatif dan anemia hemolitik berat pada deﬁsiensi G6PD.",
       "eliminasi": "Opsi A: Benar; primaquine (bersama tafenoquine) adalah satu-satunya obat yang efektif membunuh hipnozoit P. vivax dan P. ovale di hati. Opsi B: Salah; quinine hanya bekerja sebagai skizontosida darah dan tidak membunuh hipnozoit. Opsi C: Salah; artemisinin bekerja cepat sebagai skizontosida darah, tidak mengeradikasi hipnozoit di hati. Opsi D: Salah; doxycycline adalah skizontosida darah kerja lambat dan tidak membunuh hipnozoit. Opsi E: Salah; chloroquine hanya bekerja sebagai skizontosida darah dan tidak memiliki aktivitas terhadap hipnozoit.",
       "rujukan": "Modul Kuliah Antiparasitic/Antimalarial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs)."
     },
@@ -85459,7 +85459,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Primaquine",
       "mekanisme": "Primaquine memiliki aktivitas gametosidal yang sangat poten terhadap keempat spesies Plasmodium manusia, terutama terhadap gametosit matur Plasmodium falciparum yang tidak terbunuh oleh sebagian besar skizontosida darah. Pemberian primaquine dosis tunggal (0,25 mg/kgBB) bersama ACT bertujuan memutus rantai transmisi malaria dari pasien ke nyamuk Anopheles. Mekanisme kerjanya melibatkan pembentukan intermediet reaktif oksigen yang merusak mitokondria dan sistem transpor elektron parasit.",
-      "eliminasi": "Opsi A: Salah; chloroquine hanya membunuh gametosit P. vivax, P. ovale, dan P. malariae, tidak aktif terhadap gametosit P. falciparum. Halaman 146 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Benar; primaquine adalah obat gametosidal paling poten untuk mengeradikasi gametosit P. falciparum dan memutus penularan. Opsi C: Salah; proguanil bekerja menghambat DHFR (terutama stadium hati dan darah), bukan gametosidal P. falciparum. Opsi D: Salah; quinine hanya bekerja sebagai skizontosida darah dan tidak membunuh gametosit P. falciparum. Opsi E: Salah; doxycycline adalah skizontosida darah kerja lambat dan tidak bersifat gametosidal.",
+      "eliminasi": "Opsi A: Salah; chloroquine hanya membunuh gametosit P. vivax, P. ovale, dan P. malariae, tidak aktif terhadap gametosit P. falciparum. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Benar; primaquine adalah obat gametosidal paling poten untuk mengeradikasi gametosit P. falciparum dan memutus penularan. Opsi C: Salah; proguanil bekerja menghambat DHFR (terutama stadium hati dan darah), bukan gametosidal P. falciparum. Opsi D: Salah; quinine hanya bekerja sebagai skizontosida darah dan tidak membunuh gametosit P. falciparum. Opsi E: Salah; doxycycline adalah skizontosida darah kerja lambat dan tidak bersifat gametosidal.",
       "rujukan": "Modul Kuliah Antiparasitic/Antimalarial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs)."
     },
     "id": "Q3538"
@@ -85485,7 +85485,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "G-6-PD",
       "mekanisme": "Deﬁsiensi enzim glucose-6-phosphate dehydrogenase (G6PD) merupakan kelainan polimorﬁsme genetik terkait kromosom X yang paling sering menyebabkan anemia hemolitik akut imbas obat antimalaria (terutama primaquine, namun dapat pula dicetuskan oleh chloroquine, dapsone, dan sulfonamida). Enzim G6PD berperan menghasilkan NADPH yang menjaga kadar glutation tereduksi (GSH) di dalam eritrosit guna melindungi hemoglobin dan membran sel dari stres oksidatif. Ketika terpapar obat oksidan, eritrosit pasien deﬁsiensi G6PD mengalami lisis intravaskular yang bermanifestasi sebagai anemia hemolitik, ikterus (sklera/kulit kuning), kelelahan, dan demam.",
-      "eliminasi": "Opsi A: Salah; deﬁsiensi UDP-glucuronosyltransferase (misalnya sindrom Gilbert/Crigler-Najjar) menyebabkan hiperbilirubinemia indirek non-hemolitik dan toksisitas irinotecan/kloramfenikol. Opsi B: Salah; deﬁsiensi NADH-methemoglobin reductase menyebabkan methemoglobinemia (sianosis), bukan anemia hemolitik klasik akibat antimalaria. Opsi C: Salah; polimorﬁsme pseudocholinesterase menyebabkan apneu berkepanjangan setelah pemberian suksinilkolin. Halaman 147 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah; polimorﬁsme N-acetyltransferase (asetilator lambat) meningkatkan risiko neuropati/lupus akibat isoniazid, hidralazin, dan prokainamid. Opsi E: Benar; deﬁsiensi/polimorﬁsme genetik enzim G-6-PD menyebabkan eritrosit rentan terhadap stres oksidatif obat antimalaria sehingga timbul anemia hemolitik akut.",
+      "eliminasi": "Opsi A: Salah; deﬁsiensi UDP-glucuronosyltransferase (misalnya sindrom Gilbert/Crigler-Najjar) menyebabkan hiperbilirubinemia indirek non-hemolitik dan toksisitas irinotecan/kloramfenikol. Opsi B: Salah; deﬁsiensi NADH-methemoglobin reductase menyebabkan methemoglobinemia (sianosis), bukan anemia hemolitik klasik akibat antimalaria. Opsi C: Salah; polimorﬁsme pseudocholinesterase menyebabkan apneu berkepanjangan setelah pemberian suksinilkolin. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah; polimorﬁsme N-acetyltransferase (asetilator lambat) meningkatkan risiko neuropati/lupus akibat isoniazid, hidralazin, dan prokainamid. Opsi E: Benar; deﬁsiensi/polimorﬁsme genetik enzim G-6-PD menyebabkan eritrosit rentan terhadap stres oksidatif obat antimalaria sehingga timbul anemia hemolitik akut.",
       "rujukan": "Modul Kuliah Antiparasitic/Antimalarial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs)."
     },
     "id": "Q3539"
@@ -85513,7 +85513,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Proguanil",
       "mekanisme": "Proguanil merupakan prodrug golongan biguanid yang dimetabolisme di hepar menjadi metabolit aktif cycloguanil. Cycloguanil bekerja secara selektif menghambat enzim dihydrofolate reductase (DHFR) parasit Plasmodium sehingga mengganggu sintesis asam folat dan replikasi DNA parasit. Selain bekerja pada stadium darah, proguanil (terutama dalam kombinasi dengan atovaquone) memiliki aktivitas skizontosida jaringan primer (proﬁlaksis kausal) yang mampu mengeradikasi stadium skizon hati P. falciparum sebelum masuk ke peredaran darah.",
       "eliminasi": "Opsi A: Salah; quinin bekerja menghambat detoksiﬁkasi heme di vakuola makanan parasit (stadium darah), bukan penghambat sintesis folat maupun stadium hati. Opsi B: Benar; proguanil (melalui cycloguanil) menghambat enzim DHFR (sintesis asam folat) dan aktif mengeradikasi stadium hati (proﬁlaksis kausal). Opsi C: Salah; chloroquine menghambat polimerisasi heme menjadi hemozoin pada stadium darah, tidak bekerja pada sintesis folat maupun stadium hati. Opsi D: Salah; dihidroartemisinin menghasilkan radikal bebas yang merusak protein/membran parasit stadium darah, bukan antifolat stadium hati. Opsi E: Salah; permetrin adalah obat antiskabies dan pedikulisida topikal, bukan obat antimalaria.",
-      "rujukan": "Modul Kuliah Antiparasitic/Antimalarial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs). Halaman 148 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Antiparasitic/Antimalarial Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3540"
   },
@@ -85553,7 +85553,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Antimikobakterium / Antifungal / Antiparasit",
     "subtopic": null,
-    "question": "Obat yang sangat dilarang diberikan pada ibu hamil yang mengalami malaria berat adalah: Halaman 149 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Obat yang sangat dilarang diberikan pada ibu hamil yang mengalami malaria berat adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Primaquine",
       "B. Artesunate intravena",
@@ -85583,7 +85583,7 @@ window.QUESTION_BANK = [
     "options": [
       "A. (1), (2), (3)",
       "B. (1), (3)",
-      "C. (2), (4) Halaman 150 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "C. (2), (4) Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "D. (4) saja",
       "E. (1), (2), (3), (4)"
     ],
@@ -85618,7 +85618,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Ivermectin",
-      "mekanisme": "Ivermectin merupakan obat pilihan utama (drug of choice) untuk onchocerciasis (Onchocerca volvulus) sekaligus strongyloidiasis. Obat ini bekerja mengaktivasi kanal klorida bergerbang glutamat (glutamate-gated Cl- channels) pada sel saraf dan otot invertebrata sehingga terjadi hiperpolarisasi membran dan paralisis tonik mikroﬁlaria. Berbeda dengan DEC, ivermectin Halaman 151 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) membunuh mikroﬁlaria secara lebih bertahap tanpa menimbulkan reaksi Mazzotti berat maupun kerusakan okular, dan diberikan dosis tunggal oral 150 mcg/kgBB diulang setiap 6–12 bulan.",
+      "mekanisme": "Ivermectin merupakan obat pilihan utama (drug of choice) untuk onchocerciasis (Onchocerca volvulus) sekaligus strongyloidiasis. Obat ini bekerja mengaktivasi kanal klorida bergerbang glutamat (glutamate-gated Cl- channels) pada sel saraf dan otot invertebrata sehingga terjadi hiperpolarisasi membran dan paralisis tonik mikroﬁlaria. Berbeda dengan DEC, ivermectin Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) membunuh mikroﬁlaria secara lebih bertahap tanpa menimbulkan reaksi Mazzotti berat maupun kerusakan okular, dan diberikan dosis tunggal oral 150 mcg/kgBB diulang setiap 6–12 bulan.",
       "eliminasi": "Opsi A: Benar; ivermectin adalah obat pilihan utama yang efektif dan aman untuk mengeradikasi mikroﬁlaria Onchocerca volvulus. Opsi B: Salah; DEC dikontraindikasikan pada onchocerciasis karena memicu reaksi Mazzotti hebat dan kebutaan. Opsi C: Salah; praziquantel adalah obat pilihan untuk trematoda (Schistosoma) dan cestoda (Taenia), tidak efektif untuk nematoda ﬁlaria. Opsi D: Salah; pyrantel pamoate hanya bekerja lokal di lumen usus terhadap nematoda intestinal (Ascaris, Enterobius, cacing tambang). Opsi E: Salah; niclosamide hanya aktif terhadap cacing pita (cestoda) di saluran cerna.",
       "rujukan": "Modul Kuliah Anthelmintic/Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 53 (Clinical Pharmacology of the Anthelmintic Drugs)."
     },
@@ -85644,7 +85644,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "(2), (4)",
-      "mekanisme": "Praziquantel merupakan obat pilihan utama (drug of choice) untuk semua spesies Schistosoma (S. mansoni, S. japonicum, S. haematobium) yang bekerja meningkatkan permeabilitas membran sel cacing terhadap ion kalsium sehingga menimbulkan kontraksi spastik dan vakuolisasi tegumen parasit. Selain praziquantel, oxamniquine merupakan obat alternatif yang spesiﬁk efektif untuk schistosomiasis akibat Schistosoma mansoni (terutama bila resisten Halaman 152 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) praziquantel). Sementara itu, bithionol adalah obat lama untuk fascioliasis/paragonimiasis, dan nitazoxanide adalah antiprotozoa untuk Cryptosporidium serta Giardia.",
+      "mekanisme": "Praziquantel merupakan obat pilihan utama (drug of choice) untuk semua spesies Schistosoma (S. mansoni, S. japonicum, S. haematobium) yang bekerja meningkatkan permeabilitas membran sel cacing terhadap ion kalsium sehingga menimbulkan kontraksi spastik dan vakuolisasi tegumen parasit. Selain praziquantel, oxamniquine merupakan obat alternatif yang spesiﬁk efektif untuk schistosomiasis akibat Schistosoma mansoni (terutama bila resisten Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) praziquantel). Sementara itu, bithionol adalah obat lama untuk fascioliasis/paragonimiasis, dan nitazoxanide adalah antiprotozoa untuk Cryptosporidium serta Giardia.",
       "eliminasi": "Opsi A: Salah; bithionol (1) dan nitazoxanide (3) bukan terapi untuk schistosomiasis. Opsi B: Salah; baik bithionol maupun nitazoxanide tidak digunakan untuk schistosomiasis. Opsi C: Benar; praziquantel (4) adalah obat pilihan utama semua spesies Schistosoma, dan oxamniquine (2) adalah alternatif spesiﬁk untuk S. mansoni. Opsi D: Salah; oxamniquine (2) juga merupakan antischistosomal yang valid sehingga jawabannya (2) dan (4). Opsi E: Salah; bithionol (1) dan nitazoxanide (3) tidak efektif untuk schistosomiasis.",
       "rujukan": "Modul Kuliah Anthelmintic/Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 53 (Clinical Pharmacology of the Anthelmintic Drugs)."
     },
@@ -85672,7 +85672,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Pyrantel Pamoate",
       "mekanisme": "Enterobiasis (infeksi cacing kremi Enterobius vermicularis) memiliki obat pilihan lini pertama berupa mebendazole, albendazole, atau pyrantel pamoate. Pyrantel pamoate (dosis tunggal 11 mg/kgBB, diulang 2 minggu kemudian) bekerja sebagai agonis kolinergik nikotinik yang menyebabkan blokade neuromuskular depolarisasi sehingga cacing mengalami paralisis spastik dan dikeluarkan melalui peristaltik usus. Meskipun piperazine juga memiliki aktivitas terhadap E. vermicularis, efektivitasnya lebih rendah dan memerlukan pemberian selama 7 hari sehingga pyrantel pamoate jauh lebih dipilih sebagai lini pertama.",
-      "eliminasi": "Opsi A: Salah; ivermectin adalah obat pilihan untuk strongyloidiasis dan onchocerciasis, bukan lini pertama enterobiasis. Opsi B: Salah; moxidectin digunakan untuk onchocerciasis, bukan untuk enterobiasis. Opsi C: Benar; pyrantel pamoate adalah obat lini pertama yang efektif dan praktis (dosis tunggal, diulang 2 minggu) untuk enterobiasis. Halaman 153 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah; piperazine hanya merupakan alternatif lini kedua yang kini jarang dipakai karena butuh terapi 7 hari dan berisiko neurotoksisitas. Opsi E: Salah; thiabendazole sangat toksik (efek samping GI dan SSP berat) dan sudah tidak direkomendasikan untuk enterobiasis.",
+      "eliminasi": "Opsi A: Salah; ivermectin adalah obat pilihan untuk strongyloidiasis dan onchocerciasis, bukan lini pertama enterobiasis. Opsi B: Salah; moxidectin digunakan untuk onchocerciasis, bukan untuk enterobiasis. Opsi C: Benar; pyrantel pamoate adalah obat lini pertama yang efektif dan praktis (dosis tunggal, diulang 2 minggu) untuk enterobiasis. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah; piperazine hanya merupakan alternatif lini kedua yang kini jarang dipakai karena butuh terapi 7 hari dan berisiko neurotoksisitas. Opsi E: Salah; thiabendazole sangat toksik (efek samping GI dan SSP berat) dan sudah tidak direkomendasikan untuk enterobiasis.",
       "rujukan": "Modul Kuliah Anthelmintic/Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 53 (Clinical Pharmacology of the Anthelmintic Drugs)."
     },
     "id": "Q3546"
@@ -85699,7 +85699,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Piperazine",
       "mekanisme": "Dari kelima pilihan antelmintik yang tersedia, piperazine merupakan satu-satunya obat yang memiliki indikasi terapi terhadap infeksi nematoda usus Enterobius vermicularis (dan Ascaris lumbricoides). Piperazine bekerja sebagai agonis reseptor GABA pada sambungan neuromuskular cacing sehingga menyebabkan hiperpolarisasi dan paralisis ﬂaksid, membuat cacing terlepas dari mukosa usus dan terdorong keluar oleh peristaltik. Obat ini diberikan sebagai alternatif apabila obat lini pertama (albendazole, mebendazole, atau pyrantel pamoate) tidak tersedia.",
       "eliminasi": "Opsi A: Benar; piperazine bekerja memblok asetilkolin/agonis GABA menyebabkan paralisis ﬂaksid dan efektif sebagai alternatif terapi enterobiasis. Opsi B: Salah; ivermectin terutama untuk strongyloidiasis dan onchocerciasis, tidak digunakan sebagai terapi standar enterobiasis. Opsi C: Salah; praziquantel hanya aktif terhadap trematoda dan cestoda, tidak efektif terhadap nematoda seperti E. vermicularis. Opsi D: Salah; niclosamide hanya aktif terhadap cestoda (cacing pita). Opsi E: Salah; diethylcarbamazine (DEC) hanya digunakan untuk ﬁlariasis limfatik dan loiasis.",
-      "rujukan": "Modul Kuliah Anthelmintic/Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 53 (Clinical Pharmacology of the Anthelmintic Drugs). Halaman 154 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Anthelmintic/Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 53 (Clinical Pharmacology of the Anthelmintic Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3547"
   },
@@ -85738,7 +85738,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Antimikobakterium / Antifungal / Antiparasit",
     "subtopic": null,
-    "question": "Zizi (4 tahun) diantar ibunya ke puskesmas dan didiagnosis infeksi cacing et causa Enterobius vermicularis. Dokter memberikan obat antihelmintik yang tidak bersifat ovisidal dan bekerja Halaman 155 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) dengan menghambat depolarisasi neuromuskular sehingga cacing mengalami paralisis spastik. Obat tersebut adalah:",
+    "question": "Zizi (4 tahun) diantar ibunya ke puskesmas dan didiagnosis infeksi cacing et causa Enterobius vermicularis. Dokter memberikan obat antihelmintik yang tidak bersifat ovisidal dan bekerja Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) dengan menghambat depolarisasi neuromuskular sehingga cacing mengalami paralisis spastik. Obat tersebut adalah:",
     "options": [
       "A. Dietilkarbamazin",
       "B. Albendazole",
@@ -85764,7 +85764,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Antimikobakterium / Antifungal / Antiparasit",
     "subtopic": null,
-    "question": "Obat yang dapat digunakan untuk terapi taeniasis adalah: (1) Niclosamide (2) Albendazole (3) Praziquantel (4) Mebendazole Halaman 156 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Obat yang dapat digunakan untuk terapi taeniasis adalah: (1) Niclosamide (2) Albendazole (3) Praziquantel (4) Mebendazole Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. (1), (2), (3)",
       "B. (1), (3)",
@@ -85802,7 +85802,7 @@ window.QUESTION_BANK = [
     "answer": 0,
     "media": null,
     "discussion": {
-      "jawabanTepat": "Praziquantel Halaman 157 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "Praziquantel Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Praziquantel adalah obat pilihan utama (drug of choice) untuk sebagian besar infeksi cestoda (termasuk Taenia saginata, Taenia solium, Diphyllobothrium latum, dan Hymenolepis nana) serta trematoda (Schistosoma spp.). Pada taeniasis intestinal, dosis tunggal oral praziquantel 5–10 mg/kgBB memberikan angka kesembuhan mendekati 95–100% melalui peningkatan inﬂuks ion kalsium yang memicu paralisis spastik dan disintegrasi tegumen cacing. Pada T. solium, penggunaan praziquantel perlu kehati-hatian bila dicurigai neurosistiserkosis bersamaan.",
       "eliminasi": "Opsi A: Benar; praziquantel merupakan drug of choice untuk taeniasis karena efektivitas sangat tinggi pada dosis tunggal. Opsi B: Salah; pyrantel pamoate hanya efektif untuk nematoda usus (Ascaris, Enterobius, cacing tambang), tidak aktif terhadap cestoda. Opsi C: Salah; mebendazole merupakan antelmintik benzimidazole untuk nematoda intestinal, tidak efektif terhadap Taenia. Opsi D: Salah; DEC khusus untuk infeksi ﬁlariasis. Opsi E: Salah; ivermectin digunakan untuk strongyloidiasis, onchocerciasis, dan skabies, tidak aktif terhadap cestoda.",
       "rujukan": "Modul Kuliah Anthelmintic/Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 53 (Clinical Pharmacology of the Anthelmintic Drugs)."
@@ -85831,7 +85831,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Pyrantel pamoate",
       "mekanisme": "Pengobatan taeniasis (infeksi Taenia spp.) menggunakan praziquantel dan niclosamide sebagai pilihan utama, serta dapat menggunakan nitazoxanide (terutama pada kasus resisten) atau albendazole (pada infeksi multipel/sistiserkosis). Pyrantel pamoate memiliki spektrum sempit yang terbatas pada nematoda saluran cerna (Ascaris lumbricoides, Enterobius vermicularis, dan cacing tambang) dan sama sekali tidak memiliki aktivitas terhadap cacing pita (cestoda) seperti Taenia spp.",
-      "eliminasi": "Opsi A: Salah; praziquantel adalah drug of choice untuk taeniasis. Halaman 158 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Salah; niclosamide adalah obat alternatif utama untuk taeniasis intestinal. Opsi C: Salah; albendazole digunakan untuk komplikasi larva Taenia solium (neurosistiserkosis) dan memiliki aktivitas terbatas pada taeniasis dosis 3 hari. Opsi D: Benar; pyrantel pamoate tidak aktif terhadap cestoda dan sama sekali tidak digunakan dalam pengobatan taeniasis. Opsi E: Salah; nitazoxanide dilaporkan efektif sebagai alternatif pada kasus taeniasis yang resisten praziquantel/niclosamide.",
+      "eliminasi": "Opsi A: Salah; praziquantel adalah drug of choice untuk taeniasis. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Salah; niclosamide adalah obat alternatif utama untuk taeniasis intestinal. Opsi C: Salah; albendazole digunakan untuk komplikasi larva Taenia solium (neurosistiserkosis) dan memiliki aktivitas terbatas pada taeniasis dosis 3 hari. Opsi D: Benar; pyrantel pamoate tidak aktif terhadap cestoda dan sama sekali tidak digunakan dalam pengobatan taeniasis. Opsi E: Salah; nitazoxanide dilaporkan efektif sebagai alternatif pada kasus taeniasis yang resisten praziquantel/niclosamide.",
       "rujukan": "Modul Kuliah Anthelmintic/Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 53 (Clinical Pharmacology of the Anthelmintic Drugs)."
     },
     "id": "Q3552"
@@ -85857,7 +85857,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "(1), (3)",
       "mekanisme": "Albendazole adalah antelmintik golongan benzimidazole berspektrum luas yang bekerja menghambat polimerisasi mikrotubulus cacing sehingga menghentikan ambilan glukosa dan membunuh cacing (efektif pada nematoda usus, sistiserkosis, penyakit hidatid, dan cutaneous larva migrans). Pemberian albendazole bersama makanan berlemak meningkatkan absorpsi oral dan kadar metabolit aktifnya (albendazole sulfoxide) hingga 5 kali lipat, yang sangat berguna pada infeksi jaringan. Albendazole hanya diberikan secara oral (tidak diabsorpsi lewat kulit) dan bukan obat pilihan pertama tunggal untuk ﬁlariasis (DOC ﬁlariasis adalah DEC; albendazole hanya sebagai kombinasi dalam POMP).",
-      "eliminasi": "Opsi A: Salah; pernyataan (2) keliru karena albendazole tidak digunakan atau diabsorpsi melalui kulit. Opsi B: Benar; pernyataan (1) absorpsi meningkat bersama makanan berlemak dan (3) berspektrum luas keduanya tepat untuk albendazole. Opsi C: Salah; pernyataan (2) dan (4) keduanya tidak benar. Halaman 159 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah; obat pilihan pertama untuk ﬁlariasis adalah diethylcarbamazine (DEC), bukan albendazole. Opsi E: Salah; pernyataan (2) dan (4) salah.",
+      "eliminasi": "Opsi A: Salah; pernyataan (2) keliru karena albendazole tidak digunakan atau diabsorpsi melalui kulit. Opsi B: Benar; pernyataan (1) absorpsi meningkat bersama makanan berlemak dan (3) berspektrum luas keduanya tepat untuk albendazole. Opsi C: Salah; pernyataan (2) dan (4) keduanya tidak benar. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah; obat pilihan pertama untuk ﬁlariasis adalah diethylcarbamazine (DEC), bukan albendazole. Opsi E: Salah; pernyataan (2) dan (4) salah.",
       "rujukan": "Modul Kuliah Anthelmintic/Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 53 (Clinical Pharmacology of the Anthelmintic Drugs)."
     },
     "id": "Q3553"
@@ -85884,7 +85884,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Lindane",
       "mekanisme": "Lindane (gamma-benzene hexachloride 1%) merupakan skabisida topikal lini kedua yang bersifat lipoﬁlik dan dapat terserap secara sistemik melalui kulit (~10%). Absorpsi perkutannya meningkat drastis apabila diaplikasikan pada kulit yang hangat, basah (segera setelah mandi air hangat), atau mengalami ekskoriasi, sehingga berisiko tinggi menimbulkan neurotoksisitas SSP berupa pusing, tremor, hingga kejang. Oleh sebab itu, lindane dikontraindikasikan pada bayi, anak kecil, ibu hamil/menyusui, dan pasien dengan riwayat kejang atau kulit luka luas.",
       "eliminasi": "Opsi A: Salah; permethrin 5% memiliki absorpsi sistemik sangat minimal (<2%), dimetabolisme cepat menjadi metabolit inaktif, dan sangat aman (lini pertama). Opsi B: Salah; ivermectin untuk skabies diberikan secara oral, bukan topikal yang meningkat absorpsinya pada kulit basah. Opsi C: Benar; absorpsi perkutan lindane meningkat pada kulit hangat/basah dan berisiko tinggi memicu efek samping neurotoksik (kejang). Opsi D: Salah; sulfur presipitat 5–10% tidak menimbulkan neurotoksisitas sistemik dan justru paling aman untuk bayi <2 bulan serta ibu hamil. Opsi E: Salah; crotamiton 10% dapat menyebabkan iritasi kulit ringan tetapi tidak menimbulkan neurotoksisitas berat seperti lindane.",
-      "rujukan": "Modul Kuliah Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 53 (Clinical Pharmacology of the Anthelmintic Drugs). Halaman 160 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 53 (Clinical Pharmacology of the Anthelmintic Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3554"
   },
@@ -85923,7 +85923,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Antimikobakterium / Antifungal / Antiparasit",
     "subtopic": null,
-    "question": "Dosis atau sediaan yang tepat untuk terapi skabies adalah: Halaman 161 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Dosis atau sediaan yang tepat untuk terapi skabies adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Sulfur 5%",
       "B. Crotamiton 10%",
@@ -85955,7 +85955,7 @@ window.QUESTION_BANK = [
       "A. Crotamiton 10%",
       "B. Ivermectin 200 mikrogram/kgBB",
       "C. Permethrin 5%",
-      "D. Sulfur 5% Halaman 162 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "D. Sulfur 5% Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "E. Lindane 5%"
     ],
     "answer": 4,
@@ -85988,7 +85988,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Alkohol",
-      "mekanisme": "Konsumsi alkohol (etanol) bersamaan dengan terapi metronidazole dapat mencetuskan reaksi mirip disulﬁram (disulﬁram-like reaction) yang bermanifestasi sebagai mual, muntah hebat, kram perut, kemerahan wajah (ﬂushing), dan nyeri kepala berdenyut. Mekanisme klasik yang diajarkan adalah penghambatan enzim aldehida dehidrogenase oleh metronidazole sehingga Halaman 163 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) terjadi akumulasi asetaldehida yang toksik di dalam darah. Oleh karena itu, pasien wajib diedukasi untuk menghindari minuman beralkohol selama terapi metronidazole hingga minimal 48–72 jam setelah dosis terakhir.",
+      "mekanisme": "Konsumsi alkohol (etanol) bersamaan dengan terapi metronidazole dapat mencetuskan reaksi mirip disulﬁram (disulﬁram-like reaction) yang bermanifestasi sebagai mual, muntah hebat, kram perut, kemerahan wajah (ﬂushing), dan nyeri kepala berdenyut. Mekanisme klasik yang diajarkan adalah penghambatan enzim aldehida dehidrogenase oleh metronidazole sehingga Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) terjadi akumulasi asetaldehida yang toksik di dalam darah. Oleh karena itu, pasien wajib diedukasi untuk menghindari minuman beralkohol selama terapi metronidazole hingga minimal 48–72 jam setelah dosis terakhir.",
       "eliminasi": "Opsi A: Salah; erythromycin tidak menyebabkan reaksi mirip disulﬁram dengan metronidazole. Opsi B: Salah; interaksi metronidazole dengan warfarin menghambat metabolisme warfarin sehingga meningkatkan risiko perdarahan (pemanjangan PT/INR), bukan mual muntah kram akut. Opsi C: Benar; alkohol berinteraksi dengan metronidazole menimbulkan disulﬁram-like reaction (mual, muntah, kram perut, nyeri kepala, ﬂushing). Opsi D: Salah; cimetidine menghambat metabolisme hepatik metronidazole sehingga menurunkan klirensnya, bukan memicu reaksi disulﬁram. Opsi E: Salah; rifampin menginduksi enzim hepar sehingga mempercepat eliminasi dan menurunkan kadar plasma metronidazole.",
       "rujukan": "Modul Kuliah Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs)."
     },
@@ -86015,7 +86015,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Leptospirosis",
       "mekanisme": "Metronidazole adalah agen nitroimidazole yang sangat aktif terhadap protozoa anaerob (Entamoeba histolytica/amoebiasis, Giardia lamblia/giardiasis, Trichomonas vaginalis/trichomoniasis) serta bakteri anaerob obligat dan mikroaeroﬁlik tertentu (termasuk Clostridium diﬃcile, Bacteroides fragilis, dan Helicobacter pylori dalam regimen eradikasi ulkus peptikum). Obat ini membutuhkan kondisi anaerob untuk mereduksi gugus nitronya menjadi radikal bebas sitotoksik yang merusak DNA mikroba. Leptospirosis disebabkan oleh spiroketa aerob obligat Leptospira interrogans sehingga tidak sensitif terhadap metronidazole (terapinya adalah doksisiklin, penisilin G, atau seftriakson).",
-      "eliminasi": "Opsi A: Salah; giardiasis (Giardia lamblia) merupakan indikasi utama metronidazole. Opsi B: Salah; amoebiasis invasif/intestinal (Entamoeba histolytica) merupakan indikasi utama metronidazole. Opsi C: Salah; metronidazole digunakan dalam regimen kombinasi eradikasi Helicobacter pylori. Halaman 164 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah; trichomoniasis (Trichomonas vaginalis) adalah indikasi pilihan utama metronidazole. Opsi E: Benar; leptospirosis disebabkan oleh bakteri aerob Leptospira sehingga bukan indikasi metronidazole.",
+      "eliminasi": "Opsi A: Salah; giardiasis (Giardia lamblia) merupakan indikasi utama metronidazole. Opsi B: Salah; amoebiasis invasif/intestinal (Entamoeba histolytica) merupakan indikasi utama metronidazole. Opsi C: Salah; metronidazole digunakan dalam regimen kombinasi eradikasi Helicobacter pylori. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah; trichomoniasis (Trichomonas vaginalis) adalah indikasi pilihan utama metronidazole. Opsi E: Benar; leptospirosis disebabkan oleh bakteri aerob Leptospira sehingga bukan indikasi metronidazole.",
       "rujukan": "Modul Kuliah Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs)."
     },
     "id": "Q3559"
@@ -86044,7 +86044,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Leishmania",
       "mekanisme": "Metronidazole efektif terhadap protozoa anaerob (Entamoeba histolytica, Trichomonas vaginalis, Giardia lamblia) serta bakteri anaerob/mikroaeroﬁlik seperti Clostridium spp. (misalnya C. diﬃcile) dan Helicobacter pylori. Sebaliknya, Leishmania spp. (penyebab leishmaniasis kutaneus, mukokutaneus, dan viseral) tidak merespons terapi metronidazole karena tidak memiliki jalur reduksi nitro anaerobik yang sesuai. Terapi pilihan untuk leishmaniasis meliputi amphotericin B liposomal, miltefosine, sodium stibogluconate (antimonial pentavalen), atau paromomycin.",
       "eliminasi": "Opsi A: Benar; infeksi Leishmania bukan indikasi metronidazole melainkan diterapi dengan amphotericin B liposomal, miltefosine, atau antimonial pentavalen. Opsi B: Salah; trichomoniasis merupakan indikasi lini pertama metronidazole. Opsi C: Salah; infeksi bakteri anaerob Clostridium spp. (seperti C. diﬃcile dan C. tetani) termasuk indikasi metronidazole. Opsi D: Salah; metronidazole merupakan komponen penting dalam regimen kombinasi eradikasi H. pylori. Opsi E: Salah; giardiasis merupakan indikasi utama metronidazole.",
-      "rujukan": "Modul Kuliah Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs). Halaman 165 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 52 (Antiprotozoal Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3560"
   },
@@ -86088,7 +86088,7 @@ window.QUESTION_BANK = [
     "options": [
       "A. Trichinosis",
       "B. Trichuriasis",
-      "C. Trichomoniasis  Halaman 166 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "C. Trichomoniasis Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "D. Toxocariasis",
       "E. Taeniasis"
     ],
@@ -86123,7 +86123,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Diberikan setahun sekali selama 5 tahun berturut-turut",
-      "mekanisme": "Pemberian Obat Pencegahan Massal (POMP) ﬁlariasis merupakan program eliminasi kaki gajah (ﬁlariasis limfatik) di daerah endemis dengan memberikan kombinasi obat diethylcarbamazine Halaman 167 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (DEC) 6 mg/kgBB ditambah albendazole 400 mg. Obat diberikan satu kali setahun secara serentak selama minimal 5 tahun berturut-turut (sesuai umur hidup cacing dewasa ﬁlaria di tubuh manusia) guna memutus rantai penularan mikroﬁlaria. Sasaran POMP adalah penduduk usia 2–70 tahun, namun ditunda pada ibu hamil, anak <2 tahun, penderita sakit berat, dan lansia lemah, serta tidak memerlukan pemberian rutin kortikosteroid.",
+      "mekanisme": "Pemberian Obat Pencegahan Massal (POMP) ﬁlariasis merupakan program eliminasi kaki gajah (ﬁlariasis limfatik) di daerah endemis dengan memberikan kombinasi obat diethylcarbamazine Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (DEC) 6 mg/kgBB ditambah albendazole 400 mg. Obat diberikan satu kali setahun secara serentak selama minimal 5 tahun berturut-turut (sesuai umur hidup cacing dewasa ﬁlaria di tubuh manusia) guna memutus rantai penularan mikroﬁlaria. Sasaran POMP adalah penduduk usia 2–70 tahun, namun ditunda pada ibu hamil, anak <2 tahun, penderita sakit berat, dan lansia lemah, serta tidak memerlukan pemberian rutin kortikosteroid.",
       "eliminasi": "Opsi A: Salah; POMP ﬁlariasis ditunda/tidak diberikan pada seluruh ibu hamil (trimester 1, 2, maupun 3). Opsi B: Salah; di Indonesia (non-endemis onchocerciasis), POMP menggunakan kombinasi DEC + Albendazole, bukan ivermectin tunggal. Opsi C: Salah; sasaran POMP mencakup penduduk usia 2 hingga 70 tahun, bukan hanya 18–60 tahun. Opsi D: Benar; POMP ﬁlariasis diberikan setahun sekali selama minimal 5 tahun berturut-turut di daerah endemis. Opsi E: Salah; kortikosteroid tidak ditambahkan secara rutin pada program POMP massal.",
       "rujukan": "Modul Kuliah Anthelmintic/Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 53 (Clinical Pharmacology of the Anthelmintic Drugs)."
     },
@@ -86150,7 +86150,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Diethylcarbamazine + Albendazole",
-      "mekanisme": "Program Pemberian Obat Pencegahan Massal (POMP) Filariasis di Indonesia (wilayah endemis ﬁlariasis limfatik non-onchocerciasis) menggunakan kombinasi dosis tunggal tahunan Diethylcarbamazine (DEC) 6 mg/kgBB dan Albendazole 400 mg selama minimal 5 tahun berturut-turut. DEC berperan kuat mengeradikasi mikroﬁlaria dalam darah dan sebagian cacing dewasa, sedangkan albendazole meningkatkan efektivitas supresi mikroﬁlaria jangka panjang sekaligus memberantas cacing usus (soil-transmitted helminths). Kombinasi ivermectin + albendazole hanya digunakan di negara Afrika sub-Sahara yang ko-endemis onchocerciasis. Halaman 168 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Program Pemberian Obat Pencegahan Massal (POMP) Filariasis di Indonesia (wilayah endemis ﬁlariasis limfatik non-onchocerciasis) menggunakan kombinasi dosis tunggal tahunan Diethylcarbamazine (DEC) 6 mg/kgBB dan Albendazole 400 mg selama minimal 5 tahun berturut-turut. DEC berperan kuat mengeradikasi mikroﬁlaria dalam darah dan sebagian cacing dewasa, sedangkan albendazole meningkatkan efektivitas supresi mikroﬁlaria jangka panjang sekaligus memberantas cacing usus (soil-transmitted helminths). Kombinasi ivermectin + albendazole hanya digunakan di negara Afrika sub-Sahara yang ko-endemis onchocerciasis. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah; mebendazole tidak digunakan dalam program POMP ﬁlariasis (yang digunakan adalah albendazole). Opsi B: Salah; POMP tidak menggunakan ivermectin monoterapi. Opsi C: Benar; kombinasi Diethylcarbamazine (DEC) + Albendazole merupakan regimen standar POMP ﬁlariasis di Indonesia. Opsi D: Salah; ivermectin + albendazole hanya dipakai di wilayah ko-endemis Onchocerca volvulus (Afrika), bukan regimen POMP di Indonesia. Opsi E: Salah; DEC + ivermectin tanpa albendazole bukan regimen standar POMP ﬁlariasis.",
       "rujukan": "Modul Kuliah Anthelmintic/Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 53 (Clinical Pharmacology of the Anthelmintic Drugs)."
     },
@@ -86178,7 +86178,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Triclabendazole",
       "mekanisme": "Triclabendazole merupakan obat antelmintik golongan benzimidazole yang menjadi obat pilihan utama (drug of choice) untuk fascioliasis (infeksi cacing hati Fasciola hepatica dan Fasciola gigantica). Berbeda dengan trematoda lain yang diterapi dengan praziquantel, Fasciola hepatica tidak merespons praziquantel sehingga triclabendazole (dosis 10 mg/kgBB oral bersama makanan) menjadi terapi spesiﬁk yang efektif terhadap cacing dewasa maupun stadium imatur di parenkim hati dan saluran empedu.",
-      "eliminasi": "Opsi A: Salah; albendazole efektif untuk nematoda usus, sistiserkosis, dan hidatidosis, tetapi tidak efektif untuk Fasciola hepatica. Opsi B: Benar; triclabendazole adalah benzimidazole pilihan utama dan satu-satunya yang sangat efektif untuk Fasciola hepatica. Opsi C: Salah; thiabendazole adalah benzimidazole lama untuk strongyloidiasis/larva migrans, tidak efektif untuk Fasciola hepatica. Opsi D: Salah; mebendazole tidak diabsorpsi sistemik secara memadai dan hanya efektif untuk nematoda saluran cerna. Halaman 169 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah; fenbendazole adalah antelmintik benzimidazole untuk penggunaan kedokteran hewan (veteriner), bukan terapi klinis manusia.",
+      "eliminasi": "Opsi A: Salah; albendazole efektif untuk nematoda usus, sistiserkosis, dan hidatidosis, tetapi tidak efektif untuk Fasciola hepatica. Opsi B: Benar; triclabendazole adalah benzimidazole pilihan utama dan satu-satunya yang sangat efektif untuk Fasciola hepatica. Opsi C: Salah; thiabendazole adalah benzimidazole lama untuk strongyloidiasis/larva migrans, tidak efektif untuk Fasciola hepatica. Opsi D: Salah; mebendazole tidak diabsorpsi sistemik secara memadai dan hanya efektif untuk nematoda saluran cerna. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah; fenbendazole adalah antelmintik benzimidazole untuk penggunaan kedokteran hewan (veteriner), bukan terapi klinis manusia.",
       "rujukan": "Modul Kuliah Anthelmintic/Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 53 (Clinical Pharmacology of the Anthelmintic Drugs)."
     },
     "id": "Q3565"
@@ -86206,7 +86206,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Moxidectin",
       "mekanisme": "Ascariasis (infeksi cacing gelang Ascaris lumbricoides) dapat diobati secara efektif dengan obat lini pertama berupa albendazole, mebendazole, atau pyrantel pamoate (aman untuk ibu hamil), serta alternatif lama piperazine (bermanfaat pada obstruksi usus akibat Ascaris karena menimbulkan paralisis ﬂaksid). Moxidectin adalah antelmintik golongan lakton makrosiklik (milbemisin) yang disetujui penggunaannya secara klinis pada manusia untuk infeksi onchocerciasis (Onchocerca volvulus), dan tidak termasuk obat standar untuk terapi ascariasis.",
       "eliminasi": "Opsi A: Salah; albendazole (400 mg dosis tunggal) adalah obat pilihan lini pertama untuk ascariasis. Opsi B: Salah; mebendazole (500 mg dosis tunggal atau 100 mg 2x/hari selama 3 hari) adalah obat pilihan lini pertama untuk ascariasis. Opsi C: Salah; pyrantel pamoate sangat efektif untuk ascariasis dan menjadi pilihan aman pada ibu hamil. Opsi D: Salah; piperazine efektif untuk ascariasis (menimbulkan paralisis ﬂaksid sehingga cacing tidak menggumpal memperberat obstruksi). Opsi E: Benar; moxidectin diindikasikan untuk onchocerciasis, bukan merupakan obat terapi ascariasis.",
-      "rujukan": "Modul Kuliah Anthelmintic/Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 53 (Clinical Pharmacology of the Anthelmintic Drugs). Halaman 170 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Anthelmintic/Antiparasitic Drugs (Dr. Danti Nur Indiastuti, dr., M.Ked., FK UNAIR); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 53 (Clinical Pharmacology of the Anthelmintic Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3566"
   },
@@ -86250,7 +86250,7 @@ window.QUESTION_BANK = [
     "options": [
       "A. Epinefrin",
       "B. Propranolol",
-      "C. Cimetidine  Halaman 171 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "C. Cimetidine Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "D. Prometazin",
       "E. Antasida"
     ],
@@ -86275,7 +86275,7 @@ window.QUESTION_BANK = [
     "question": "Nava (28 tahun) datang ke poliklinik dengan nyeri di kemaluan. Pemeriksaan ﬁsik menunjukkan vesikel bergerombol pada vulva vaginalis dan didiagnosis Herpes simplex. Obat yang digunakan adalah:",
     "options": [
       "A. Amantadine",
-      "B. Ribavirin Halaman 172 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "B. Ribavirin Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "C. Acyclovir",
       "D. Zidovudine",
       "E. Indinavir"
@@ -86309,7 +86309,7 @@ window.QUESTION_BANK = [
     "answer": 1,
     "media": null,
     "discussion": {
-      "jawabanTepat": "Asiklovir Halaman 173 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "Asiklovir Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Herpes zoster (reaktivasi Varicella-Zoster Virus/VZV) pada pasien geriatri memerlukan terapi antivirus golongan analog nukleosida antiherpes seperti asiklovir (atau prodrug-nya valasiklovir/famsiklovir) untuk mempercepat penyembuhan lesi kulit serta menurunkan risiko neuralgia pascaherpes. Asiklovir diaktifkan secara selektif oleh timidin kinase VZV menjadi bentuk trifosfat aktif yang menghambat DNA polimerase virus dan menghentikan elongasi rantai DNA. Dosis asiklovir untuk VZV lebih tinggi (800 mg 5x/hari) dibandingkan HSV karena aﬁnitas timidin kinase VZV terhadap asiklovir lebih rendah.",
       "eliminasi": "Opsi A: Salah. Ritonavir adalah Protease Inhibitor (PI) dan booster farmakokinetik CYP3A4 untuk terapi HIV (serta kombinasi nirmatrelvir pada COVID-19), tidak efektif untuk VZV. Opsi B: Benar. Asiklovir adalah antivirus pilihan utama yang efektif melawan Varicella-Zoster Virus penyebab Herpes zoster. Opsi C: Salah. Entecavir adalah analog nukleosida guanosin yang spesiﬁk untuk menghambat reverse transcriptase DNA polimerase virus Hepatitis B (HBV). Opsi D: Salah. Oseltamivir adalah inhibitor neuraminidase yang digunakan untuk terapi dan proﬁlaksis infeksi virus Inﬂuenza A dan B. Opsi E: Salah. Indinavir adalah Protease Inhibitor (PI) untuk terapi infeksi HIV dan tidak memiliki aktivitas terhadap VZV.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents)."
@@ -86336,7 +86336,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Inhalasi",
-      "mekanisme": "Zanamivir adalah inhibitor enzim neuraminidase virus Inﬂuenza A dan B yang memiliki bioavailabilitas oral sangat rendah (<5%) sehingga harus diberikan secara inhalasi serbuk kering (dry powder inhaler) langsung ke saluran napas. Pemberian inhalasi menghasilkan konsentrasi obat yang tinggi di epitel saluran napas tempat virus bereplikasi. Secara klinis perlu diperhatikan bahwa zanamivir inhalasi sebenarnya berisiko memicu bronkospasme pada pasien Halaman 174 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) dengan penyakit paru kronis seperti PPOK atau asma sehingga oseltamivir oral umumnya lebih disukai pada populasi tersebut.",
+      "mekanisme": "Zanamivir adalah inhibitor enzim neuraminidase virus Inﬂuenza A dan B yang memiliki bioavailabilitas oral sangat rendah (<5%) sehingga harus diberikan secara inhalasi serbuk kering (dry powder inhaler) langsung ke saluran napas. Pemberian inhalasi menghasilkan konsentrasi obat yang tinggi di epitel saluran napas tempat virus bereplikasi. Secara klinis perlu diperhatikan bahwa zanamivir inhalasi sebenarnya berisiko memicu bronkospasme pada pasien Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) dengan penyakit paru kronis seperti PPOK atau asma sehingga oseltamivir oral umumnya lebih disukai pada populasi tersebut.",
       "eliminasi": "Opsi A: Salah. Bioavailabilitas oral zanamivir sangat buruk (<5%); antivirus inﬂuenza yang diberikan per oral adalah oseltamivir dan baloxavir marboxil. Opsi B: Salah. Rute intravena standar pada inhibitor neuraminidase dimiliki oleh peramivir (zanamivir IV hanya tersedia secara terbatas/investigasional di beberapa negara untuk kasus berat). Opsi C: Salah. Zanamivir tidak diformulasikan untuk pemberian intramuskular. Opsi D: Salah. Zanamivir tidak diformulasikan untuk pemberian subkutan. Opsi E: Benar. Zanamivir diberikan melalui rute inhalasi menggunakan alat Diskhaler agar langsung mencapai mukosa saluran napas.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents)."
     },
@@ -86363,7 +86363,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "(1), (3)",
       "mekanisme": "Oseltamivir merupakan prodrug oral (oseltamivir fosfat) yang dihidrolisis di hepar menjadi metabolit aktif oseltamivir karboksilat yang bekerja sebagai inhibitor kompetitif enzim neuraminidase pada permukaan virus Inﬂuenza A dan B. Penghambatan neuraminidase mencegah pemutusan residu asam sialat sehingga partikel virus baru tidak dapat dilepaskan dari sel inang yang terinfeksi dan tidak menyebar ke sel sekitarnya. Oseltamivir tidak bekerja pada enzim protease dan tidak efektif terhadap SARS-CoV-2 karena virus korona tidak memiliki enzim neuraminidase.",
-      "eliminasi": "Opsi A: Salah. Pernyataan (2) salah karena oseltamivir menghambat neuraminidase, bukan protease virus. Halaman 175 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Benar. Hanya pernyataan (1) menghambat neuraminidase dan (3) efektif untuk inﬂuenza yang tepat secara farmakologis. Opsi C: Salah. Baik pernyataan (2) maupun (4) keliru mengenai mekanisme dan spektrum aktivitas oseltamivir. Opsi D: Salah. Oseltamivir tidak memiliki aktivitas terhadap SARS-CoV-2 karena virus tersebut tidak mengekspresikan neuraminidase. Opsi E: Salah. Pernyataan (2) dan (4) tidak benar.",
+      "eliminasi": "Opsi A: Salah. Pernyataan (2) salah karena oseltamivir menghambat neuraminidase, bukan protease virus. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Benar. Hanya pernyataan (1) menghambat neuraminidase dan (3) efektif untuk inﬂuenza yang tepat secara farmakologis. Opsi C: Salah. Baik pernyataan (2) maupun (4) keliru mengenai mekanisme dan spektrum aktivitas oseltamivir. Opsi D: Salah. Oseltamivir tidak memiliki aktivitas terhadap SARS-CoV-2 karena virus tersebut tidak mengekspresikan neuraminidase. Opsi E: Salah. Pernyataan (2) dan (4) tidak benar.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents); WHO COVID-19 Therapeutics Guidelines."
     },
     "id": "Q3572"
@@ -86389,7 +86389,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Ganciclovir",
       "mekanisme": "Ganciclovir merupakan analog nukleosida guanosin asiklik yang menjadi terapi pilihan utama untuk infeksi Cytomegalovirus (CMV), seperti retinitis CMV pada pasien imunokompromais. Obat ini memerlukan fosforilasi tahap awal oleh enzim fosfotransferase virus (UL97 pada CMV) sebelum diubah oleh kinase sel inang menjadi ganciclovir trifosfat yang menghambat DNA polimerase virus. Ganciclovir memiliki bioavailabilitas oral yang sangat buruk (<10%, sehingga lazim diberikan IV atau dalam bentuk prodrug valganciclovir) serta memiliki efek samping utama berupa mielosupresi, khususnya neutropenia berat.",
-      "eliminasi": "Opsi A: Salah. Cidofovir adalah analog nukleotida (sudah memiliki gugus fosfat) sehingga tidak memerlukan enzim virus untuk fosforilasi awal, dan efek samping utamanya adalah nefrotoksisitas, bukan neutropenia. Opsi B: Benar. Ganciclovir memenuhi seluruh karakteristik tersebut: lini pertama CMV, butuh enzim UL97 virus, absorpsi oral buruk, dan efek samping utama mielosupresi/neutropenia. Opsi C: Salah. Famciclovir adalah prodrug oral dari penciclovir dengan bioavailabilitas baik (~77%) yang digunakan untuk HSV dan VZV, tidak efektif untuk CMV. Halaman 176 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Valacyclovir adalah prodrug L-valil ester dari acyclovir dengan bioavailabilitas oral tinggi (~54%) untuk HSV/VZV dan tidak memiliki aktivitas klinis yang cukup untuk terapi infeksi CMV aktif. Opsi E: Salah. Acyclovir tidak efektif untuk infeksi CMV karena CMV tidak mengkode enzim timidin kinase yang mampu memfosforilasi acyclovir secara eﬁsien.",
+      "eliminasi": "Opsi A: Salah. Cidofovir adalah analog nukleotida (sudah memiliki gugus fosfat) sehingga tidak memerlukan enzim virus untuk fosforilasi awal, dan efek samping utamanya adalah nefrotoksisitas, bukan neutropenia. Opsi B: Benar. Ganciclovir memenuhi seluruh karakteristik tersebut: lini pertama CMV, butuh enzim UL97 virus, absorpsi oral buruk, dan efek samping utama mielosupresi/neutropenia. Opsi C: Salah. Famciclovir adalah prodrug oral dari penciclovir dengan bioavailabilitas baik (~77%) yang digunakan untuk HSV dan VZV, tidak efektif untuk CMV. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Valacyclovir adalah prodrug L-valil ester dari acyclovir dengan bioavailabilitas oral tinggi (~54%) untuk HSV/VZV dan tidak memiliki aktivitas klinis yang cukup untuk terapi infeksi CMV aktif. Opsi E: Salah. Acyclovir tidak efektif untuk infeksi CMV karena CMV tidak mengkode enzim timidin kinase yang mampu memfosforilasi acyclovir secara eﬁsien.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents)."
     },
     "id": "Q3573"
@@ -86415,7 +86415,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Menghambat protease HIV untuk mengurangi produksi partikel infeksi HIV",
       "mekanisme": "Ritonavir adalah obat antiretroviral golongan Protease Inhibitor (PI) yang bekerja secara kompetitif menghambat enzim HIV-1 protease (aspartil protease). Penghambatan enzim ini mencegah pemotongan poliprotein prekursor virus (Gag dan Gag-Pol) menjadi protein struktural dan fungsional yang matang, sehingga partikel virus yang dilepaskan bersifat imatur dan non- infeksius. Selain efek antivirus langsungnya, ritonavir dosis rendah kini lebih sering dimanfaatkan sebagai pharmacokinetic booster karena kemampuannya menghambat enzim CYP3A4 secara poten.",
-      "eliminasi": "Opsi A: Salah. Penghambatan fusi membran virus dengan sel inang (melalui glikoprotein gp41) merupakan mekanisme kerja enfuvirtide (fusion inhibitor). Opsi B: Salah. Pencegahan integrasi DNA proviral ke dalam genom inang merupakan mekanisme kerja golongan Integrase Strand Transfer Inhibitor (INSTI) seperti dolutegravir dan raltegravir. Opsi C: Benar. Ritonavir menghambat enzim protease HIV sehingga menghalangi pematangan virion dan menurunkan produksi partikel HIV yang infeksius. Opsi D: Salah. Penghambatan reverse transcriptase merupakan mekanisme kerja golongan NRTI (seperti zidovudine dan didanosine) serta NNRTI (seperti efavirenz). Opsi E: Salah. Pemblokiran langsung DNA polimerase dependen-DNA maupun RNA bukan mekanisme kerja protease inhibitor. Halaman 177 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Penghambatan fusi membran virus dengan sel inang (melalui glikoprotein gp41) merupakan mekanisme kerja enfuvirtide (fusion inhibitor). Opsi B: Salah. Pencegahan integrasi DNA proviral ke dalam genom inang merupakan mekanisme kerja golongan Integrase Strand Transfer Inhibitor (INSTI) seperti dolutegravir dan raltegravir. Opsi C: Benar. Ritonavir menghambat enzim protease HIV sehingga menghalangi pematangan virion dan menurunkan produksi partikel HIV yang infeksius. Opsi D: Salah. Penghambatan reverse transcriptase merupakan mekanisme kerja golongan NRTI (seperti zidovudine dan didanosine) serta NNRTI (seperti efavirenz). Opsi E: Salah. Pemblokiran langsung DNA polimerase dependen-DNA maupun RNA bukan mekanisme kerja protease inhibitor. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents)."
     },
     "id": "Q3574"
@@ -86444,7 +86444,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Efavirenz",
       "mekanisme": "Pada pasien HIV dengan koinfeksi tuberkulosis (TB) yang mendapat terapi rifampisin, efavirenz merupakan pilihan obat golongan Non-Nucleoside Reverse Transcriptase Inhibitor (NNRTI) yang direkomendasikan. Rifampisin adalah induser poten enzim CYP3A4 dan CYP2B6 yang dapat menurunkan kadar nevirapine secara drastis serta meningkatkan risiko hepatotoksisitas aditif. Sebaliknya, penurunan kadar efavirenz oleh rifampisin jauh lebih minimal (~20-25%) dan tetap berada dalam rentang terapeutik efektif tanpa memerlukan penyesuaian dosis rutin pada sebagian besar pasien.",
       "eliminasi": "Opsi A: Benar. Efavirenz adalah NNRTI pilihan utama pada koinfeksi HIV-TB yang mendapat rifampisin karena interaksi farmakokinetiknya minimal dan proﬁl hepatotoksisitas lebih aman dibandingkan nevirapine. Opsi B: Salah. Stavudine adalah golongan NRTI (bukan NNRTI) yang kini sudah ditinggalkan karena toksisitas mitokondria berat (neuropati perifer, lipoatroﬁ, asidosis laktat). Opsi C: Salah. Lamivudine adalah golongan NRTI (bukan NNRTI) yang menjadi tulang punggung (backbone) terapi HIV, bukan agen NNRTI. Opsi D: Salah. Meskipun nevirapine termasuk NNRTI, obat ini dihindari bersama rifampisin karena kadarnya turun signiﬁkan akibat induksi CYP3A4 dan berisiko tinggi menimbulkan hepatotoksisitas. Opsi E: Salah. Zidovudine adalah golongan NRTI (bukan NNRTI).",
-      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents); Pedoman Nasional Pelayanan Kedokteran (PNPK) Tata Laksana HIV Kemenkes RI & WHO. Halaman 178 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents); Pedoman Nasional Pelayanan Kedokteran (PNPK) Tata Laksana HIV Kemenkes RI & WHO. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3575"
   },
@@ -86483,7 +86483,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Antivirus",
     "subtopic": null,
-    "question": "Efek samping penggunaan zidovudine meliputi: (1) Anemia (2) Trombositopenia (3) Neutropenia (4) Insomnia Halaman 179 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Efek samping penggunaan zidovudine meliputi: (1) Anemia (2) Trombositopenia (3) Neutropenia (4) Insomnia Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. (1), (2), (3)",
       "B. (1), (3)",
@@ -86515,7 +86515,7 @@ window.QUESTION_BANK = [
       "B. Menghambat enzim protease virus HIV",
       "C. Menghambat fusi selubung virus dengan membran sel inang",
       "D. Menghambat enzim neuraminidase pada permukaan virus",
-      "E. Menghambat enzim integrase virus HIV Halaman 180 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Menghambat enzim integrase virus HIV Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 0,
     "media": null,
@@ -86547,7 +86547,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Zidovudine",
-      "mekanisme": "Zidovudine (AZT) merupakan obat anti-HIV golongan NRTI yang secara klasik dan berbasis bukti luas digunakan untuk pencegahan penularan HIV dari ibu ke anak (Prevention of Mother-to-Child Transmission/PMTCT), baik pada ibu hamil selama kehamilan/intrapartum maupun sebagai Halaman 181 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) proﬁlaksis pascapajanan pada bayi baru lahir. Obat ini menembus sawar plasenta dengan baik sehingga memberikan proteksi pre-ekspose pada janin dengan proﬁl keamanan teratogenik yang teruji. Selain itu, di antara seluruh opsi yang tersedia, hanya zidovudine yang termasuk golongan NRTI.",
+      "mekanisme": "Zidovudine (AZT) merupakan obat anti-HIV golongan NRTI yang secara klasik dan berbasis bukti luas digunakan untuk pencegahan penularan HIV dari ibu ke anak (Prevention of Mother-to-Child Transmission/PMTCT), baik pada ibu hamil selama kehamilan/intrapartum maupun sebagai Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) proﬁlaksis pascapajanan pada bayi baru lahir. Obat ini menembus sawar plasenta dengan baik sehingga memberikan proteksi pre-ekspose pada janin dengan proﬁl keamanan teratogenik yang teruji. Selain itu, di antara seluruh opsi yang tersedia, hanya zidovudine yang termasuk golongan NRTI.",
       "eliminasi": "Opsi A: Benar. Zidovudine adalah satu-satunya golongan NRTI dalam pilihan dan merupakan agen standar untuk proﬁlaksis transmisi vertikal HIV dari ibu ke bayi. Opsi B: Salah. Efavirenz termasuk golongan NNRTI (bukan NRTI). Opsi C: Salah. Indinavir termasuk golongan Protease Inhibitor (bukan NRTI) dan jarang digunakan pada kehamilan karena risiko nefrolitiasis dan hiperbilirubinemia. Opsi D: Salah. Delavirdine adalah golongan NNRTI (bukan NRTI) yang bersifat teratogenik pada hewan coba dan sudah tidak digunakan secara klinis. Opsi E: Salah. Nevirapine adalah golongan NNRTI (bukan NRTI), meskipun juga digunakan dalam proﬁlaksis PMTCT.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents); WHO Consolidated Guidelines on HIV Prevention and Treatment."
     },
@@ -86573,7 +86573,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "(1), (2), (3), (4)",
-      "mekanisme": "Interferon alfa bekerja melalui pengikatan pada reseptor permukaan sel spesiﬁk yang mengaktivasi jalur pensinyalan JAK-STAT sehingga menginduksi transkripsi berbagai gen pengkode enzim antivirus intraseluler (seperti 2',5'-oligoadenilat sintetase, protein kinase R/PKR, dan fosfodiesterase). Enzim-enzim efektor ini menciptakan keadaan antivirus (antiviral state) yang menghambat berbagai tahap siklus replikasi virus secara bersamaan, mencakup Halaman 182 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) degradasi mRNA virus dan penghambatan transkripsi, penghambatan translasi serta sintesis protein virus, hingga gangguan perakitan dan pematangan partikel virus baru. Selain itu, interferon meningkatkan ekspresi MHC kelas I dan aktivitas sel NK/limfosit T sitotoksik untuk mengeliminasi sel terinfeksi.",
+      "mekanisme": "Interferon alfa bekerja melalui pengikatan pada reseptor permukaan sel spesiﬁk yang mengaktivasi jalur pensinyalan JAK-STAT sehingga menginduksi transkripsi berbagai gen pengkode enzim antivirus intraseluler (seperti 2',5'-oligoadenilat sintetase, protein kinase R/PKR, dan fosfodiesterase). Enzim-enzim efektor ini menciptakan keadaan antivirus (antiviral state) yang menghambat berbagai tahap siklus replikasi virus secara bersamaan, mencakup Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) degradasi mRNA virus dan penghambatan transkripsi, penghambatan translasi serta sintesis protein virus, hingga gangguan perakitan dan pematangan partikel virus baru. Selain itu, interferon meningkatkan ekspresi MHC kelas I dan aktivitas sel NK/limfosit T sitotoksik untuk mengeliminasi sel terinfeksi.",
       "eliminasi": "Opsi A: Salah. Interferon juga menghambat tahap perakitan dan pematangan (maturasi/budding) virion baru (pernyataan 4). Opsi B: Salah. Pernyataan (2) menghambat translasi melalui fosforilasi eIF-2alfa oleh PKR dan pernyataan (4) juga benar. Opsi C: Salah. Pernyataan (1) dan (3) juga merupakan bagian utama dari mekanisme antiviral state interferon. Opsi D: Salah. Pernyataan (1), (2), dan (3) merupakan mekanisme molekuler klasik induksi enzim antivirus oleh interferon. Opsi E: Benar. Seluruh keempat mekanisme tersebut (menghambat transkripsi, translasi, sintesis protein, dan pematangan virus baru) merupakan kerja antivirus interferon alfa.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents)."
     },
@@ -86600,7 +86600,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "(2), (4)",
-      "mekanisme": "Pegylated interferon alfa memiliki waktu paruh eliminasi yang jauh lebih panjang akibat konjugasi dengan polietilen glikol (PEG), sehingga cukup disuntikkan secara subkutan sekali seminggu dengan durasi terapi 24 minggu (6 bulan) pada kasus tertentu seperti hepatitis C genotipe 2/3 atau 48 minggu pada genotipe 1/4 dan hepatitis B kronis (pernyataan 2 benar). Pada ibu menyusui, terapi interferon sebaiknya ditunda karena potensi ekskresi ke dalam ASI dan proﬁl toksisitas sistemiknya yang berat (pernyataan 4 benar). Sebaliknya, ribavirin Halaman 183 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) dikombinasikan dengan interferon untuk hepatitis C (bukan hepatitis B), dan lamivudine aktif untuk HIV/hepatitis B (bukan hepatitis C).",
+      "mekanisme": "Pegylated interferon alfa memiliki waktu paruh eliminasi yang jauh lebih panjang akibat konjugasi dengan polietilen glikol (PEG), sehingga cukup disuntikkan secara subkutan sekali seminggu dengan durasi terapi 24 minggu (6 bulan) pada kasus tertentu seperti hepatitis C genotipe 2/3 atau 48 minggu pada genotipe 1/4 dan hepatitis B kronis (pernyataan 2 benar). Pada ibu menyusui, terapi interferon sebaiknya ditunda karena potensi ekskresi ke dalam ASI dan proﬁl toksisitas sistemiknya yang berat (pernyataan 4 benar). Sebaliknya, ribavirin Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) dikombinasikan dengan interferon untuk hepatitis C (bukan hepatitis B), dan lamivudine aktif untuk HIV/hepatitis B (bukan hepatitis C).",
       "eliminasi": "Opsi A: Salah. Pernyataan (1) salah karena kombinasi interferon alfa + ribavirin adalah untuk hepatitis C, dan pernyataan (3) salah karena lamivudine tidak efektif terhadap hepatitis C. Opsi B: Salah. Baik pernyataan (1) maupun (3) keliru mengenai pasangan virus dan obatnya. Opsi C: Benar. Hanya pernyataan (2) jadwal pegylated interferon alfa seminggu sekali selama 6 bulan dan (4) penundaan terapi pada ibu menyusui yang tepat. Opsi D: Salah. Pernyataan (2) juga benar mengenai regimen pemberian pegylated interferon alfa. Opsi E: Salah. Pernyataan (1) dan (3) salah secara farmakologis.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents)."
     },
@@ -86627,7 +86627,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "(2), (4)",
-      "mekanisme": "Resistensi HSV dan VZV terhadap acyclovir paling sering disebabkan oleh mutasi atau deﬁsiensi enzim timidin kinase virus sehingga obat analog nukleosida tidak dapat difosforilasi menjadi bentuk aktif. Oleh karena itu, pilihan terapi untuk herpes resisten-acyclovir adalah obat yang tidak bergantung pada enzim timidin kinase virus, yaitu foscarnet (analog pirofosfat yang menghambat langsung DNA polimerase virus tanpa perlu fosforilasi) dan cidofovir (analog nukleotida sitosin yang sudah bermuatan monofosfat dan langsung difosforilasi oleh kinase sel inang). Sebaliknya, valacyclovir (prodrug acyclovir) dan ganciclovir tetap mengalami resistensi silang pada galur HSV deﬁsien timidin kinase. Halaman 184 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Resistensi HSV dan VZV terhadap acyclovir paling sering disebabkan oleh mutasi atau deﬁsiensi enzim timidin kinase virus sehingga obat analog nukleosida tidak dapat difosforilasi menjadi bentuk aktif. Oleh karena itu, pilihan terapi untuk herpes resisten-acyclovir adalah obat yang tidak bergantung pada enzim timidin kinase virus, yaitu foscarnet (analog pirofosfat yang menghambat langsung DNA polimerase virus tanpa perlu fosforilasi) dan cidofovir (analog nukleotida sitosin yang sudah bermuatan monofosfat dan langsung difosforilasi oleh kinase sel inang). Sebaliknya, valacyclovir (prodrug acyclovir) dan ganciclovir tetap mengalami resistensi silang pada galur HSV deﬁsien timidin kinase. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah. Ganciclovir (1) dan valacyclovir (3) sama-sama membutuhkan timidin kinase HSV untuk aktivasi sehingga mengalami resistensi silang dengan acyclovir. Opsi B: Salah. Keduanya tidak efektif pada HSV yang mengalami mutasi/deﬁsiensi timidin kinase. Opsi C: Benar. Cidofovir (2) dan foscarnet (4) melewati tahap fosforilasi timidin kinase virus sehingga tetap efektif pada infeksi HSV/VZV yang resisten acyclovir. Opsi D: Salah. Selain foscarnet, cidofovir (2) juga merupakan terapi aktif yang efektif untuk HSV resisten acyclovir. Opsi E: Salah. Pernyataan (1) dan (3) tidak efektif pada kasus resistensi acyclovir.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents)."
     },
@@ -86655,7 +86655,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Mengganti nevirapine dengan efavirenz",
       "mekanisme": "Rifampisin adalah penginduksi kuat enzim sitokrom P450 (terutama CYP3A4 dan CYP2B6) di hepar yang mempercepat metabolisme nevirapine sehingga kadar nevirapine dalam plasma turun drastis (hingga 20–58%) dan berisiko menyebabkan kegagalan virologis serta resistensi HIV. Selain itu, kombinasi rifampisin dan nevirapine meningkatkan risiko hepatotoksisitas berat secara aditif. Penyesuaian terapi standar pada koinfeksi HIV-TB adalah mengganti nevirapine dengan efavirenz (NNRTI yang interaksinya jauh lebih minimal dengan rifampisin), sementara rifampisin tetap dipertahankan sebagai tulang punggung utama terapi TB.",
-      "eliminasi": "Opsi A: Benar. Mengganti nevirapine dengan efavirenz adalah strategi penyesuaian standar untuk mengatasi induksi enzim CYP oleh rifampisin sambil mempertahankan eﬁkasi terapi TB. Opsi B: Salah. Rifampisin adalah obat anti-TB bakterisidal terpenting; penghentiannya akan memperlama durasi terapi TB dan menurunkan angka kesembuhan. Opsi C: Salah. Penurunan dosis rifampisin menyebabkan kadar subterapeutik dan memicu resistensi Mycobacterium tuberculosis (MDR-TB). Opsi D: Salah. Zidovudine adalah golongan NRTI (bukan NNRTI), sehingga tidak dapat menggantikan peran NNRTI sebagai komponen ketiga rejimen ARV. Halaman 185 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah. Mempertahankan kombinasi nevirapine dan rifampisin berisiko tinggi menimbulkan kegagalan terapi HIV dan kerusakan hati.",
+      "eliminasi": "Opsi A: Benar. Mengganti nevirapine dengan efavirenz adalah strategi penyesuaian standar untuk mengatasi induksi enzim CYP oleh rifampisin sambil mempertahankan eﬁkasi terapi TB. Opsi B: Salah. Rifampisin adalah obat anti-TB bakterisidal terpenting; penghentiannya akan memperlama durasi terapi TB dan menurunkan angka kesembuhan. Opsi C: Salah. Penurunan dosis rifampisin menyebabkan kadar subterapeutik dan memicu resistensi Mycobacterium tuberculosis (MDR-TB). Opsi D: Salah. Zidovudine adalah golongan NRTI (bukan NNRTI), sehingga tidak dapat menggantikan peran NNRTI sebagai komponen ketiga rejimen ARV. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah. Mempertahankan kombinasi nevirapine dan rifampisin berisiko tinggi menimbulkan kegagalan terapi HIV dan kerusakan hati.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents); Pedoman Nasional Tata Laksana Koinfeksi TB-HIV Kemenkes RI."
     },
     "id": "Q3583"
@@ -86682,7 +86682,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Nevirapine",
       "mekanisme": "Pada tata laksana koinfeksi HIV dan TB yang menggunakan rifampisin (induser kuat CYP3A4 dan CYP2B6), nevirapine sebaiknya tidak diberikan bersamaan karena kadar plasma nevirapine menurun tajam hingga di bawah ambang terapeutik dan risiko hepatotoksisitas meningkat signiﬁkan. Sebagai penggantinya, pedoman WHO dan Kemenkes RI merekomendasikan efavirenz untuk rejimen berbasis NNRTI. Catatan klinis: protease inhibitor yang di-boost ritonavir dosis standar juga mengalami penurunan kadar berat bersama rifampisin, namun pada pasien anak (pediatri) rejimen lopinavir/ritonavir dengan super-boosting ritonavir dapat dipertimbangkan, sedangkan nevirapine dihindari secara tegas.",
-      "eliminasi": "Opsi A: Salah. Maraviroc (antagonis CCR5) memang dimetabolisme CYP3A4 sehingga membutuhkan peningkatan dosis (600 mg 2x/hari) bila bersama rifampisin, tetapi bukan agen klasik utama yang dilarang pada modul HIV-TB. Opsi B: Salah. Efavirenz justru merupakan NNRTI pilihan utama yang aman dan efektif diberikan bersamaan dengan rifampisin. Opsi C: Salah (kurang tepat dibanding opsi d dalam konteks pediatri/modul FK UNAIR). Meskipun PI/ritonavir dosis standar berinteraksi kuat dengan rifampisin, pada anak dengan koinfeksi HIV-TB ritonavir justru dapat digunakan dalam strategi super-boosting (LPV/r + tambahan ritonavir). Opsi D: Benar. Nevirapine sebaiknya tidak diberikan bersama rifampisin karena induksi enzim CYP menurunkan kadarnya drastis serta meningkatkan risiko hepatotoksisitas berat. Opsi E: Salah. Zidovudine (NRTI) dimetabolisme terutama melalui glukuronidasi dan tetap dapat digunakan dalam tulang punggung rejimen ARV bersama rifampisin. Halaman 186 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Maraviroc (antagonis CCR5) memang dimetabolisme CYP3A4 sehingga membutuhkan peningkatan dosis (600 mg 2x/hari) bila bersama rifampisin, tetapi bukan agen klasik utama yang dilarang pada modul HIV-TB. Opsi B: Salah. Efavirenz justru merupakan NNRTI pilihan utama yang aman dan efektif diberikan bersamaan dengan rifampisin. Opsi C: Salah (kurang tepat dibanding opsi d dalam konteks pediatri/modul FK UNAIR). Meskipun PI/ritonavir dosis standar berinteraksi kuat dengan rifampisin, pada anak dengan koinfeksi HIV-TB ritonavir justru dapat digunakan dalam strategi super-boosting (LPV/r + tambahan ritonavir). Opsi D: Benar. Nevirapine sebaiknya tidak diberikan bersama rifampisin karena induksi enzim CYP menurunkan kadarnya drastis serta meningkatkan risiko hepatotoksisitas berat. Opsi E: Salah. Zidovudine (NRTI) dimetabolisme terutama melalui glukuronidasi dan tetap dapat digunakan dalam tulang punggung rejimen ARV bersama rifampisin. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents); WHO Consolidated Guidelines on HIV & TB Co-infection."
     },
     "id": "Q3584"
@@ -86723,7 +86723,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Antivirus",
     "subtopic": null,
-    "question": "Obat anti-HIV berikut yang TIDAK dapat digunakan sebagai terapi anti-Hepatitis B adalah: Halaman 187 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Obat anti-HIV berikut yang TIDAK dapat digunakan sebagai terapi anti-Hepatitis B adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Lamivudine",
       "B. Zidovudine",
@@ -86756,7 +86756,7 @@ window.QUESTION_BANK = [
       "B. Ganciclovir",
       "C. Oseltamivir",
       "D. Zidovudine",
-      "E. Amantadine Halaman 188 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Amantadine Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 0,
     "media": null,
@@ -86789,7 +86789,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Oseltamivir",
-      "mekanisme": "Flu burung (Avian inﬂuenza, seperti subtipe H5N1) termasuk dalam infeksi virus Inﬂuenza A yang berisiko menimbulkan komplikasi berat pada ibu hamil. Oseltamivir (inhibitor neuraminidase oral) merupakan obat antivirus pilihan lini pertama yang direkomendasikan WHO dan CDC untuk terapi inﬂuenza berat maupun ﬂu burung pada ibu hamil, dengan manfaat klinis yang jauh melampaui potensi risiko terhadap janin. Sebaliknya, favipiravir dikontraindikasikan mutlak pada kehamilan karena bersifat teratogenik dan embriotoksik, sedangkan Halaman 189 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) amantadine/rimantadine sudah mengalami resistensi luas serta bersifat teratogenik pada hewan coba.",
+      "mekanisme": "Flu burung (Avian inﬂuenza, seperti subtipe H5N1) termasuk dalam infeksi virus Inﬂuenza A yang berisiko menimbulkan komplikasi berat pada ibu hamil. Oseltamivir (inhibitor neuraminidase oral) merupakan obat antivirus pilihan lini pertama yang direkomendasikan WHO dan CDC untuk terapi inﬂuenza berat maupun ﬂu burung pada ibu hamil, dengan manfaat klinis yang jauh melampaui potensi risiko terhadap janin. Sebaliknya, favipiravir dikontraindikasikan mutlak pada kehamilan karena bersifat teratogenik dan embriotoksik, sedangkan Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) amantadine/rimantadine sudah mengalami resistensi luas serta bersifat teratogenik pada hewan coba.",
       "eliminasi": "Opsi A: Benar. Oseltamivir adalah terapi lini pertama yang paling aman dan efektif untuk infeksi inﬂuenza termasuk ﬂu burung pada ibu hamil. Opsi B: Salah. Remdesivir adalah inhibitor RdRp untuk SARS-CoV-2 (COVID-19) dan tidak aktif terhadap virus inﬂuenza. Opsi C: Salah. Amantadine mengalami resistensi tinggi pada virus inﬂuenza A (termasuk H5N1) serta berisiko teratogenik pada kehamilan. Opsi D: Salah. Favipiravir memiliki sifat teratogenik dan embriotoksik yang kuat sehingga dikontraindikasikan mutlak pada ibu hamil. Opsi E: Salah. Rimantadine (golongan adamantane) tidak efektif akibat resistensi luas virus inﬂuenza A dan tidak direkomendasikan pada ibu hamil.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents); WHO Guidelines for Pharmacological Management of Pandemic & Avian Inﬂuenza."
     },
@@ -86817,7 +86817,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Remdesivir",
       "mekanisme": "Remdesivir merupakan prodrug analog nukleotida adenosin yang diberikan secara intravena dan menjadi antivirus standar berbasis bukti utama untuk pengobatan COVID-19 (infeksi SARS- CoV-2) derajat sedang hingga berat maupun pasien berisiko tinggi. Di dalam sel, remdesivir diubah menjadi metabolit aktif remdesivir trifosfat yang menghambat enzim RNA-dependent RNA polymerase (RdRp) SARS-CoV-2 dan menyebabkan terminasi tertunda (delayed chain termination) pada sintesis RNA virus. Meskipun favipiravir pernah digunakan secara darurat pada awal pandemi di beberapa negara, uji klinis acak berskala besar tidak membuktikan manfaat konsisten sehingga remdesivir (yang disetujui FDA dan WHO) merupakan jawaban paling tepat bila keduanya muncul bersamaan.",
-      "eliminasi": "Opsi A: Salah. Rifampisin adalah antibiotik penghambat RNA polimerase bakteri (bukan antivirus) yang digunakan untuk terapi tuberkulosis dan lepra. Halaman 190 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Salah (bukan pilihan utama bila ada Remdesivir). Favipiravir memang inhibitor RdRp yang sempat digunakan pada COVID-19 ringan di awal pandemi, tetapi bukti klinisnya lemah dan tidak direkomendasikan sebagai standar utama oleh FDA/WHO dibandingkan remdesivir. Opsi C: Salah. Amantadine adalah inhibitor kanal ion M2 untuk Inﬂuenza A, tidak memiliki aktivitas terhadap SARS-CoV-2. Opsi D: Benar. Remdesivir adalah antivirus standar berbasis bukti utama yang disetujui FDA dan direkomendasikan untuk terapi COVID-19 dengan menarget RdRp SARS-CoV-2. Opsi E: Salah. Oseltamivir adalah inhibitor neuraminidase untuk virus inﬂuenza dan tidak efektif terhadap SARS-CoV-2.",
+      "eliminasi": "Opsi A: Salah. Rifampisin adalah antibiotik penghambat RNA polimerase bakteri (bukan antivirus) yang digunakan untuk terapi tuberkulosis dan lepra. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Salah (bukan pilihan utama bila ada Remdesivir). Favipiravir memang inhibitor RdRp yang sempat digunakan pada COVID-19 ringan di awal pandemi, tetapi bukti klinisnya lemah dan tidak direkomendasikan sebagai standar utama oleh FDA/WHO dibandingkan remdesivir. Opsi C: Salah. Amantadine adalah inhibitor kanal ion M2 untuk Inﬂuenza A, tidak memiliki aktivitas terhadap SARS-CoV-2. Opsi D: Benar. Remdesivir adalah antivirus standar berbasis bukti utama yang disetujui FDA dan direkomendasikan untuk terapi COVID-19 dengan menarget RdRp SARS-CoV-2. Opsi E: Salah. Oseltamivir adalah inhibitor neuraminidase untuk virus inﬂuenza dan tidak efektif terhadap SARS-CoV-2.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents); WHO Living Guideline on Therapeutics and COVID-19."
     },
     "id": "Q3589"
@@ -86844,7 +86844,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Favipiravir",
       "mekanisme": "Favipiravir merupakan prodrug analog nukleosida purin (pirazinokarboksamida) oral yang diaktifkan di dalam sel menjadi favipiravir-ribofuranosil-5'-trifosfat (favipiravir-RTP). Metabolit aktif ini bekerja secara selektif menghambat enzim RNA-dependent RNA polymerase (RdRp) dari berbagai virus RNA, termasuk SARS-CoV-2, dengan memicu kesalahan penyalinan (lethal mutagenesis) dan penghentian elongasi rantai RNA. Dalam pilihan soal ini yang tidak mencantumkan remdesivir maupun nirmatrelvir/ritonavir, favipiravir merupakan satu-satunya antivirus yang digunakan dalam protokol terapi COVID-19 (khususnya derajat ringan–sedang pada panduan nasional Indonesia).",
-      "eliminasi": "Opsi A: Benar. Favipiravir adalah inhibitor RdRp virus RNA yang digunakan dalam terapi COVID-19 (dan satu-satunya agen relevan pada pilihan opsi ini). Opsi B: Salah. Rimantadine adalah inhibitor kanal M2 untuk Inﬂuenza A dan tidak efektif terhadap SARS-CoV-2. Opsi C: Salah. Amantadine adalah inhibitor kanal M2 untuk Inﬂuenza A dan tidak aktif terhadap SARS-CoV-2. Opsi D: Salah. Oseltamivir adalah inhibitor neuraminidase spesiﬁk untuk Inﬂuenza A dan B, bukan untuk SARS-CoV-2. Halaman 191 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah. Acyclovir adalah analog nukleosida untuk virus DNA golongan herpes (HSV dan VZV), tidak efektif terhadap virus RNA SARS-CoV-2.",
+      "eliminasi": "Opsi A: Benar. Favipiravir adalah inhibitor RdRp virus RNA yang digunakan dalam terapi COVID-19 (dan satu-satunya agen relevan pada pilihan opsi ini). Opsi B: Salah. Rimantadine adalah inhibitor kanal M2 untuk Inﬂuenza A dan tidak efektif terhadap SARS-CoV-2. Opsi C: Salah. Amantadine adalah inhibitor kanal M2 untuk Inﬂuenza A dan tidak aktif terhadap SARS-CoV-2. Opsi D: Salah. Oseltamivir adalah inhibitor neuraminidase spesiﬁk untuk Inﬂuenza A dan B, bukan untuk SARS-CoV-2. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah. Acyclovir adalah analog nukleosida untuk virus DNA golongan herpes (HSV dan VZV), tidak efektif terhadap virus RNA SARS-CoV-2.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents); Pedoman Tatalaksana COVID-19 5 Organisasi Profesi (PDPI, PERKI, PAPDI, PERDATIN, IDAI)."
     },
     "id": "Q3590"
@@ -86872,7 +86872,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Efavirenz",
       "mekanisme": "Efavirenz adalah obat antiretroviral golongan Non-Nucleoside Reverse Transcriptase Inhibitor (NNRTI) yang secara klasik dalam literatur farmakologi (Katzung dan modul kuliah FK UNAIR) dikategorikan berisiko teratogenik (kategori D lama) pada trimester pertama kehamilan (usia gestasi <12 minggu) karena dikaitkan dengan defek tuba neuralis (neural tube defects) pada studi primata dan laporan kasus awal. Oleh karena itu, pada pasien hamil 10 minggu, efavirenz secara tradisional dihindari pada trimester pertama dan digantikan dengan regimen alternatif yang lebih aman. Selain itu, di antara pilihan yang ada, hanya efavirenz dan nevirapine yang termasuk golongan NNRTI.",
       "eliminasi": "Opsi A: Salah. Stavudine termasuk golongan NRTI (bukan NNRTI), meskipun juga dihindari karena toksisitas mitokondria dan asidosis laktat. Opsi B: Salah. Ritonavir termasuk golongan Protease Inhibitor (bukan NNRTI). Opsi C: Salah. Nevirapine adalah golongan NNRTI yang tidak bersifat teratogenik dan secara klasik digunakan dalam rejimen kehamilan/PMTCT (dengan pemantauan fungsi hepar jika CD4 >250/mcL). Opsi D: Benar. Efavirenz adalah NNRTI yang secara klasik dihindari pada kehamilan trimester pertama (10 minggu) karena kekhawatiran risiko teratogenik (defek tuba neuralis). Opsi E: Salah. Zidovudine adalah golongan NRTI (bukan NNRTI) yang justru aman dan menjadi pilihan utama proﬁlaksis PMTCT.",
-      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents). Halaman 192 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Antiviral Pharmacology); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 49 (Antiviral Agents). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3591"
   },
@@ -86898,7 +86898,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Cisapride",
       "mekanisme": "Cisapride adalah obat prokinetik saluran cerna yang bekerja sebagai agonis reseptor serotonin 5-HT4 pada neuron kolinergik pleksus mienterikus (Auerbach). Aktivasi reseptor 5-HT4 meningkatkan pelepasan asetilkolin sehingga meningkatkan tonus sﬁngter esofagus bawah (LES), memperkuat peristaltik esofagus, dan mempercepat pengosongan lambung pada pasien GERD. Secara klinis, penggunaannya kini sangat dibatasi karena efek samping pemanjangan interval QT dan aritmia ventrikel fatal (torsades de pointes), terutama bila dikombinasikan dengan inhibitor CYP3A4.",
       "eliminasi": "Opsi A: Benar. Cisapride adalah agen prokinetik golongan agonis reseptor 5-HT4 yang digunakan pada gangguan motilitas saluran cerna dan GERD. Opsi B: Salah. Sumatriptan adalah agonis reseptor 5-HT1B/1D yang digunakan sebagai terapi abortif serangan migrain akut. Opsi C: Salah. Phenoxybenzamine adalah antagonis reseptor alfa-adrenergik nonselektif ireversibel yang digunakan untuk feokromositoma. Opsi D: Salah. Sodium nitroprusside adalah vasodilator donor oksida nitrat (NO) untuk krisis hipertensi dan gagal jantung akut. Opsi E: Salah. Cyproheptadine adalah antihistamin H1 generasi pertama yang juga bersifat antagonis reseptor serotonin 5-HT2 (bukan agonis 5-HT4).",
-      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Halaman 193 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3592"
   },
@@ -86924,7 +86924,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Antasida, preparat bismuth, dan omeprazol",
       "mekanisme": "Pada tukak peptik kronis yang sering kambuh (sangat kuat mengarah pada keterlibatan infeksi Helicobacter pylori dan kerusakan mukosa berulang), dibutuhkan kombinasi penekan asam lambung poten (omeprazol/PPI) dengan agen pelindung mukosa yang juga memiliki aktivitas bakterisidal langsung terhadap H. pylori (preparat bismuth) serta antasida untuk menetralisasi asam cepat pereda nyeri (diberikan terpisah jarak waktu agar tidak mengganggu absorpsi). Kombinasi PPI dengan ranitidin secara bersamaan (opsi e) tidak rasional karena ranitidin menurunkan aktivitas sel parietal sehingga mengurangi aktivasi pompa proton yang diperlukan PPI untuk bekerja optimal. Sementara monoterapi antibiotik tanpa PPI atau dengan H2RA saja tidak adekuat untuk penyembuhan tukak kronis.",
       "eliminasi": "Opsi A: Salah. Antasida tidak memberikan supresi asam adekuat untuk penyembuhan tukak dan amoksisilin tunggal tidak efektif mengeradikasi H. pylori. Opsi B: Salah. Kombinasi ini hanya menetralkan dan menekan asam tanpa agen pelindung mukosa atau antimikroba untuk mencegah kekambuhan tukak kronis. Opsi C: Salah. H2RA (ranitidine) kurang poten dibandingkan PPI untuk tukak kronis dan metronidazol tunggal memiliki tingkat resistensi tinggi pada H. pylori. Opsi D: Benar. Menggabungkan supresi asam poten (omeprazol), sitoproteksi sekaligus efek antibakteri terhadap H. pylori (bismuth), dan pereda gejala cepat (antasida) tanpa redundansi H2RA+PPI. Opsi E: Salah. Kombinasi ranitidine (H2RA) dan omeprazol (PPI) secara bersamaan bersifat antagonis farmakodinamik karena H2RA menurunkan sekresi asam yang justru dibutuhkan untuk mengaktifkan PPI di kanalikuli sel parietal.",
-      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Halaman 194 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3593"
   },
@@ -86950,7 +86950,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "(1), (2), (3)",
       "mekanisme": "Keluhan nyeri epigastrium (ulu hati) yang menjalar ke punggung dengan faktor risiko pola makan tidak teratur dan makanan pedas mengarah pada sindrom dispepsia atau tukak peptik/gastritis. Terapi farmakologis yang tepat bertujuan menetralisasi atau menurunkan sekresi asam lambung, yaitu antagonis reseptor H2 (ranitidin), penetral asam lambung (antasida), dan penghambat pompa proton (omeprazol). Sebaliknya, asam mefenamat adalah golongan NSAID nonselektif yang menghambat sintesis prostaglandin mukosa (COX-1) sehingga justru merusak sawar mukosa lambung dan memperberat tukak atau memicu perdarahan saluran cerna.",
       "eliminasi": "Opsi A: Benar. Ranitidin (1), antasida (2), dan omeprazol (3) merupakan pilihan terapi rasional untuk gangguan asam lambung, sedangkan asam mefenamat (4) dikontraindikasikan. Opsi B: Salah. Antasida (2) juga dapat diberikan untuk meredakan nyeri ulu hati secara cepat. Opsi C: Salah. Asam mefenamat (4) adalah NSAID yang bersifat gastropatik dan memperburuk tukak lambung. Opsi D: Salah. Asam mefenamat justru merusak mukosa lambung. Opsi E: Salah. Pernyataan (4) salah karena asam mefenamat dikontraindikasikan pada keluhan gastritis/tukak peptik.",
-      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Halaman 195 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3594"
   },
@@ -86988,7 +86988,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Obat GIT",
     "subtopic": null,
-    "question": "Obat antidiare yang bekerja menyerap toksin, bakteri, dan gas adalah: Halaman 196 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Obat antidiare yang bekerja menyerap toksin, bakteri, dan gas adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Papaverin",
       "B. Loperamide",
@@ -87020,7 +87020,7 @@ window.QUESTION_BANK = [
       "B. Activated charcoal (norit)",
       "C. Activated attapulgite",
       "D. Kaolin pektin",
-      "E. Garam magnesium Halaman 197 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Garam magnesium Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 1,
     "media": null,
@@ -87052,7 +87052,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "(1), (3)",
-      "mekanisme": "Laktulosa adalah disakarida sintetik (galaktosa-fruktosa) yang tidak diserap di usus halus dan difermentasi oleh bakteri kolon menjadi asam laktat dan asam asetat, sehingga menurunkan pH lumen kolon. Suasana asam ini mengubah amonia bebas (NH3) yang mudah diserap menjadi Halaman 198 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) ion amonium (NH4+) yang terperangkap (ion trapping) di lumen usus dan diekskresikan bersama feses melalui efek laksatif osmotiknya. Penurunan kadar amonia serum secara efektif mencegah dan mengobati ensefalopati hepatik pada pasien sirosis hepatis, namun laktulosa tidak menurunkan tekanan vena porta sehingga tidak mencegah pecahnya varises esofagus maupun melena.",
+      "mekanisme": "Laktulosa adalah disakarida sintetik (galaktosa-fruktosa) yang tidak diserap di usus halus dan difermentasi oleh bakteri kolon menjadi asam laktat dan asam asetat, sehingga menurunkan pH lumen kolon. Suasana asam ini mengubah amonia bebas (NH3) yang mudah diserap menjadi Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) ion amonium (NH4+) yang terperangkap (ion trapping) di lumen usus dan diekskresikan bersama feses melalui efek laksatif osmotiknya. Penurunan kadar amonia serum secara efektif mencegah dan mengobati ensefalopati hepatik pada pasien sirosis hepatis, namun laktulosa tidak menurunkan tekanan vena porta sehingga tidak mencegah pecahnya varises esofagus maupun melena.",
       "eliminasi": "Opsi A: Salah. Pernyataan (2) salah karena pencegahan pecahnya varises esofagus menggunakan beta-bloker nonselektif (propranolol/carvedilol) atau ligasi varises, bukan laktulosa. Opsi B: Benar. Laktulosa secara spesiﬁk bertujuan mencegah ensefalopati hepatik (1) dengan menurunkan absorpsi dan kadar amonia darah (3). Opsi C: Salah. Laktulosa tidak mencegah pecahnya varises esofagus (2) maupun perdarahan saluran cerna atas/melena (4). Opsi D: Salah. Melena merupakan tanda perdarahan saluran cerna atas yang tidak dicegah oleh laktulosa. Opsi E: Salah. Pernyataan (2) dan (4) tidak sesuai dengan mekanisme kerja laktulosa.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases)."
     },
@@ -87080,7 +87080,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Metoclopramide",
-      "mekanisme": "Metoclopramide merupakan turunan benzamid tersubstitusi yang bekerja sebagai antagonis reseptor dopamin D2 baik di sentral (chemoreceptor trigger zone/CTZ di area postrema) maupun di perifer (saluran cerna). Blokade reseptor D2 sentral menghasilkan efek antiemetik yang kuat, sedangkan efek perifernya (bersama aktivitas agonis 5-HT4) meningkatkan motilitas saluran cerna atas dan mempercepat pengosongan lambung. Karena dapat menembus sawar darah otak, penggunaan metoclopramide dapat menimbulkan efek samping sindrom ekstrapiramidal dan hiperprolaktinemia. Halaman 199 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Metoclopramide merupakan turunan benzamid tersubstitusi yang bekerja sebagai antagonis reseptor dopamin D2 baik di sentral (chemoreceptor trigger zone/CTZ di area postrema) maupun di perifer (saluran cerna). Blokade reseptor D2 sentral menghasilkan efek antiemetik yang kuat, sedangkan efek perifernya (bersama aktivitas agonis 5-HT4) meningkatkan motilitas saluran cerna atas dan mempercepat pengosongan lambung. Karena dapat menembus sawar darah otak, penggunaan metoclopramide dapat menimbulkan efek samping sindrom ekstrapiramidal dan hiperprolaktinemia. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah. Dexamethasone adalah kortikosteroid yang mekanisme antiemetiknya belum sepenuhnya jelas (diduga melalui inhibisi sintesis prostaglandin), bukan antagonis dopamin. Opsi B: Salah. Ondansetron adalah antagonis selektif reseptor serotonin 5-HT3. Opsi C: Salah. Scopolamine (hyoscine) adalah antagonis reseptor muskarinik (antikolinergik) yang digunakan untuk mabuk perjalanan. Opsi D: Benar. Metoclopramide (bersama domperidone dan fenotiazin) adalah antiemetik golongan antagonis reseptor dopamin D2. Opsi E: Salah. Aprepitant adalah antagonis reseptor neurokinin-1 (NK1) yang menghambat kerja substansi P di pusat muntah.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases)."
     },
@@ -87107,7 +87107,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "D2",
       "mekanisme": "Domperidone adalah obat prokinetik dan antiemetik yang bekerja secara selektif sebagai antagonis reseptor dopamin D2 perifer. Berbeda dengan metoclopramide, domperidone sangat minimal menembus sawar darah otak sehingga jarang menyebabkan efek samping ekstrapiramidal, namun tetap memberikan efek antiemetik yang kuat karena chemoreceptor trigger zone (CTZ) di area postrema dan hipoﬁsis anterior terletak di luar sawar darah otak. Blokade reseptor D2 di hipoﬁsis anterior inilah yang tetap dapat memicu efek samping hiperprolaktinemia dan galaktorea.",
-      "eliminasi": "Opsi A: Benar. Domperidone adalah antagonis reseptor dopamin D2 perifer dan CTZ. Opsi B: Salah. Reseptor D4 terutama menjadi target sebagian antipsikotik atipikal (seperti clozapine), bukan target utama domperidone. Opsi C: Salah. Antagonis reseptor Histamin H1 (seperti dimenhydrinate dan diphenhydramine) digunakan untuk mabuk perjalanan. Opsi D: Salah. Antagonis reseptor Neurokinin-1 (NK1) adalah aprepitant dan fosaprepitant. Halaman 200 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah. Antagonis reseptor serotonin 5-HT3 meliputi ondansetron, granisetron, dan palonosetron.",
+      "eliminasi": "Opsi A: Benar. Domperidone adalah antagonis reseptor dopamin D2 perifer dan CTZ. Opsi B: Salah. Reseptor D4 terutama menjadi target sebagian antipsikotik atipikal (seperti clozapine), bukan target utama domperidone. Opsi C: Salah. Antagonis reseptor Histamin H1 (seperti dimenhydrinate dan diphenhydramine) digunakan untuk mabuk perjalanan. Opsi D: Salah. Antagonis reseptor Neurokinin-1 (NK1) adalah aprepitant dan fosaprepitant. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah. Antagonis reseptor serotonin 5-HT3 meliputi ondansetron, granisetron, dan palonosetron.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases)."
     },
     "id": "Q3600"
@@ -87134,7 +87134,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "(1), (2), (3)",
       "mekanisme": "Penghambatan sekresi asam lambung yang poten oleh omeprazole (PPI) menghilangkan umpan balik negatif asam terhadap sel G antrum, sehingga memicu peningkatan sekresi gastrin (hipergastrinemia). Hipergastrinemia kronis menstimulasi hiperplasia sel enterochromaﬃn-like (ECL) yang pada studi preklinis hewan coba (tikus) jangka panjang terbukti memicu tumor karsinoid gaster, serta menyebabkan fenomena rebound hipersekresi HCl saat terapi PPI dihentikan mendadak. Sebaliknya, omeprazole justru digunakan untuk mencegah dan mengobati perdarahan gaster, bukan menyebabkannya.",
-      "eliminasi": "Opsi A: Benar. Hipergastrinemia (1), rebound hipersekresi HCl (2), dan tumor gaster pada studi hewan coba jangka panjang (3) adalah efek ﬁsiologis/toksikologis khas PPI, sedangkan perdarahan gaster (4) salah. Opsi B: Salah. Rebound acid hypersecretion (2) saat penghentian PPI juga merupakan efek samping yang terbukti secara klinis. Opsi C: Salah. Pernyataan (4) salah karena PPI melindungi mukosa dari perdarahan gaster akibat asam. Opsi D: Salah. Omeprazole adalah terapi lini pertama untuk perdarahan tukak lambung, bukan penyebabnya. Opsi E: Salah. Pernyataan (4) tidak benar. Halaman 201 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Benar. Hipergastrinemia (1), rebound hipersekresi HCl (2), dan tumor gaster pada studi hewan coba jangka panjang (3) adalah efek ﬁsiologis/toksikologis khas PPI, sedangkan perdarahan gaster (4) salah. Opsi B: Salah. Rebound acid hypersecretion (2) saat penghentian PPI juga merupakan efek samping yang terbukti secara klinis. Opsi C: Salah. Pernyataan (4) salah karena PPI melindungi mukosa dari perdarahan gaster akibat asam. Opsi D: Salah. Omeprazole adalah terapi lini pertama untuk perdarahan tukak lambung, bukan penyebabnya. Opsi E: Salah. Pernyataan (4) tidak benar. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases)."
     },
     "id": "Q3601"
@@ -87162,7 +87162,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Dalam studi preklinis, pemakaian jangka panjang dapat menyebabkan karsinoma gaster",
       "mekanisme": "Omeprazole merupakan prototipe obat golongan Proton Pump Inhibitor (PPI) yang menghambat enzim H+/K+-ATPase sel parietal lambung secara ireversibel dan harus diberikan 30–60 menit sebelum makan agar kadar puncaknya bertepatan dengan aktivasi pompa proton oleh makanan. Akibat supresi asam yang sangat kuat, terjadi hipergastrinemia kompensatorik yang dalam studi toksikologi preklinis jangka panjang pada hewan coba (tikus) memicu hiperplasia sel ECL dan berkembang menjadi tumor karsinoid/karsinoma gaster. Meskipun pada manusia kejadian karsinoid akibat PPI sangat jarang, temuan studi preklinis ini menjadi materi klasik dalam evaluasi keamanan PPI jangka panjang.",
-      "eliminasi": "Opsi A: Salah. Omeprazole adalah prototipe utama obat golongan Proton Pump Inhibitor (PPI). Opsi B: Salah. Omeprazole harus diminum 30–60 menit sebelum makan (saat perut kosong), bukan setelah makan, karena makanan menurunkan bioavailabilitas dan PPI membutuhkan pompa proton yang aktif saat makan. Opsi C: Benar. Hipergastrinemia kronis akibat omeprazole jangka panjang pada studi preklinis hewan coba terbukti dapat memicu hiperplasia sel ECL dan tumor/karsinoma gaster. Opsi D: Salah. Pemblokiran reseptor histamin H2 merupakan mekanisme kerja golongan H2RA (cimetidine, ranitidine, famotidine). Opsi E: Salah. Mekanisme melapisi mukosa gaster dimiliki oleh agen sitoprotektif seperti sukralfat dan preparat bismuth. Halaman 202 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Omeprazole adalah prototipe utama obat golongan Proton Pump Inhibitor (PPI). Opsi B: Salah. Omeprazole harus diminum 30–60 menit sebelum makan (saat perut kosong), bukan setelah makan, karena makanan menurunkan bioavailabilitas dan PPI membutuhkan pompa proton yang aktif saat makan. Opsi C: Benar. Hipergastrinemia kronis akibat omeprazole jangka panjang pada studi preklinis hewan coba terbukti dapat memicu hiperplasia sel ECL dan tumor/karsinoma gaster. Opsi D: Salah. Pemblokiran reseptor histamin H2 merupakan mekanisme kerja golongan H2RA (cimetidine, ranitidine, famotidine). Opsi E: Salah. Mekanisme melapisi mukosa gaster dimiliki oleh agen sitoprotektif seperti sukralfat dan preparat bismuth. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases)."
     },
     "id": "Q3602"
@@ -87203,7 +87203,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Obat GIT",
     "subtopic": null,
-    "question": "Pernyataan yang benar tentang loperamide adalah: Halaman 203 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Pernyataan yang benar tentang loperamide adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Harus selalu dengan resep dokter",
       "B. Bukan merupakan turunan opioid",
@@ -87231,7 +87231,7 @@ window.QUESTION_BANK = [
     "subtopic": null,
     "question": "Efek samping penggunaan omeprazole meliputi: (1) Diare (2) Absorpsi vitamin B12 turun (3) Rebound acid hypersecretion (4) Galaktorea",
     "options": [
-      "A. (1), (2), (3)  Halaman 204 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "A. (1), (2), (3) Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "B. (1), (3)",
       "C. (2), (4)",
       "D. (4) saja",
@@ -87266,7 +87266,7 @@ window.QUESTION_BANK = [
     "answer": 2,
     "media": null,
     "discussion": {
-      "jawabanTepat": "Memblok reseptor H2 Halaman 205 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "Memblok reseptor H2 Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Ranitidin merupakan obat penekan asam lambung golongan antagonis reseptor histamin H2 (H2-receptor antagonist/H2RA) generasi kedua. Ranitidin bekerja secara kompetitif dan reversibel memblok reseptor histamin H2 pada membran basolateral sel parietal lambung sehingga menghambat aktivasi adenilat siklase, menurunkan kadar cAMP intraseluler, dan mengurangi sekresi asam lambung basal maupun nokturnal. Dibandingkan cimetidine, ranitidin memiliki potensi lebih tinggi, inhibisi CYP450 yang jauh lebih lemah, serta tidak memiliki efek antiandrogenik.",
       "eliminasi": "Opsi A: Salah. Mekanisme melapisi mukosa gaster secara mekanis dimiliki oleh sukralfat dan preparat bismuth. Opsi B: Salah. Pemblokiran pompa proton H+/K+-ATPase adalah mekanisme kerja golongan PPI (omeprazole, lansoprazole, pantoprazole). Opsi C: Benar. Ranitidin bekerja secara kompetitif memblok reseptor histamin H2 di sel parietal lambung. Opsi D: Salah. Penetralan asam lambung secara langsung adalah mekanisme kerja antasida (aluminium hidroksida, magnesium hidroksida, kalsium karbonat). Opsi E: Salah. Pemblokiran reseptor histamin H1 adalah mekanisme kerja antihistamin antialergi (diphenhydramine, cetirizine, loratadine).",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases)."
@@ -87295,7 +87295,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Menghambat reseptor histamin H2",
-      "mekanisme": "Cimetidine merupakan prototipe generasi pertama golongan antagonis reseptor histamin H2 (H2RA) yang bekerja secara kompetitif dan reversibel menghambat ikatan histamin pada reseptor H2 di sel parietal lambung. Blokade reseptor H2 menurunkan kadar cAMP intraseluler sehingga menekan sekresi asam lambung yang distimulasi oleh histamin serta secara parsial menurunkan sekresi yang dipicu gastrin dan asetilkolin. Meskipun efektif, penggunaannya kini Halaman 206 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) banyak digantikan oleh famotidine atau PPI karena cimetidine bersifat inhibitor kuat enzim CYP450 dan memiliki efek samping antiandrogenik.",
+      "mekanisme": "Cimetidine merupakan prototipe generasi pertama golongan antagonis reseptor histamin H2 (H2RA) yang bekerja secara kompetitif dan reversibel menghambat ikatan histamin pada reseptor H2 di sel parietal lambung. Blokade reseptor H2 menurunkan kadar cAMP intraseluler sehingga menekan sekresi asam lambung yang distimulasi oleh histamin serta secara parsial menurunkan sekresi yang dipicu gastrin dan asetilkolin. Meskipun efektif, penggunaannya kini Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) banyak digantikan oleh famotidine atau PPI karena cimetidine bersifat inhibitor kuat enzim CYP450 dan memiliki efek samping antiandrogenik.",
       "eliminasi": "Opsi A: Salah. Penetralan asam lambung adalah mekanisme kerja golongan antasida. Opsi B: Salah. Pelapisan mukosa lambung adalah mekanisme kerja sukralfat dan bismuth subsalisilat. Opsi C: Salah. Penghambatan pompa proton H+/K+-ATPase adalah mekanisme kerja golongan PPI. Opsi D: Salah. Penghambatan reseptor histamin H1 digunakan untuk terapi alergi dan urtikaria, tidak menekan sekresi asam lambung. Opsi E: Benar. Cimetidine bekerja menghambat reseptor histamin H2 secara kompetitif pada sel parietal gaster.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases)."
     },
@@ -87325,7 +87325,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Ginekomastia",
       "mekanisme": "Ginekomastia (pembesaran jaringan kelenjar payudara pada laki-laki) merupakan efek samping endokrin khas yang membedakan cimetidine dari antagonis reseptor H2 lainnya seperti ranitidine, famotidine, dan nizatidine. Efek ini terjadi terutama pada penggunaan dosis tinggi atau jangka panjang akibat dua mekanisme sinergis: cimetidine menghambat ikatan dihidrotestosteron pada reseptor androgen (efek antiandrogenik) dan menghambat enzim CYP450 yang mengkatalisis hidroksilasi estradiol sehingga rasio estrogen terhadap androgen meningkat. Selain ginekomastia, cimetidine juga dapat menyebabkan impotensi, penurunan jumlah sperma, dan galaktorea.",
-      "eliminasi": "Opsi A: Benar. Ginekomastia adalah efek samping endokrin paling khas dari cimetidine akibat sifat antiandrogenik dan inhibisi metabolisme estradiol. Opsi B: Salah. Malaise bersifat nonspesiﬁk dan bukan efek samping khas cimetidine. Halaman 207 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah. Dispepsia justru merupakan indikasi terapi cimetidine, bukan efek samping khasnya. Opsi D: Salah. Nokturia bukan merupakan efek samping khas dari cimetidine. Opsi E: Salah. Flatulensi tidak termasuk efek samping khas cimetidine.",
+      "eliminasi": "Opsi A: Benar. Ginekomastia adalah efek samping endokrin paling khas dari cimetidine akibat sifat antiandrogenik dan inhibisi metabolisme estradiol. Opsi B: Salah. Malaise bersifat nonspesiﬁk dan bukan efek samping khas cimetidine. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah. Dispepsia justru merupakan indikasi terapi cimetidine, bukan efek samping khasnya. Opsi D: Salah. Nokturia bukan merupakan efek samping khas dari cimetidine. Opsi E: Salah. Flatulensi tidak termasuk efek samping khas cimetidine.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases)."
     },
     "id": "Q3608"
@@ -87353,7 +87353,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Omeprazole",
       "mekanisme": "Omeprazole adalah obat golongan Proton Pump Inhibitor (PPI) yang menjadi terapi lini pertama paling efektif untuk keluhan heartburn (GERD) dan gangguan terkait asam lambung. PPI bekerja menghambat enzim H+/K+-ATPase (pompa proton) secara ireversibel di sel parietal lambung sehingga menekan sekresi asam lambung basal maupun terstimulasi hingga >90%. Anggota lain golongan PPI yang dikenal secara klinis meliputi lansoprazole, esomeprazole, pantoprazole, dan rabeprazole.",
       "eliminasi": "Opsi A: Salah. Cimetidine termasuk golongan antagonis reseptor histamin H2 (H2RA). Opsi B: Salah. Ranitidine termasuk golongan antagonis reseptor histamin H2 (H2RA). Opsi C: Salah. Pirenzepine adalah antagonis selektif reseptor muskarinik M1 yang jarang digunakan lagi sebagai penekan asam lambung. Opsi D: Salah. Simeticone adalah agen antiﬂatulen (surfaktan) yang bekerja memecah gelembung gas di saluran cerna, bukan penekan asam. Opsi E: Benar. Omeprazole adalah obat golongan Proton Pump Inhibitor (PPI).",
-      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Halaman 208 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3609"
   },
@@ -87379,7 +87379,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "(4) saja",
       "mekanisme": "Natrium alginat yang dikombinasikan dengan antasida (seperti pada preparat antasida-alginat untuk GERD) bereaksi dengan asam lambung membentuk gel asam alginat kental yang mengapung di atas isi lambung (disebut raft atau rakit busa pelindung). Lapisan gel pelindung ini bertindak sebagai sawar ﬁsik yang mencegah reﬂuks asam ke esofagus sekaligus melapisi dan meningkatkan pertahanan mukosa gastroesofageal terhadap iritasi asam dan pepsin. Alginat tidak mengurangi pembentukan gas (fungsi simetikon), tidak bersifat antibakteri, dan tidak mengurangi produksi asam oleh sel parietal.",
       "eliminasi": "Opsi A: Salah. Pernyataan (1), (2), dan (3) bukan merupakan mekanisme kerja alginat. Opsi B: Salah. Mengurangi gas adalah fungsi simetikon/dimetikon, sedangkan mengurangi produksi asam adalah fungsi H2RA/PPI. Opsi C: Salah. Alginat tidak memiliki aktivitas bakterisidal untuk membunuh bakteri (pernyataan 2 salah). Opsi D: Benar. Hanya pernyataan (4) meningkatkan pertahanan mukosa melalui pembentukan lapisan gel/raft pelindung yang tepat mengenai fungsi alginat. Opsi E: Salah. Pernyataan (1), (2), dan (3) salah.",
-      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Halaman 209 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3610"
   },
@@ -87408,7 +87408,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "(1), (2), (3), (4)",
       "mekanisme": "Tata laksana tukak peptik akibat infeksi Helicobacter pylori bertujuan mengeradikasi bakteri sekaligus menyembuhkan mukosa lambung yang rusak. Rejimen eradikasi standar mencakup kombinasi antibiotik (seperti klaritromisin, amoksisilin, metronidazol, atau tetrasiklin) dengan penekan asam kuat berupa Proton Pump Inhibitor (PPI) sebagai lini pertama, atau antagonis reseptor H2 (H2RA) sebagai alternatif supresi asam apabila PPI tidak dapat digunakan, serta agen pelindung mukosa seperti preparat bismuth (dalam bismuth quadruple therapy) yang juga memiliki efek antimikroba langsung terhadap H. pylori. Dengan demikian, keempat kelas obat tersebut berperan dalam spektrum regimen terapi tukak peptik terkait H. pylori.",
       "eliminasi": "Opsi A: Salah. Antibiotik (4) merupakan komponen wajib dan utama untuk mengeradikasi H. pylori. Opsi B: Salah. PPI (2) dan antibiotik (4) adalah tulang punggung terapi eradikasi H. pylori. Opsi C: Salah. Selain PPI (2) dan antibiotik (4), agen pelindung mukosa seperti bismuth (3) merupakan komponen penting quadruple therapy dan H2RA (1) dapat digunakan dalam rejimen alternatif supresi asam. Opsi D: Salah. Antibiotik tunggal tanpa supresi asam tidak efektif mengeradikasi H. pylori dan tidak mempercepat penyembuhan tukak. Opsi E: Benar. Keempat golongan obat—H2RA (1), PPI (2), agen pelindung mukosa/bismuth (3), dan antibiotik (4)—termasuk dalam komponen pilihan tata laksana infeksi H. pylori.",
-      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases); ACG Clinical Guideline on H. pylori Infection. Halaman 210 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases); ACG Clinical Guideline on H. pylori Infection. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3611"
   },
@@ -87434,7 +87434,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "(1), (2), (3)",
       "mekanisme": "Metoclopramide bekerja sebagai antagonis reseptor dopamin D2 sentral (CTZ) dan perifer serta agonis reseptor 5-HT4 yang meningkatkan pelepasan asetilkolin di saluran cerna atas. Efek farmakologisnya meliputi aktivitas antiemetik yang kuat, mempercepat pengosongan lambung (efek prokinetik), dan meningkatkan tonus/tekanan sﬁngter esofagus bawah (lower esophageal sphincter/LES) sehingga mencegah reﬂuks asam lambung ke esofagus. Pernyataan (4) salah karena metoclopramide justru meningkatkan—bukan menurunkan—tekanan LES.",
       "eliminasi": "Opsi A: Benar. Pernyataan (1) antiemetik, (2) mempercepat pengosongan lambung, dan (3) antagonis reseptor D2 benar, sedangkan (4) salah karena metoclopramide meningkatkan tekanan LES. Opsi B: Salah. Metoclopramide juga bersifat prokinetik yang mempercepat pengosongan lambung (pernyataan 2 benar). Opsi C: Salah. Pernyataan (4) salah karena obat yang menurunkan tekanan LES justru akan memperburuk GERD. Opsi D: Salah. Metoclopramide meningkatkan tonus LES. Opsi E: Salah. Pernyataan (4) bertentangan dengan efek farmakologis metoclopramide pada GERD.",
-      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Halaman 211 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3612"
   },
@@ -87462,7 +87462,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "(1), (2), (3)",
       "mekanisme": "Obat antidiare golongan adsorben bekerja secara lokal di lumen usus untuk mengikat toksin bakteri, mikroorganisme, cairan berlebih, dan gas sehingga memadatkan feses. Contoh klasik yang termasuk dalam kelompok ini adalah attapulgit (magnesium aluminium silikat), kombinasi kaolin-pektin, serta bismuth subsalisilat yang selain memiliki efek antisekretorik dan antiinﬂamasi juga berperan melapisi mukosa dan mengadsorpsi enterotoksin bakteri. Sebaliknya, aluminium hidroksida adalah obat golongan antasida untuk menetralisasi asam lambung (bukan antidiare golongan adsorben meskipun memiliki efek samping konstipasi).",
       "eliminasi": "Opsi A: Benar. Attapulgit (1), bismuth subsalisilat (2), dan kombinasi kaolin-pektin (3) adalah agen antidiare yang bekerja mengadsorpsi toksin/cairan di lumen usus, sedangkan aluminium hidroksida (4) adalah antasida. Opsi B: Salah. Bismuth subsalisilat (2) juga termasuk kelompok antidiare yang memiliki aktivitas adsorpsi toksin dan proteksi mukosa dalam modul Obat GIT. Opsi C: Salah. Aluminium hidroksida (4) adalah golongan antasida, bukan obat antidiare adsorben. Opsi D: Salah. Aluminium hidroksida tidak diindikasikan sebagai antidiare adsorben. Opsi E: Salah. Pernyataan (4) bukan obat antidiare golongan adsorben.",
-      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Halaman 212 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3613"
   },
@@ -87500,7 +87500,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Obat GIT",
     "subtopic": null,
-    "question": "Nava (30 tahun) mengeluh nyeri perut dan mengonsumsi obat yang mengandung Hyoscine dan Paracetamol. Pernyataan yang benar mengenai Hyoscine adalah: (1) Spasmolitik (2) Antagonis reseptor kolinergik M3 (3) Menurunkan tonus otot dinding usus Halaman 213 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (4) Menembus sawar darah otak (blood brain barrier)",
+    "question": "Nava (30 tahun) mengeluh nyeri perut dan mengonsumsi obat yang mengandung Hyoscine dan Paracetamol. Pernyataan yang benar mengenai Hyoscine adalah: (1) Spasmolitik (2) Antagonis reseptor kolinergik M3 (3) Menurunkan tonus otot dinding usus Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (4) Menembus sawar darah otak (blood brain barrier)",
     "options": [
       "A. (1), (2), (3)",
       "B. (1), (3)",
@@ -87530,7 +87530,7 @@ window.QUESTION_BANK = [
     "options": [
       "A. 4% gelatin",
       "B. 20% albumin",
-      "C. Ringer laktat Halaman 214 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "C. Ringer laktat Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "D. 5% dekstrosa",
       "E. 0,9% normal saline"
     ],
@@ -87557,7 +87557,7 @@ window.QUESTION_BANK = [
       "A. (1), (2), (3)",
       "B. (1), (3)",
       "C. (2), (4)",
-      "D. (4) saja Halaman 215 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "D. (4) saja Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "E. (1), (2), (3), (4)"
     ],
     "answer": 4,
@@ -87589,7 +87589,7 @@ window.QUESTION_BANK = [
     "answer": 3,
     "media": null,
     "discussion": {
-      "jawabanTepat": "(4) saja Halaman 216 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "(4) saja Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Metoclopramide merupakan antagonis reseptor dopamin D2 yang dapat menembus sawar darah otak dengan mudah. Blokade reseptor D2 pada jalur nigrostriatal di ganglia basalis mengganggu keseimbangan dopamin-asetilkolin sehingga memicu sindrom ekstrapiramidal (EPS) seperti distonia akut, akatisia, parkinsonisme, hingga tardive dyskinesia pada pemakaian jangka panjang (terutama pada anak-anak dan dewasa muda). Sebaliknya, ondansetron adalah antagonis 5-HT3 yang tidak memblok reseptor dopamin, sedangkan diphenhydramine (dan dimenhydrinate) adalah antikolinergik/antihistamin H1 yang justru digunakan untuk mengobati distonia akut akibat EPS.",
       "eliminasi": "Opsi A: Salah. Diphenhydramine (1), ondansetron (2), dan dimenhydrinate (3) tidak menyebabkan sindrom ekstrapiramidal. Opsi B: Salah. Diphenhydramine justru merupakan terapi antidotum untuk distonia akut akibat sindrom ekstrapiramidal. Opsi C: Salah. Ondansetron (2) bekerja pada reseptor serotonin 5-HT3 dan tidak menimbulkan EPS. Opsi D: Benar. Hanya metoclopramide (4) yang memblok reseptor D2 sentral di jalur nigrostriatal dan menyebabkan sindrom ekstrapiramidal. Opsi E: Salah. Pernyataan (1), (2), dan (3) tidak menyebabkan EPS.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases)."
@@ -87616,7 +87616,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Metoclopramide",
-      "mekanisme": "Metoclopramide adalah antiemetik dan prokinetik golongan antagonis reseptor dopamin D2 yang memiliki proﬁl keamanan kehamilan baik (secara historis kategori B FDA) dan direkomendasikan sebagai terapi lini kedua (setelah piridoksin/doksilamin) untuk mual-muntah berat atau hiperemesis gravidarum pada ibu hamil. Metoclopramide menekan pusat muntah melalui blokade reseptor D2 di CTZ sekaligus mempercepat pengosongan lambung. Di antara Halaman 217 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) seluruh opsi yang diberikan, hanya metoclopramide yang termasuk golongan antagonis reseptor dopamin.",
+      "mekanisme": "Metoclopramide adalah antiemetik dan prokinetik golongan antagonis reseptor dopamin D2 yang memiliki proﬁl keamanan kehamilan baik (secara historis kategori B FDA) dan direkomendasikan sebagai terapi lini kedua (setelah piridoksin/doksilamin) untuk mual-muntah berat atau hiperemesis gravidarum pada ibu hamil. Metoclopramide menekan pusat muntah melalui blokade reseptor D2 di CTZ sekaligus mempercepat pengosongan lambung. Di antara Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) seluruh opsi yang diberikan, hanya metoclopramide yang termasuk golongan antagonis reseptor dopamin.",
       "eliminasi": "Opsi A: Salah. Aprepitant adalah antagonis reseptor neurokinin-1 (NK1), bukan antagonis dopamin, dan data keamanannya pada kehamilan masih terbatas. Opsi B: Salah. Scopolamine adalah antagonis reseptor muskarinik (antikolinergik), bukan antagonis dopamin. Opsi C: Salah. Ondansetron adalah antagonis reseptor serotonin 5-HT3, bukan antagonis dopamin. Opsi D: Benar. Metoclopramide adalah satu-satunya antagonis reseptor dopamin dalam pilihan dan aman digunakan untuk hiperemesis gravidarum. Opsi E: Salah. Dexamethasone adalah kortikosteroid (bukan antagonis dopamin) dan dihindari pada trimester pertama kehamilan karena risiko celah bibir/palatum.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62; ACOG Practice Bulletin on Nausea and Vomiting of Pregnancy."
     },
@@ -87645,7 +87645,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Menghambat hidroksilasi estradiol yang dikatalisis CYP450 dan bersifat antiandrogenik",
-      "mekanisme": "Cimetidine menimbulkan efek samping endokrin berupa ginekomastia dan impotensi pada laki- laki melalui dua mekanisme utama yang bekerja secara sinergis. Pertama, cimetidine menghambat enzim sitokrom P450 (CYP450) hepatik yang berperan dalam reaksi 2-hidroksilasi estradiol, sehingga bersihan estrogen melambat dan kadar estradiol plasma meningkat. Kedua, cimetidine berikatan secara kompetitif pada reseptor androgen (menghambat ikatan dihidrotestosteron/DHT) sehingga menimbulkan efek antiandrogenik yang menggeser keseimbangan hormon ke arah dominasi estrogen pada jaringan payudara. Halaman 218 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Cimetidine menimbulkan efek samping endokrin berupa ginekomastia dan impotensi pada laki- laki melalui dua mekanisme utama yang bekerja secara sinergis. Pertama, cimetidine menghambat enzim sitokrom P450 (CYP450) hepatik yang berperan dalam reaksi 2-hidroksilasi estradiol, sehingga bersihan estrogen melambat dan kadar estradiol plasma meningkat. Kedua, cimetidine berikatan secara kompetitif pada reseptor androgen (menghambat ikatan dihidrotestosteron/DHT) sehingga menimbulkan efek antiandrogenik yang menggeser keseimbangan hormon ke arah dominasi estrogen pada jaringan payudara. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Benar. Cimetidine menghambat metabolisme (hidroksilasi) estradiol melalui inhibisi CYP450 sekaligus memblok reseptor androgen (antiandrogenik). Opsi B: Salah. Cimetidine justru menghambat kerja androgen di reseptornya, bukan meningkatkan sekresi testosteron secara berlebihan. Opsi C: Salah. Penghambatan reseptor dopamin D2 di hipoﬁsis adalah mekanisme hiperprolaktinemia oleh antipsikotik, metoclopramide, dan domperidone. Opsi D: Salah. Cimetidine adalah inhibitor (penghambat) CYP450, bukan induser; peningkatan metabolisme estrogen justru akan menurunkan kadar estrogen. Opsi E: Salah. Cimetidine tidak bekerja sebagai agonis reseptor progesteron.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases)."
     },
@@ -87673,7 +87673,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Hiperbilirubinemia",
       "mekanisme": "Cimetidine diketahui memiliki beberapa efek samping sistemik yang terdokumentasi di literatur farmakologi (Katzung & Goodman-Gilman), terutama efek endokrin (ginekomastia dan impotensi pada pria akibat sifat antiandrogenik serta inhibisi hidroksilasi estradiol; galaktorea pada wanita akibat peningkatan prolaktin) serta diskrasia darah/supresi sumsum tulang yang jarang namun serius (granulositopenia, trombositopenia, hingga pansitopenia). Sebaliknya, hiperbilirubinemia bukan merupakan efek samping khas cimetidine (cimetidine dapat menyebabkan peningkatan transaminase ringan reversibel, tetapi tidak memicu hiperbilirubinemia sebagai efek samping utamanya).",
-      "eliminasi": "Opsi A: Salah. Galaktorea merupakan efek samping endokrin cimetidine pada wanita akibat peningkatan sekresi prolaktin. Opsi B: Salah. Impotensi merupakan efek samping antiandrogenik yang terdokumentasi pada penggunaan cimetidine dosis tinggi/jangka panjang. Opsi C: Salah. Ginekomastia adalah efek samping paling terkenal dari cimetidine. Halaman 219 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Diskrasia darah (trombositopenia, leukopenia, anemia aplastik/pansitopenia) merupakan efek samping hematologis jarang namun terdokumentasi dari antagonis H2 termasuk cimetidine. Opsi E: Benar. Hiperbilirubinemia bukan merupakan efek samping khas dari penggunaan cimetidine.",
+      "eliminasi": "Opsi A: Salah. Galaktorea merupakan efek samping endokrin cimetidine pada wanita akibat peningkatan sekresi prolaktin. Opsi B: Salah. Impotensi merupakan efek samping antiandrogenik yang terdokumentasi pada penggunaan cimetidine dosis tinggi/jangka panjang. Opsi C: Salah. Ginekomastia adalah efek samping paling terkenal dari cimetidine. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Diskrasia darah (trombositopenia, leukopenia, anemia aplastik/pansitopenia) merupakan efek samping hematologis jarang namun terdokumentasi dari antagonis H2 termasuk cimetidine. Opsi E: Benar. Hiperbilirubinemia bukan merupakan efek samping khas dari penggunaan cimetidine.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases)."
     },
     "id": "Q3621"
@@ -87700,7 +87700,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "(1), (2), (3), (4)",
       "mekanisme": "Penurunan sekresi asam lambung (terapi antisekretorik) dicapai melalui dua kelas obat utama yang bekerja pada sel parietal lambung. Cimetidine (1) dan ranitidine (3) adalah golongan antagonis reseptor histamin H2 (H2RA) yang memblok stimulasi histamin pada sel parietal, sedangkan lansoprazole (2) dan omeprazole (4) adalah golongan Proton Pump Inhibitor (PPI) yang menghambat secara ireversibel pompa proton H+/K+-ATPase. Dengan demikian, keempat obat tersebut sama-sama bekerja menurunkan sekresi asam lambung.",
-      "eliminasi": "Opsi A: Salah. Omeprazole (4) adalah prototipe PPI yang sangat poten menurunkan sekresi asam lambung. Opsi B: Salah. Lansoprazole (2) dan omeprazole (4) juga menurunkan sekresi asam lambung. Opsi C: Salah. Cimetidine (1) dan ranitidine (3) juga menurunkan sekresi asam lambung melalui blokade reseptor H2. Opsi D: Salah. Seluruh obat (1), (2), (3), dan (4) bekerja sebagai antisekretorik lambung. Opsi E: Benar. Keempat obat tersebut (dua H2RA dan dua PPI) semuanya bekerja menurunkan sekresi asam lambung. Halaman 220 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Omeprazole (4) adalah prototipe PPI yang sangat poten menurunkan sekresi asam lambung. Opsi B: Salah. Lansoprazole (2) dan omeprazole (4) juga menurunkan sekresi asam lambung. Opsi C: Salah. Cimetidine (1) dan ranitidine (3) juga menurunkan sekresi asam lambung melalui blokade reseptor H2. Opsi D: Salah. Seluruh obat (1), (2), (3), dan (4) bekerja sebagai antisekretorik lambung. Opsi E: Benar. Keempat obat tersebut (dua H2RA dan dua PPI) semuanya bekerja menurunkan sekresi asam lambung. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases)."
     },
     "id": "Q3622"
@@ -87728,7 +87728,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "(4) saja",
       "mekanisme": "Di antara keempat obat golongan antagonis reseptor histamin H2 (H2RA), hanya cimetidine yang memiliki cincin imidazol dengan aﬁnitas ikatan sangat kuat terhadap besi heme pada enzim sitokrom P450 hepatik (CYP1A2, CYP2C9, CYP2D6, dan CYP3A4). Inhibisi kuat CYP450 ini menyebabkan interaksi obat bermakna secara klinis dengan meningkatkan kadar dan toksisitas warfarin, teoﬁlin, fenitoin, karbamazepin, dan benzodiazepin tertentu. Sebaliknya, ranitidine memiliki aﬁnitas inhibisi CYP450 yang sangat lemah (sekitar 10% dari cimetidine), sementara famotidine dan nizatidine praktis tidak menghambat CYP450.",
       "eliminasi": "Opsi A: Salah. Ranitidine (1) hanya menghambat sangat lemah, sedangkan famotidine (2) dan nizatidine (3) tidak menghambat CYP450. Opsi B: Salah. Ranitidine dan nizatidine bukan inhibitor kuat CYP450. Opsi C: Salah. Famotidine (2) tidak menghambat enzim CYP450 sehingga aman dari interaksi obat metabolik. Opsi D: Benar. Hanya cimetidine (4) yang merupakan inhibitor kuat enzim CYP450 di antara golongan antagonis H2. Opsi E: Salah. Tidak semua antagonis H2 menghambat CYP450.",
-      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Halaman 221 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3623"
   },
@@ -87755,7 +87755,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "(2), (4)",
       "mekanisme": "Penggunaan penghambat pompa proton (PPI) jangka panjang menurunkan keasaman lambung secara mendalam sehingga mengganggu pelepasan vitamin B12 dari protein makanan dan menurunkan absorpsinya (pernyataan 2 benar). Selain itu, hilangnya umpan balik negatif asam terhadap sel G antrum memicu peningkatan kadar gastrin serum atau hipergastrinemia (pernyataan 4 benar). Sebaliknya, ginekomastia adalah efek samping khas cimetidine (bukan PPI), dan nokturia bukan merupakan efek samping PPI.",
       "eliminasi": "Opsi A: Salah. Ginekomastia (1) dan nokturia (3) bukan merupakan efek samping khas golongan PPI. Opsi B: Salah. Kedua pernyataan (1) dan (3) keliru. Opsi C: Benar. Penurunan absorpsi vitamin B12 (2) dan hipergastrinemia (4) adalah efek samping klasik akibat supresi asam poten oleh PPI. Opsi D: Salah. Penurunan absorpsi vitamin B12 (2) juga merupakan efek samping PPI jangka panjang. Opsi E: Salah. Pernyataan (1) dan (3) tidak benar.",
-      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Halaman 222 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3624"
   },
@@ -87795,7 +87795,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Obat GIT",
     "subtopic": null,
-    "question": "Nava (38 tahun) mengalami gangguan asam lambung dan hasil pemeriksaan menunjukkan positif infeksi H. pylori. Pilihan antibiotik yang digunakan dalam regimen eradikasi H. pylori Halaman 223 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) meliputi: (1) Amoxicillin (2) Tetracycline (3) Metronidazole (4) Clarithromycin",
+    "question": "Nava (38 tahun) mengalami gangguan asam lambung dan hasil pemeriksaan menunjukkan positif infeksi H. pylori. Pilihan antibiotik yang digunakan dalam regimen eradikasi H. pylori Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) meliputi: (1) Amoxicillin (2) Tetracycline (3) Metronidazole (4) Clarithromycin",
     "options": [
       "A. (1), (2), (3)",
       "B. (1), (3)",
@@ -87822,7 +87822,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Obat GIT",
     "subtopic": null,
-    "question": "Nava (38 tahun) mengeluh dada terasa terbakar, sering terbangun malam hari disertai mual dan muntah, dengan hasil breath ammonia test positif infeksi Helicobacter pylori. Kombinasi obat lini pertama (triple therapy) yang sesuai adalah: Halaman 224 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Nava (38 tahun) mengeluh dada terasa terbakar, sering terbangun malam hari disertai mual dan muntah, dengan hasil breath ammonia test positif infeksi Helicobacter pylori. Kombinasi obat lini pertama (triple therapy) yang sesuai adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Amoxicillin + Clarithromycin + Omeprazole",
       "B. Ciproﬂoxacin + Metronidazole + Antasida",
@@ -87855,7 +87855,7 @@ window.QUESTION_BANK = [
       "B. Famotidine",
       "C. Omeprazole",
       "D. Loperamide",
-      "E. Metoklopramid  Halaman 225 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Metoklopramid Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 4,
     "media": null,
@@ -87888,7 +87888,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Misoprostol",
-      "mekanisme": "Misoprostol adalah analog sintetik prostaglandin E1 (PGE1) yang secara spesiﬁk diindikasikan untuk pencegahan dan terapi ulkus peptikum akibat penggunaan NSAID jangka panjang (yang menguras prostaglandin mukosa melalui inhibisi COX-1). Misoprostol bekerja melalui dua Halaman 226 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) mekanisme: berikatan dengan reseptor EP3 pada sel parietal untuk menghambat adenilat siklase dan menurunkan sekresi asam lambung, serta meningkatkan pertahanan mukosa dengan merangsang sekresi mukus, bikarbonat, dan aliran darah mukosa. Obat ini dikontraindikasikan mutlak pada kehamilan karena merangsang kontraksi uterus dan berisiko menyebabkan abortus.",
+      "mekanisme": "Misoprostol adalah analog sintetik prostaglandin E1 (PGE1) yang secara spesiﬁk diindikasikan untuk pencegahan dan terapi ulkus peptikum akibat penggunaan NSAID jangka panjang (yang menguras prostaglandin mukosa melalui inhibisi COX-1). Misoprostol bekerja melalui dua Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) mekanisme: berikatan dengan reseptor EP3 pada sel parietal untuk menghambat adenilat siklase dan menurunkan sekresi asam lambung, serta meningkatkan pertahanan mukosa dengan merangsang sekresi mukus, bikarbonat, dan aliran darah mukosa. Obat ini dikontraindikasikan mutlak pada kehamilan karena merangsang kontraksi uterus dan berisiko menyebabkan abortus.",
       "eliminasi": "Opsi A: Salah. Pantoprazole adalah golongan Proton Pump Inhibitor (PPI), bukan analog prostaglandin. Opsi B: Benar. Misoprostol adalah analog prostaglandin E1 sitoprotektif yang menggantikan deﬁsiensi prostaglandin akibat NSAID. Opsi C: Salah. Metoklopramid adalah agen prokinetik dan antiemetik antagonis reseptor D2. Opsi D: Salah. Aluminium hidroksida adalah antasida penetral asam lambung, bukan analog prostaglandin. Opsi E: Salah. Sukralfat adalah garam sukrosa aluminium sulfat yang membentuk lapisan polimer pelindung ﬁsik di dasar ulkus, bukan analog prostaglandin.",
       "rujukan": "Modul Kuliah Farmakologi FK UNAIR (Obat Saluran Cerna/GIT); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 62 (Drugs Used in the Treatment of Gastrointestinal Diseases)."
     },
@@ -87916,7 +87916,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Celecoxib",
-      "mekanisme": "Celecoxib merupakan obat antiinﬂamasi nonsteroid (NSAID) penghambat selektif enzim siklooksigenase-2 (COX-2) yang efektif meredakan nyeri dan inﬂamasi pascatrauma tumpul. Halaman 227 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Enzim COX-1 berperan penting dalam mensintesis prostaglandin gastroprotektif (PGE2 dan PGI2) yang menjaga sekresi mukus, bikarbonat, dan aliran darah mukosa lambung. Karena celecoxib tidak menghambat COX-1 secara signiﬁkan pada dosis terapi, risiko terjadinya iritasi, erosi, dan perdarahan saluran cerna jauh lebih rendah dibandingkan NSAID nonselektif. Oleh karena itu, celecoxib menjadi pilihan paling tepat bagi pasien dewasa muda tanpa penyakit kardiovaskular yang memiliki riwayat gastritis.",
+      "mekanisme": "Celecoxib merupakan obat antiinﬂamasi nonsteroid (NSAID) penghambat selektif enzim siklooksigenase-2 (COX-2) yang efektif meredakan nyeri dan inﬂamasi pascatrauma tumpul. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Enzim COX-1 berperan penting dalam mensintesis prostaglandin gastroprotektif (PGE2 dan PGI2) yang menjaga sekresi mukus, bikarbonat, dan aliran darah mukosa lambung. Karena celecoxib tidak menghambat COX-1 secara signiﬁkan pada dosis terapi, risiko terjadinya iritasi, erosi, dan perdarahan saluran cerna jauh lebih rendah dibandingkan NSAID nonselektif. Oleh karena itu, celecoxib menjadi pilihan paling tepat bagi pasien dewasa muda tanpa penyakit kardiovaskular yang memiliki riwayat gastritis.",
       "eliminasi": "Opsi A: Salah. Asam mefenamat adalah NSAID nonselektif golongan fenamat yang menghambat COX-1 dan COX-2 sehingga sering menimbulkan iritasi lambung dan diare. Opsi B: Salah. Natrium diklofenak menghambat COX-1 dan COX-2 (sedikit preferensial COX-2) namun tetap memiliki risiko gastropati yang bermakna pada pasien dengan riwayat gastritis. Opsi C: Salah. Kalium diklofenak memiliki proﬁl inhibisi siklooksigenase dan risiko toksisitas gastrointestinal yang serupa dengan natrium diklofenak, hanya berbeda pada kecepatan absorpsi. Opsi D: Salah. Ketoprofen adalah NSAID nonselektif turunan asam propionat yang kuat menghambat COX-1 sehingga berisiko tinggi memicu kekambuhan gastritis dan ulkus peptikum. Opsi E: Benar. Celecoxib menghambat enzim COX-2 secara selektif sehingga tetap memberikan efek analgesik-antiinﬂamasi yang kuat tanpa menghilangkan efek gastroprotektif COX-1.",
       "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36 (Nonsteroidal Anti-Inﬂammatory Drugs); Farmakologi dan Terapi FKUI Ed. 5."
     },
@@ -87944,7 +87944,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Parasetamol",
-      "mekanisme": "Parasetamol (asetaminofen) bekerja menghambat sintesis prostaglandin terutama di susunan saraf pusat dengan efek penghambatan COX perifer yang sangat lemah. Karena tidak menghambat sintesis prostaglandin gastroprotektif di mukosa lambung maupun prostaglandin vasodilator ginjal (PGE2 dan PGI2), parasetamol tidak menyebabkan iritasi lambung serta tidak memicu retensi natrium dan air. Pada pasien lansia dengan hipertensi derajat berat (180/100 mmHg) dan riwayat iritasi lambung, seluruh golongan NSAID berisiko memperburuk hipertensi, Halaman 228 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) menurunkan perfusi ginjal, dan memicu perdarahan saluran cerna. Dengan demikian, parasetamol merupakan analgesik lini pertama yang paling aman untuk pasien ini.",
+      "mekanisme": "Parasetamol (asetaminofen) bekerja menghambat sintesis prostaglandin terutama di susunan saraf pusat dengan efek penghambatan COX perifer yang sangat lemah. Karena tidak menghambat sintesis prostaglandin gastroprotektif di mukosa lambung maupun prostaglandin vasodilator ginjal (PGE2 dan PGI2), parasetamol tidak menyebabkan iritasi lambung serta tidak memicu retensi natrium dan air. Pada pasien lansia dengan hipertensi derajat berat (180/100 mmHg) dan riwayat iritasi lambung, seluruh golongan NSAID berisiko memperburuk hipertensi, Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) menurunkan perfusi ginjal, dan memicu perdarahan saluran cerna. Dengan demikian, parasetamol merupakan analgesik lini pertama yang paling aman untuk pasien ini.",
       "eliminasi": "Opsi A: Salah. Meskipun meloksikam bersifat preferensial COX-2, pada pasien lansia dengan hipertensi berat (180/100 mmHg) obat ini tetap dapat menyebabkan retensi cairan, meningkatkan tekanan darah, dan berisiko kardiovaskular-renal. Opsi B: Benar. Parasetamol aman bagi mukosa lambung dan tidak mengganggu regulasi tekanan darah maupun aliran darah ginjal pada pasien hipertensi lansia. Opsi C: Salah. Ketoprofen adalah NSAID nonselektif yang berisiko tinggi menimbulkan gastropati dan memperburuk hipertensi melalui inhibisi prostaglandin ginjal. Opsi D: Salah. Indometasin merupakan penghambat COX-1 yang sangat kuat dengan insidensi efek samping gastrointestinal, ginjal, dan SSP yang tinggi, terutama pada usia lanjut. Opsi E: Salah. Asam mefenamat termasuk NSAID nonselektif yang dapat mengiritasi lambung serta menaikkan tekanan darah pada pasien hipertensi.",
       "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36; Farmakologi dan Terapi FKUI Ed. 5."
     },
@@ -87970,7 +87970,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Absorpsi Meloksikam akan meningkat karena pH lambung semakin asam",
-      "mekanisme": "Meloksikam, sebagaimana sebagian besar obat golongan NSAID (turunan enolik/oksikam), bersifat asam lemah dengan nilai pKa sekitar 4,08. Berdasarkan persamaan Henderson- Hasselbalch, obat asam lemah yang berada dalam lingkungan sangat asam seperti lambung saat perut kosong (pH 1–2) akan dominan berada dalam bentuk tidak terionisasi (protonated/HA) yang bersifat lipoﬁlik. Bentuk tidak terionisasi tersebut lebih mudah menembus membran lipid sel epitel mukosa lambung melalui difusi pasif sehingga kecepatan absorpsinya di lambung meningkat. Meskipun secara farmakokinetik absorpsi meningkat saat perut kosong, secara klinis NSAID sering dianjurkan diminum sesudah makan untuk mengurangi iritasi lokal pada mukosa gaster. Halaman 229 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Meloksikam, sebagaimana sebagian besar obat golongan NSAID (turunan enolik/oksikam), bersifat asam lemah dengan nilai pKa sekitar 4,08. Berdasarkan persamaan Henderson- Hasselbalch, obat asam lemah yang berada dalam lingkungan sangat asam seperti lambung saat perut kosong (pH 1–2) akan dominan berada dalam bentuk tidak terionisasi (protonated/HA) yang bersifat lipoﬁlik. Bentuk tidak terionisasi tersebut lebih mudah menembus membran lipid sel epitel mukosa lambung melalui difusi pasif sehingga kecepatan absorpsinya di lambung meningkat. Meskipun secara farmakokinetik absorpsi meningkat saat perut kosong, secara klinis NSAID sering dianjurkan diminum sesudah makan untuk mengurangi iritasi lokal pada mukosa gaster. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Benar. Pada pH lambung yang asam (pH < pKa), obat asam lemah seperti meloksikam lebih banyak berada dalam bentuk tidak terionisasi sehingga lebih mudah berdifusi menembus membran mukosa lambung. Opsi B: Salah. Justru pada pH lambung yang asam, absorpsi pasif obat asam lemah dapat berlangsung dengan baik karena fraksi non-ioniknya tinggi. Opsi C: Salah. Ketiadaan makanan justru mempercepat pengosongan lambung dan menjaga pH tetap asam sehingga tidak menurunkan absorpsi meloksikam. Opsi D: Salah. Pada pH asam, asam lemah justru sedikit terionisasi (dominan bentuk tidak terionisasi); ionisasi tinggi baru terjadi pada lingkungan basa (pH > pKa). Opsi E: Salah. Waktu pemberian pagi hari tidak menurunkan absorpsi meloksikam secara farmakokinetik.",
       "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout & Farmakokinetik Dasar; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 1 & Chapter 36; Farmakologi dan Terapi FKUI Ed. 5."
     },
@@ -87999,7 +87999,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Menghambat aktivasi/kerja enzim siklooksigenase",
       "mekanisme": "Obat golongan NSAID bekerja terutama dengan menghambat aktivitas enzim siklooksigenase (COX-1 dan/atau COX-2) yang mengkatalisis konversi asam arakidonat menjadi prostaglandin G2 (PGG2) dan prostaglandin H2 (PGH2). Penghambatan enzim ini menurunkan pembentukan mediator inﬂamasi prostaglandin (terutama PGE2 dan PGI2) serta tromboksan A2, sehingga menghasilkan efek analgesik, antipiretik, dan antiinﬂamasi. Penting dibedakan bahwa NSAID menghambat kerja (aktivitas katalitik) enzim siklooksigenase secara langsung, bukan menghambat sintesis protein enzim tersebut di tingkat transkripsi gen seperti glukokortikoid.",
-      "eliminasi": "Opsi A: Benar. NSAID bekerja sebagai inhibitor kompetitif reversibel (atau ireversibel pada aspirin) terhadap aktivitas katalitik enzim siklooksigenase (COX). Opsi B: Salah. Penghambatan sintesis (ekspresi) enzim COX-2 pada tingkat transkripsi gen merupakan mekanisme kerja glukokortikoid, bukan NSAID. Halaman 230 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah. NSAID menghambat pembentukan prostaglandin di hulu, bukan memblok reseptor prostaglandin E2 (EP) secara langsung. Opsi D: Salah. Penghambatan enzim 5-lipooksigenase (penghambat sintesis leukotrien) merupakan mekanisme kerja zileuton, bukan NSAID. Opsi E: Salah. Penghambatan kanal natrium voltage-gated merupakan mekanisme kerja obat anestetik lokal dan beberapa antikonvulsan.",
+      "eliminasi": "Opsi A: Benar. NSAID bekerja sebagai inhibitor kompetitif reversibel (atau ireversibel pada aspirin) terhadap aktivitas katalitik enzim siklooksigenase (COX). Opsi B: Salah. Penghambatan sintesis (ekspresi) enzim COX-2 pada tingkat transkripsi gen merupakan mekanisme kerja glukokortikoid, bukan NSAID. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah. NSAID menghambat pembentukan prostaglandin di hulu, bukan memblok reseptor prostaglandin E2 (EP) secara langsung. Opsi D: Salah. Penghambatan enzim 5-lipooksigenase (penghambat sintesis leukotrien) merupakan mekanisme kerja zileuton, bukan NSAID. Opsi E: Salah. Penghambatan kanal natrium voltage-gated merupakan mekanisme kerja obat anestetik lokal dan beberapa antikonvulsan.",
       "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36; Farmakologi dan Terapi FKUI Ed. 5."
     },
     "id": "Q3633"
@@ -88025,7 +88025,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "NSAID dapat menghilangkan keluhan nyeri kepala akibat vasodilatasi (karena paparan sinar matahari)",
       "mekanisme": "Nyeri kepala yang timbul setelah paparan panas atau sinar matahari yang intens berkaitan dengan vasodilatasi pembuluh darah intrakranial serta sensitisasi nosiseptor perivaskular yang dimediasi oleh prostaglandin. Obat golongan NSAID menghambat enzim siklooksigenase sehingga menurunkan produksi prostaglandin vasodilator dan mengurangi sensitisasi ujung saraf nyeri. Efek analgesik NSAID bekerja efektif pada nyeri nosiseptif intensitas ringan hingga sedang, termasuk nyeri kepala vaskular, tanpa mensyaratkan adanya luka terbuka atau trauma jaringan. Oleh karena itu, NSAID dapat meredakan keluhan nyeri kepala pada pasien ini secara efektif.",
-      "eliminasi": "Opsi A: Salah. NSAID tetap efektif meredakan nyeri kepala non-traumatik karena sintesis prostaglandin berperan dalam vasodilatasi dan sensitisasi nyeri meskipun tidak terdapat luka ﬁsik. Opsi B: Salah. NSAID justru mengurangi sintesis prostaglandin vasodilator sehingga membantu meredakan nyeri kepala vaskular, bukan memperberat vasodilatasi. Opsi C: Benar. Dengan menghambat sintesis prostaglandin, NSAID mengurangi vasodilatasi vaskular yang dipicu paparan panas/sinar matahari serta menekan sensitisasi reseptor nyeri. Opsi D: Salah. Penggunaan NSAID tidak terbatas pada kondisi pelepasan fosfolipid akibat kerusakan mekanis semata. Halaman 231 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah. NSAID cenderung menyebabkan retensi cairan dan meningkatkan tekanan darah, bukan menurunkan tekanan darah.",
+      "eliminasi": "Opsi A: Salah. NSAID tetap efektif meredakan nyeri kepala non-traumatik karena sintesis prostaglandin berperan dalam vasodilatasi dan sensitisasi nyeri meskipun tidak terdapat luka ﬁsik. Opsi B: Salah. NSAID justru mengurangi sintesis prostaglandin vasodilator sehingga membantu meredakan nyeri kepala vaskular, bukan memperberat vasodilatasi. Opsi C: Benar. Dengan menghambat sintesis prostaglandin, NSAID mengurangi vasodilatasi vaskular yang dipicu paparan panas/sinar matahari serta menekan sensitisasi reseptor nyeri. Opsi D: Salah. Penggunaan NSAID tidak terbatas pada kondisi pelepasan fosfolipid akibat kerusakan mekanis semata. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah. NSAID cenderung menyebabkan retensi cairan dan meningkatkan tekanan darah, bukan menurunkan tekanan darah.",
       "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36; Farmakologi dan Terapi FKUI Ed. 5."
     },
     "id": "Q3634"
@@ -88055,7 +88055,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Etoricoxib",
       "mekanisme": "Etoricoxib merupakan NSAID penghambat COX-2 selektif generasi kedua (golongan coxib) dengan rasio selektivitas terhadap COX-2 yang sangat tinggi dibandingkan COX-1. Penghambatan selektif pada COX-2 menekan produksi prostaglandin proinﬂamasi di jaringan sendi lutut sambil mempertahankan fungsi ﬁsiologis COX-1 dalam memproteksi mukosa lambung dan agregasi trombosit. Dibandingkan NSAID nonselektif seperti piroxicam, ibuprofen, asam mefenamat, maupun diklofenak, etoricoxib memberikan insidensi tukak dan perdarahan saluran cerna yang jauh lebih rendah. Penggunaan etoricoxib tetap perlu memperhatikan status kardiovaskular pasien karena efek trombotik golongan coxib.",
       "eliminasi": "Opsi A: Salah. Piroxicam adalah NSAID nonselektif golongan oksikam dengan waktu paruh sangat panjang dan risiko tukak/perdarahan saluran cerna yang tinggi. Opsi B: Salah. Ibuprofen adalah NSAID nonselektif turunan asam propionat yang tetap menghambat COX-1 sehingga dapat mengiritasi lambung pada penderita gastritis. Opsi C: Benar. Etoricoxib adalah penghambat COX-2 selektif sehingga memiliki proﬁl keamanan saluran cerna paling baik di antara seluruh pilihan yang tersedia. Opsi D: Salah. Asam mefenamat adalah NSAID nonselektif yang sering menyebabkan gangguan saluran cerna berupa dispepsia, gastritis, dan diare. Opsi E: Salah. Natrium diklofenak tetap menghambat COX-1 secara bermakna sehingga berisiko memicu kekambuhan gastritis dan gastropati NSAID.",
-      "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36; Farmakologi dan Terapi FKUI Ed. 5. Halaman 232 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36; Farmakologi dan Terapi FKUI Ed. 5. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3635"
   },
@@ -88083,7 +88083,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "(1), (3)",
       "mekanisme": "Ibuprofen bekerja efektif sebagai analgesik dan antiinﬂamasi dengan menghambat enzim siklooksigenase sehingga rasa nyeri dan radang pada lutut dapat mereda (pernyataan 1 benar). Namun, ibuprofen dan glibenclamide sama-sama merupakan obat yang berikatan sangat kuat dengan albumin plasma (>90%) dan sebagian dimetabolisme oleh enzim CYP2C9 di hepar. Pemberian bersamaan menyebabkan interaksi farmakokinetik berupa pergeseran ikatan protein plasma (protein binding displacement) serta inhibisi metabolisme/ekskresi sulfonilurea, yang meningkatkan fraksi glibenclamide bebas di sirkulasi. Peningkatan kadar glibenclamide bebas memicu pelepasan insulin berlebihan sehingga pasien berisiko mengalami hipoglikemia (pernyataan 3 benar).",
-      "eliminasi": "Opsi A: Salah. Pernyataan (2) salah karena interaksi ibuprofen dengan glibenclamide justru menurunkan kadar gula darah (hipoglikemia), bukan menaikkannya. Opsi B: Benar. Pernyataan (1) dan (3) tepat karena ibuprofen menghilangkan nyeri sendi sekaligus berinteraksi dengan glibenclamide sehingga meningkatkan risiko hipoglikemia. Opsi C: Salah. Pernyataan (2) dan (4) salah karena kadar gula darah justru turun dan kombinasi ini tidak aman tanpa pemantauan glukosa ketat. Opsi D: Salah. Kombinasi ibuprofen dan glibenclamide tidak dapat dikatakan sangat aman karena adanya risiko interaksi obat yang memicu hipoglikemia. Opsi E: Salah. Pernyataan (2) dan (4) bertentangan dengan mekanisme interaksi farmakokinetik antara NSAID dan sulfonilurea. Halaman 233 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Pernyataan (2) salah karena interaksi ibuprofen dengan glibenclamide justru menurunkan kadar gula darah (hipoglikemia), bukan menaikkannya. Opsi B: Benar. Pernyataan (1) dan (3) tepat karena ibuprofen menghilangkan nyeri sendi sekaligus berinteraksi dengan glibenclamide sehingga meningkatkan risiko hipoglikemia. Opsi C: Salah. Pernyataan (2) dan (4) salah karena kadar gula darah justru turun dan kombinasi ini tidak aman tanpa pemantauan glukosa ketat. Opsi D: Salah. Kombinasi ibuprofen dan glibenclamide tidak dapat dikatakan sangat aman karena adanya risiko interaksi obat yang memicu hipoglikemia. Opsi E: Salah. Pernyataan (2) dan (4) bertentangan dengan mekanisme interaksi farmakokinetik antara NSAID dan sulfonilurea. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36 & Chapter 41; Farmakologi dan Terapi FKUI Ed. 5."
     },
     "id": "Q3636"
@@ -88109,7 +88109,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "(2), (4)",
       "mekanisme": "Gejala nyeri hebat, bengkak, kemerahan pada sendi metatarsofalangeal I (podagra) disertai hiperurisemia (9,2 mg/dL) merupakan gambaran klasik serangan gout artritis akut. Tujuan utama terapi gout akut adalah meredakan inﬂamasi dan nyeri secepat mungkin menggunakan obat lini pertama, yaitu NSAID dosis penuh/besar dalam waktu singkat (misalnya indometasin, naproksen, atau diklofenak) atau kolkisin yang menghambat polimerisasi mikrotubulus dan migrasi leukosit (pernyataan 2 dan 4 benar). Sebaliknya, allopurinol tidak boleh dimulai saat serangan akut karena ﬂuktuasi kadar asam urat serum yang mendadak dapat memobilisasi kristal urat dan memperberat atau memperpanjang serangan inﬂamasi. Kortikosteroid sistemik umumnya dicadangkan sebagai alternatif bila terdapat kontraindikasi terhadap NSAID dan kolkisin, bukan diberikan sebagai dosis besar rutin.",
-      "eliminasi": "Opsi A: Salah. Pernyataan (1) salah karena allopurinol adalah terapi penurun asam urat (urate- lowering therapy) untuk fase interkritikal/kronis, bukan lini pertama saat serangan akut. Opsi B: Salah. Pernyataan (1) salah karena memulai allopurinol pada serangan akut dapat memperparah inﬂamasi sendi. Opsi C: Benar. Pernyataan (2) NSAID dosis penuh jangka pendek dan (4) kolkisin merupakan terapi standar lini pertama pada serangan gout artritis akut. Opsi D: Salah. Selain kolkisin, NSAID dosis besar dalam waktu singkat (2) juga merupakan terapi pilihan utama gout akut. Opsi E: Salah. Allopurinol (1) tidak diberikan untuk memulai terapi pada fase serangan akut gout. Halaman 234 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Pernyataan (1) salah karena allopurinol adalah terapi penurun asam urat (urate- lowering therapy) untuk fase interkritikal/kronis, bukan lini pertama saat serangan akut. Opsi B: Salah. Pernyataan (1) salah karena memulai allopurinol pada serangan akut dapat memperparah inﬂamasi sendi. Opsi C: Benar. Pernyataan (2) NSAID dosis penuh jangka pendek dan (4) kolkisin merupakan terapi standar lini pertama pada serangan gout artritis akut. Opsi D: Salah. Selain kolkisin, NSAID dosis besar dalam waktu singkat (2) juga merupakan terapi pilihan utama gout akut. Opsi E: Salah. Allopurinol (1) tidak diberikan untuk memulai terapi pada fase serangan akut gout. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36 (Drugs Used in Gout); Farmakologi dan Terapi FKUI Ed. 5."
     },
     "id": "Q3637"
@@ -88137,7 +88137,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Allopurinol",
       "mekanisme": "Pasien berada pada fase interkritikal gout, yakni kondisi setelah tanda inﬂamasi akut mereda namun kadar asam urat serum masih sangat tinggi (10 mg/dL). Pada fase ini, fokus tata laksana adalah terapi penurun kadar asam urat (urate-lowering therapy) jangka panjang untuk mencegah serangan berulang, pembentukan tofus, dan kerusakan sendi. Allopurinol merupakan obat lini pertama penurun asam urat yang bekerja menghambat enzim xantin oksidase secara kompetitif sehingga menurunkan konversi hipoxantin dan xantin menjadi asam urat. Obat antiinﬂamasi seperti ibuprofen, metilprednisolon, atau kolkisin bukan merupakan terapi utama untuk menurunkan kadar asam urat darah.",
       "eliminasi": "Opsi A: Benar. Allopurinol menghambat xantin oksidase sehingga secara efektif menurunkan produksi dan kadar asam urat serum pada fase non-akut/interkritikal. Opsi B: Salah. Metilprednisolon adalah kortikosteroid antiinﬂamasi yang hanya digunakan untuk meredakan peradangan pada serangan gout akut, bukan untuk menurunkan kadar asam urat. Opsi C: Salah. Glukosamin adalah suplemen untuk osteoartritis dan tidak memiliki efek menurunkan kadar asam urat maupun mengatasi gout. Opsi D: Salah. Ibuprofen adalah NSAID untuk meredakan nyeri dan inﬂamasi saat serangan akut, tidak menurunkan produksi atau kadar asam urat. Opsi E: Salah. Kolkisin digunakan untuk mengatasi serangan akut atau sebagai proﬁlaksis ﬂare saat inisiasi allopurinol, bukan sebagai obat penurun kadar asam urat.",
-      "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36 (Drugs Used in Gout); Farmakologi dan Terapi FKUI Ed. 5. Halaman 235 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36 (Drugs Used in Gout); Farmakologi dan Terapi FKUI Ed. 5. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3638"
   },
@@ -88163,7 +88163,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "(2), (4)",
       "mekanisme": "Kondisi pasien menunjukkan serangan akut artritis gout (podagra) yang memerlukan pengendalian inﬂamasi sendi segera. Ketoprofen merupakan NSAID poten yang menghambat enzim siklooksigenase dan mengurangi sintesis prostaglandin inﬂamasi di rongga sendi (pernyataan 2 benar), sedangkan kolkisin menghambat polimerisasi tubulin sehingga menekan kemotaksis dan fagositosis kristal monosodium urat oleh neutroﬁl (pernyataan 4 benar). Allopurinol tidak boleh diinisiasi saat serangan akut karena perubahan mendadak kadar urat memicu eksaserbasi inﬂamasi. Sementara itu, parasetamol tidak memiliki efek antiinﬂamasi perifer yang bermakna sehingga tidak adekuat untuk menghentikan proses radang hebat pada gout akut.",
       "eliminasi": "Opsi A: Salah. Allopurinol (1) tidak dimulai saat fase akut dan parasetamol (3) tidak memiliki aktivitas antiinﬂamasi yang memadai untuk gout akut. Opsi B: Salah. Baik allopurinol (1) maupun parasetamol (3) bukan pilihan rasional untuk meredakan inﬂamasi serangan gout akut. Opsi C: Benar. Ketoprofen (NSAID) dan kolkisin merupakan obat pilihan rasional untuk menekan inﬂamasi dan nyeri pada serangan gout artritis akut. Opsi D: Salah. Selain kolkisin (4), NSAID seperti ketoprofen (2) juga merupakan terapi rasional lini pertama pada gout akut. Opsi E: Salah. Pernyataan (1) dan (3) tidak tepat untuk penatalaksanaan serangan gout akut.",
-      "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36; Farmakologi dan Terapi FKUI Ed. 5. Halaman 236 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36; Farmakologi dan Terapi FKUI Ed. 5. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3639"
   },
@@ -88190,7 +88190,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Meloksikam",
       "mekanisme": "Pada serangan gout artritis akut, terapi yang diperlukan adalah agen antiinﬂamasi untuk meredakan radang sendi secepat mungkin. Di antara kelima pilihan obat, hanya meloksikam yang merupakan obat golongan NSAID dengan efek antiinﬂamasi poten; terlebih lagi, meloksikam bersifat penghambat preferensial COX-2 sehingga lebih ramah terhadap mukosa lambung pasien yang memiliki riwayat gastritis dibandingkan NSAID nonselektif. Allopurinol, sulﬁnpirazon, dan probenesid seluruhnya merupakan obat penurun kadar asam urat (urate- lowering therapy) yang tidak memiliki efek antiinﬂamasi dan justru dapat memperpanjang serangan jika dimulai saat fase akut. Adapun parasetamol tidak memiliki efek antiinﬂamasi perifer yang cukup untuk mengatasi gout akut.",
       "eliminasi": "Opsi A: Salah. Allopurinol adalah inhibitor xantin oksidase untuk terapi kronis/interkritikal dan tidak boleh dimulai saat serangan gout akut. Opsi B: Salah. Sulﬁnpirazon adalah obat urikosurik yang tidak memiliki efek antiinﬂamasi dan tidak digunakan untuk mengatasi serangan gout akut. Opsi C: Salah. Probenesid adalah obat urikosurik untuk terapi hiperurisemia kronis dan kontraindikasi dimulai pada serangan akut. Opsi D: Benar. Meloksikam adalah satu-satunya NSAID antiinﬂamasi dalam pilihan dan sifat preferensial COX-2-nya memberikan tolerabilitas lambung lebih baik pada pasien gastritis. Opsi E: Salah. Parasetamol hanya bersifat analgesik-antipiretik lemah tanpa efek antiinﬂamasi perifer yang memadai untuk inﬂamasi gout akut.",
-      "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36; Farmakologi dan Terapi FKUI Ed. 5. Halaman 237 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36; Farmakologi dan Terapi FKUI Ed. 5. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3640"
   },
@@ -88228,7 +88228,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "NSAID & Gout",
     "subtopic": null,
-    "question": "Xeno mengalami hiperurisemia dan juga menderita batu ginjal. Obat untuk menurunkan kadar asam urat yang harus dihindari adalah: Halaman 238 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Xeno mengalami hiperurisemia dan juga menderita batu ginjal. Obat untuk menurunkan kadar asam urat yang harus dihindari adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Probenesid",
       "B. Asam mefenamat",
@@ -88259,7 +88259,7 @@ window.QUESTION_BANK = [
       "A. Natrium diklofenak",
       "B. Aspirin",
       "C. Oxaprozin",
-      "D. Indometasin Halaman 239 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "D. Indometasin Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "E. Naproxen"
     ],
     "answer": 1,
@@ -88293,7 +88293,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Hepatotoksisitas",
-      "mekanisme": "Efek samping utama dan paling berbahaya dari parasetamol (asetaminofen), terutama pada dosis berlebih atau toksik, adalah hepatotoksisitas hingga nekrosis hati akut. Pada dosis terapi, Halaman 240 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) sebagian besar parasetamol dimetabolisme melalui jalur glukuronidasi dan sulfasi, sedangkan sebagian kecil dioksidasi oleh enzim CYP2E1 menjadi metabolit reaktif N-asetil-p- benzokuinonimin (NAPQI) yang segera didetoksiﬁkasi oleh glutation hepatik. Ketika dosis parasetamol melebihi kapasitas konjugasi dan cadangan glutation habis, NAPQI berikatan kovalen dengan makromolekul hepatosit sehingga memicu stres oksidatif dan nekrosis sentrilobular hepar. Oleh karena itu, penentuan dosis sesuai berat badan sangat krusial pada pasien anak.",
+      "mekanisme": "Efek samping utama dan paling berbahaya dari parasetamol (asetaminofen), terutama pada dosis berlebih atau toksik, adalah hepatotoksisitas hingga nekrosis hati akut. Pada dosis terapi, Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) sebagian besar parasetamol dimetabolisme melalui jalur glukuronidasi dan sulfasi, sedangkan sebagian kecil dioksidasi oleh enzim CYP2E1 menjadi metabolit reaktif N-asetil-p- benzokuinonimin (NAPQI) yang segera didetoksiﬁkasi oleh glutation hepatik. Ketika dosis parasetamol melebihi kapasitas konjugasi dan cadangan glutation habis, NAPQI berikatan kovalen dengan makromolekul hepatosit sehingga memicu stres oksidatif dan nekrosis sentrilobular hepar. Oleh karena itu, penentuan dosis sesuai berat badan sangat krusial pada pasien anak.",
       "eliminasi": "Opsi A: Salah. Parasetamol tidak menyebabkan neurotoksisitas sebagai efek samping utamanya. Opsi B: Salah. Gastropati merupakan efek samping khas NSAID nonselektif penghambat COX-1, bukan parasetamol. Opsi C: Salah. Nefrotoksisitas jarang terjadi pada monoterapi parasetamol dosis terapi (lebih sering pada penyalahgunaan kombinasi analgesik jangka panjang). Opsi D: Benar. Hepatotoksisitas akibat akumulasi metabolit toksik NAPQI merupakan efek toksik utama parasetamol yang paling perlu diwaspadai. Opsi E: Salah. Limfadenopati bukan merupakan efek samping dari penggunaan parasetamol.",
       "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36; Farmakologi dan Terapi FKUI Ed. 5."
     },
@@ -88320,7 +88320,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "200 mg",
-      "mekanisme": "Dosis antipiretik ibuprofen pediatrik standar berkisar antara 5–10 mg/kgBB per kali pemberian setiap 6–8 jam, dengan dosis maksimal harian 40 mg/kgBB/hari. Dengan berat badan pasien 20 kg dan regimen dosis yang ditentukan sebesar 10 mg/kgBB/kali, maka perhitungan dosis sekali minum adalah 20 kg × 10 mg/kgBB = 200 mg. Dosis 200 mg ini masih berada dalam batas aman dan efektif untuk menurunkan demam tinggi pada anak usia sekolah. Penulisan resep yang akurat berdasarkan berat badan sangat penting untuk mencegah dosis subterapeutik maupun risiko toksisitas gastrointestinal dan ginjal akibat NSAID. Halaman 241 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Dosis antipiretik ibuprofen pediatrik standar berkisar antara 5–10 mg/kgBB per kali pemberian setiap 6–8 jam, dengan dosis maksimal harian 40 mg/kgBB/hari. Dengan berat badan pasien 20 kg dan regimen dosis yang ditentukan sebesar 10 mg/kgBB/kali, maka perhitungan dosis sekali minum adalah 20 kg × 10 mg/kgBB = 200 mg. Dosis 200 mg ini masih berada dalam batas aman dan efektif untuk menurunkan demam tinggi pada anak usia sekolah. Penulisan resep yang akurat berdasarkan berat badan sangat penting untuk mencegah dosis subterapeutik maupun risiko toksisitas gastrointestinal dan ginjal akibat NSAID. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah. 50 mg setara dengan 2,5 mg/kgBB sehingga terlalu rendah (subterapeutik) untuk anak dengan berat badan 20 kg. Opsi B: Salah. 100 mg setara dengan 5 mg/kgBB, tidak sesuai dengan instruksi dosis 10 mg/kgBB/kali pada soal. Opsi C: Benar. Hasil perkalian 20 kg × 10 mg/kgBB menghasilkan dosis tepat sebesar 200 mg sekali minum. Opsi D: Salah. 400 mg setara dengan 20 mg/kgBB/kali, yaitu dua kali lipat dari dosis yang diminta dan berisiko menimbulkan efek samping. Opsi E: Salah. 500 mg setara dengan 25 mg/kgBB/kali, melebihi rentang dosis tunggal anak yang aman.",
       "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout & Peresepan Rasional; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36; Farmakologi dan Terapi FKUI Ed. 5."
     },
@@ -88349,7 +88349,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "(2), (4)",
-      "mekanisme": "Ketoprofen merupakan NSAID nonselektif yang menghambat enzim siklooksigenase sehingga efektif meredakan nyeri dan inﬂamasi pada sendi lutut (pernyataan 4 benar). Namun, secara farmakodinamik ketoprofen berinteraksi antagonis dengan captopril (ACE inhibitor). Captopril menurunkan tekanan darah sebagian melalui akumulasi bradikinin yang merangsang sintesis prostaglandin vasodilator (PGE2 dan PGI2) di ginjal dan pembuluh darah. Penghambatan sintesis prostaglandin oleh ketoprofen meniadakan vasodilatasi arteriol aferen ginjal, memicu retensi natrium dan air, serta melemahkan efek antihipertensi captopril sehingga tekanan darah tetap tinggi atau meningkat (pernyataan 2 benar). Halaman 242 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Ketoprofen merupakan NSAID nonselektif yang menghambat enzim siklooksigenase sehingga efektif meredakan nyeri dan inﬂamasi pada sendi lutut (pernyataan 4 benar). Namun, secara farmakodinamik ketoprofen berinteraksi antagonis dengan captopril (ACE inhibitor). Captopril menurunkan tekanan darah sebagian melalui akumulasi bradikinin yang merangsang sintesis prostaglandin vasodilator (PGE2 dan PGI2) di ginjal dan pembuluh darah. Penghambatan sintesis prostaglandin oleh ketoprofen meniadakan vasodilatasi arteriol aferen ginjal, memicu retensi natrium dan air, serta melemahkan efek antihipertensi captopril sehingga tekanan darah tetap tinggi atau meningkat (pernyataan 2 benar). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah. Pernyataan (1) dan (3) salah karena kombinasi NSAID dengan ACE inhibitor justru menurunkan efektivitas antihipertensi, sementara ketoprofen tetap meredakan nyeri lutut. Opsi B: Salah. Pernyataan (1) dan (3) bertentangan dengan efek farmakologis ketoprofen. Opsi C: Benar. Pernyataan (2) dan (4) tepat: ketoprofen menghilangkan nyeri sendi namun menumpulkan efek antihipertensi captopril sehingga tekanan darah meningkat/tetap tinggi. Opsi D: Salah. Mengabaikan efek interaksi farmakodinamik berupa peningkatan tekanan darah akibat penghambatan prostaglandin ginjal (2). Opsi E: Salah. Pernyataan (1) dan (3) kontradiktif dengan pernyataan (2) dan (4).",
       "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36 & Chapter 11; Farmakologi dan Terapi FKUI Ed. 5."
     },
@@ -88377,7 +88377,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "(4) saja",
-      "mekanisme": "Penggunaan seluruh obat golongan NSAID, termasuk asam mefenamat dan ketoprofen, dikontraindikasikan pada kehamilan trimester ketiga (usia kehamilan >30 minggu, termasuk 35 minggu). Prostaglandin (PGE2 dan PGF2α) berperan vital dalam mempertahankan patensi duktus arteriosus janin serta menginduksi pematangan serviks dan kontraksi miometrium saat persalinan. Penghambatan sintesis prostaglandin oleh NSAID pada akhir kehamilan berisiko menyebabkan penutupan prematur duktus arteriosus (berujung pada hipertensi pulmonal persisten neonatus), oligohidramnion, serta penundaan atau pemanjangan proses persalinan (prolonged labor) akibat penurunan kontraksi uterus (pernyataan 4 benar). Mengganti asam Halaman 243 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) mefenamat dengan ketoprofen tidak menyelesaikan masalah karena keduanya memiliki mekanisme inhibisi COX yang sama.",
+      "mekanisme": "Penggunaan seluruh obat golongan NSAID, termasuk asam mefenamat dan ketoprofen, dikontraindikasikan pada kehamilan trimester ketiga (usia kehamilan >30 minggu, termasuk 35 minggu). Prostaglandin (PGE2 dan PGF2α) berperan vital dalam mempertahankan patensi duktus arteriosus janin serta menginduksi pematangan serviks dan kontraksi miometrium saat persalinan. Penghambatan sintesis prostaglandin oleh NSAID pada akhir kehamilan berisiko menyebabkan penutupan prematur duktus arteriosus (berujung pada hipertensi pulmonal persisten neonatus), oligohidramnion, serta penundaan atau pemanjangan proses persalinan (prolonged labor) akibat penurunan kontraksi uterus (pernyataan 4 benar). Mengganti asam Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) mefenamat dengan ketoprofen tidak menyelesaikan masalah karena keduanya memiliki mekanisme inhibisi COX yang sama.",
       "eliminasi": "Opsi A: Salah. Pernyataan (1), (2), dan (3) seluruhnya salah karena baik asam mefenamat maupun ketoprofen sama-sama merupakan NSAID yang berbahaya pada trimester ketiga. Opsi B: Salah. Pernyataan (1) dan (3) salah karena NSAID tidak aman bagi janin di trimester akhir dan mengganggu kontraksi uterus. Opsi C: Salah. Pernyataan (2) salah karena ketoprofen juga menghambat COX sehingga tetap berisiko menutup duktus arteriosus janin secara prematur. Opsi D: Benar. Hanya pernyataan (4) yang tepat: inhibisi prostaglandin oleh asam mefenamat menurunkan kontraktilitas uterus sehingga berisiko menyebabkan prolonged labor. Opsi E: Salah. Pernyataan (1), (2), dan (3) bertentangan dengan prinsip keamanan NSAID pada kehamilan trimester ketiga.",
       "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36; Farmakologi dan Terapi FKUI Ed. 5."
     },
@@ -88405,7 +88405,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Parasetamol",
-      "mekanisme": "Demam tifoid (infeksi Salmonella enterica serovar Typhi) secara patologis menyebabkan hiperplasia dan ulserasi plak Peyer di ileum terminal yang membawa risiko komplikasi perdarahan dan perforasi saluran cerna. Parasetamol merupakan antipiretik pilihan utama karena bekerja menurunkan set-point termoregulasi di hipotalamus melalui inhibisi sintesis prostaglandin sentral tanpa menghambat COX-1 di mukosa saluran cerna maupun trombosit. Sebaliknya, obat golongan NSAID nonselektif dapat mengiritasi mukosa gastrointestinal, memperberat ulserasi usus, serta menghambat agregasi trombosit sehingga meningkatkan risiko perdarahan saluran cerna yang fatal. Oleh karena itu, parasetamol adalah pilihan paling aman untuk menurunkan demam pada pasien demam tifoid. Halaman 244 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Demam tifoid (infeksi Salmonella enterica serovar Typhi) secara patologis menyebabkan hiperplasia dan ulserasi plak Peyer di ileum terminal yang membawa risiko komplikasi perdarahan dan perforasi saluran cerna. Parasetamol merupakan antipiretik pilihan utama karena bekerja menurunkan set-point termoregulasi di hipotalamus melalui inhibisi sintesis prostaglandin sentral tanpa menghambat COX-1 di mukosa saluran cerna maupun trombosit. Sebaliknya, obat golongan NSAID nonselektif dapat mengiritasi mukosa gastrointestinal, memperberat ulserasi usus, serta menghambat agregasi trombosit sehingga meningkatkan risiko perdarahan saluran cerna yang fatal. Oleh karena itu, parasetamol adalah pilihan paling aman untuk menurunkan demam pada pasien demam tifoid. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah. Ibuprofen adalah NSAID nonselektif yang menghambat COX-1 sehingga dapat mengiritasi mukosa saluran cerna dan mengganggu fungsi trombosit. Opsi B: Benar. Parasetamol efektif sebagai antipiretik sentral tanpa menimbulkan iritasi lambung/usus maupun efek antiplatelet pada pasien demam tifoid. Opsi C: Salah. Diklofenak berisiko menimbulkan ulserasi dan perdarahan gastrointestinal yang berbahaya pada infeksi tifoid. Opsi D: Salah. Aspirin menghambat COX-1 trombosit secara ireversibel (risiko perdarahan tinggi), mengiritasi saluran cerna, serta berisiko sindrom Reye pada anak/remaja. Opsi E: Salah. Indometasin memiliki toksisitas saluran cerna paling berat di antara NSAID konvensional sehingga sangat tidak dianjurkan.",
       "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36; Farmakologi dan Terapi FKUI Ed. 5."
     },
@@ -88433,7 +88433,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Ibuprofen",
       "mekanisme": "Ibuprofen adalah NSAID golongan turunan asam propionat yang memiliki proﬁl tolerabilitas sangat baik dengan insidensi efek samping susunan saraf pusat (SSP) yang sangat rendah, sehingga aman digunakan oleh pasien yang harus mengemudi jarak jauh. Sebaliknya, indometasin (NSAID golongan turunan asam indol asetat) dikenal luas memiliki frekuensi efek samping SSP yang tinggi (hingga 25–50% pasien), meliputi nyeri kepala frontal hebat, pusing, vertigo, kebingungan, dan rasa mengantuk yang membahayakan keselamatan berkendara. Pilihan lainnya seperti promethazine, diphenhydramine, dan diazepam bukan merupakan obat antiinﬂamasi golongan NSAID sekaligus memiliki efek sedasi SSP yang sangat kuat.",
-      "eliminasi": "Opsi A: Benar. Ibuprofen merupakan NSAID yang efektif sebagai antiinﬂamasi dengan risiko efek samping SSP (pusing/sedasi) yang sangat minimal. Opsi B: Salah. Meskipun termasuk NSAID, indometasin sering menyebabkan efek samping SSP yang dominan seperti pusing, vertigo, nyeri kepala frontal, dan gangguan konsentrasi. Halaman 245 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah. Promethazine adalah antihistamin H1 generasi pertama yang bersifat sangat sedatif dan bukan golongan NSAID. Opsi D: Salah. Diazepam adalah obat sedatif-hipnotik golongan benzodiazepin yang menyebabkan kantuk berat serta bukan golongan NSAID. Opsi E: Salah. Diphenhydramine adalah antihistamin H1 generasi pertama dengan efek sedasi kuat dan bukan golongan NSAID.",
+      "eliminasi": "Opsi A: Benar. Ibuprofen merupakan NSAID yang efektif sebagai antiinﬂamasi dengan risiko efek samping SSP (pusing/sedasi) yang sangat minimal. Opsi B: Salah. Meskipun termasuk NSAID, indometasin sering menyebabkan efek samping SSP yang dominan seperti pusing, vertigo, nyeri kepala frontal, dan gangguan konsentrasi. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah. Promethazine adalah antihistamin H1 generasi pertama yang bersifat sangat sedatif dan bukan golongan NSAID. Opsi D: Salah. Diazepam adalah obat sedatif-hipnotik golongan benzodiazepin yang menyebabkan kantuk berat serta bukan golongan NSAID. Opsi E: Salah. Diphenhydramine adalah antihistamin H1 generasi pertama dengan efek sedasi kuat dan bukan golongan NSAID.",
       "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36; Farmakologi dan Terapi FKUI Ed. 5."
     },
     "id": "Q3649"
@@ -88460,7 +88460,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Celecoxib",
       "mekanisme": "Pada pilihan obat yang seluruhnya merupakan golongan NSAID (tanpa adanya parasetamol), celecoxib menjadi opsi paling aman bagi mukosa lambung pasien lansia dengan riwayat gangguan gaster. Celecoxib merupakan penghambat selektif COX-2 (golongan coxib) yang secara spesiﬁk menekan prostaglandin inﬂamasi tanpa mengganggu sintesis prostaglandin gastroprotektif oleh COX-1. Meskipun meloksikam bersifat preferensial COX-2, pada dosis yang lebih tinggi meloksikam tetap dapat menghambat COX-1 sehingga selektivitas dan keamanan lambungnya masih di bawah celecoxib. Sementara itu, asam mefenamat, indometasin, dan piroxicam adalah NSAID nonselektif dengan risiko tinggi gastropati dan perdarahan saluran cerna pada lansia.",
-      "eliminasi": "Opsi A: Salah. Meloksikam hanya bersifat preferensial COX-2 (bukan selektif murni), sehingga keamanan mukosa lambungnya masih kalah dibandingkan celecoxib. Opsi B: Benar. Celecoxib adalah inhibitor COX-2 selektif sehingga memiliki risiko iritasi, ulkus, dan perdarahan lambung paling rendah di antara kelima NSAID tersebut. Opsi C: Salah. Asam mefenamat adalah NSAID nonselektif yang sering mengiritasi saluran cerna dan tidak aman bagi pasien dengan masalah gaster. Opsi D: Salah. Indometasin merupakan penghambat COX-1 poten dengan risiko tukak lambung dan efek samping SSP sangat tinggi pada lansia. Opsi E: Salah. Piroxicam memiliki waktu paruh sangat panjang dan tercatat sebagai salah satu NSAID dengan risiko perdarahan saluran cerna tertinggi. Halaman 246 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Meloksikam hanya bersifat preferensial COX-2 (bukan selektif murni), sehingga keamanan mukosa lambungnya masih kalah dibandingkan celecoxib. Opsi B: Benar. Celecoxib adalah inhibitor COX-2 selektif sehingga memiliki risiko iritasi, ulkus, dan perdarahan lambung paling rendah di antara kelima NSAID tersebut. Opsi C: Salah. Asam mefenamat adalah NSAID nonselektif yang sering mengiritasi saluran cerna dan tidak aman bagi pasien dengan masalah gaster. Opsi D: Salah. Indometasin merupakan penghambat COX-1 poten dengan risiko tukak lambung dan efek samping SSP sangat tinggi pada lansia. Opsi E: Salah. Piroxicam memiliki waktu paruh sangat panjang dan tercatat sebagai salah satu NSAID dengan risiko perdarahan saluran cerna tertinggi. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah FK UNAIR: NSAID & Antigout; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36; Farmakologi dan Terapi FKUI Ed. 5."
     },
     "id": "Q3650"
@@ -88501,7 +88501,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "NSAID & Gout",
     "subtopic": null,
-    "question": "Efek penggunaan asam mefenamat pada Nava dengan usia kehamilan 35 minggu adalah: (1) Asam mefenamat tidak memengaruhi kandungan Halaman 247 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (2) Asam mefenamat menyebabkan penutupan duktus arteriosus prematur (3) Asam mefenamat meningkatkan kontraksi uterus (4) Asam mefenamat menyebabkan prolonged labor",
+    "question": "Efek penggunaan asam mefenamat pada Nava dengan usia kehamilan 35 minggu adalah: (1) Asam mefenamat tidak memengaruhi kandungan Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (2) Asam mefenamat menyebabkan penutupan duktus arteriosus prematur (3) Asam mefenamat meningkatkan kontraksi uterus (4) Asam mefenamat menyebabkan prolonged labor",
     "options": [
       "A. (1), (2), (3)",
       "B. (1), (3)",
@@ -88540,7 +88540,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Beberapa jam hingga beberapa hari",
       "mekanisme": "Glukokortikoid bekerja terutama melalui mekanisme genomik intraseluler dengan berikatan pada reseptor glukokortikoid (GR) di sitoplasma. Kompleks hormon-reseptor selanjutnya mengalami translokasi ke nukleus, berikatan dengan glucocorticoid response elements (GRE) pada DNA, serta mengatur transkripsi mRNA dan sintesis protein antiinﬂamasi (seperti lipokortin/anexin-1) maupun menekan transkripsi sitokin proinﬂamasi (melalui inhibisi NF-kB dan AP-1). Karena membutuhkan proses transkripsi gen, translasi protein, dan modiﬁkasi respons sel imun, mula kerja efek terapeutik klinis glukokortikoid pada penyakit autoimun seperti SLE baru tercapai dalam beberapa jam hingga beberapa hari setelah dosis pertama.",
-      "eliminasi": "Opsi A: Salah. Mula kerja dalam hitungan milidetik merupakan karakteristik obat yang bekerja langsung pada kanal ion berpintu ligan (ligand-gated ion channels), bukan reseptor intraseluler steroid. Opsi B: Salah. Mula kerja dalam beberapa detik khas untuk aktivasi reseptor terkait protein-G (GPCR) yang mengaktifkan second messenger cepat seperti cAMP atau IP3/DAG. Opsi C: Salah. Meskipun efek nongenomik steroid dosis sangat tinggi dapat terjadi dalam hitungan menit, efek antiinﬂamasi dan imunosupresif utama glukokortikoid pada SLE bersifat genomik dan tidak dicapai dalam beberapa menit. Opsi D: Salah. Rentang 1-2 jam biasanya hanya menggambarkan waktu pencapaian kadar puncak plasma (Tmax) sediaan oral, bukan mula kerja efek terapeutik penuh yang dimediasi regulasi transkripsi gen. Opsi E: Benar. Efek genomik glukokortikoid melalui regulasi transkripsi DNA dan sintesis protein baru memerlukan waktu jeda (lag period) beberapa jam hingga beberapa hari untuk menghasilkan perbaikan klinis. Halaman 249 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Mula kerja dalam hitungan milidetik merupakan karakteristik obat yang bekerja langsung pada kanal ion berpintu ligan (ligand-gated ion channels), bukan reseptor intraseluler steroid. Opsi B: Salah. Mula kerja dalam beberapa detik khas untuk aktivasi reseptor terkait protein-G (GPCR) yang mengaktifkan second messenger cepat seperti cAMP atau IP3/DAG. Opsi C: Salah. Meskipun efek nongenomik steroid dosis sangat tinggi dapat terjadi dalam hitungan menit, efek antiinﬂamasi dan imunosupresif utama glukokortikoid pada SLE bersifat genomik dan tidak dicapai dalam beberapa menit. Opsi D: Salah. Rentang 1-2 jam biasanya hanya menggambarkan waktu pencapaian kadar puncak plasma (Tmax) sediaan oral, bukan mula kerja efek terapeutik penuh yang dimediasi regulasi transkripsi gen. Opsi E: Benar. Efek genomik glukokortikoid melalui regulasi transkripsi DNA dan sintesis protein baru memerlukan waktu jeda (lag period) beberapa jam hingga beberapa hari untuk menghasilkan perbaikan klinis. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Corticosteroids (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 39 (Adrenocorticosteroids & Adrenocortical Antagonists)."
     },
     "id": "Q3653"
@@ -88567,7 +88567,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Glipizide",
       "mekanisme": "Glipizide adalah antidiabetik oral golongan sulfonilurea generasi kedua yang berfungsi sebagai insulin secretagogue. Obat ini berikatan dengan subunit SUR1 pada kanal kalium peka-ATP (K- ATP) di membran sel beta pankreas, menyebabkan penutupan kanal K+, depolarisasi membran, pembukaan kanal kalsium berpintu voltase, dan inﬂuks Ca2+ yang memicu eksositosis granul insulin endogen. Karena mekanismenya bergantung pada sel beta pankreas yang masih fungsional, glipizide hanya efektif pada diabetes melitus tipe 2 dan memiliki risiko efek samping hipoglikemia.",
       "eliminasi": "Opsi A: Salah. Acarbose adalah penghambat enzim alfa-glukosidase di brush border usus halus yang memperlambat pencernaan dan absorpsi karbohidrat kompleks tanpa merangsang sekresi insulin. Opsi B: Salah. Canagliﬂozin merupakan inhibitor kotransporter natrium-glukosa 2 (SGLT2) di tubulus proksimal ginjal yang menurunkan glukosa darah melalui induksi glukosuria. Opsi C: Benar. Glipizide adalah obat golongan sulfonilurea yang secara langsung menstimulasi pelepasan insulin endogen dari sel beta pankreas. Opsi D: Salah. Pioglitazone adalah golongan thiazolidinedione (agonis PPAR-gamma) yang bekerja sebagai insulin sensitizer di jaringan perifer, bukan perangsang sekresi insulin. Opsi E: Salah. Miglitol merupakan penghambat enzim alfa-glukosidase usus halus yang menurunkan lonjakan glukosa postprandial tanpa meningkatkan sekresi insulin.",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Halaman 250 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3654"
   },
@@ -88593,7 +88593,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Insulin",
       "mekanisme": "Pada pasien diabetes melitus tipe 2 dengan kondisi stres metabolik berat, infeksi/luka kaki diabetikum (ulkus diabetikum), serta hiperglikemia berat (GDS >300 mg/dL), insulin merupakan terapi pilihan utama. Insulin memberikan kendali glikemik yang cepat, kuat, dan mudah dititrasi untuk mengatasi glukotoksisitas serta mempercepat proses penyembuhan luka dan respons imun terhadap infeksi. Sebaliknya, obat antidiabetik oral umumnya memiliki onset yang lebih lambat dan efektivitas terbatas pada kondisi infeksi berat atau hiperglikemia ekstrem.",
       "eliminasi": "Opsi A: Benar. Insulin diindikasikan pada DM tipe 2 dengan hiperglikemia berat (GDS 350 mg/dL) dan komplikasi akut/infeksi seperti ulkus diabetikum untuk mencapai kontrol glikemik optimal secara cepat. Opsi B: Salah. Glibenklamid (sulfonilurea) tidak memadai sebagai terapi utama pada kondisi stres metabolik berat dengan ulkus diabetikum dan berisiko menimbulkan hipoglikemia berkepanjangan. Opsi C: Salah. Metformin tidak cukup cepat mengatasi hiperglikemia berat dengan infeksi kaki diabetikum, bahkan berisiko memicu asidosis laktat bila terjadi sepsis atau gangguan perfusi jaringan. Opsi D: Salah. Acarbose hanya menurunkan glukosa postprandial secara moderat sehingga tidak adekuat untuk mengendalikan GDS 350 mg/dL pada kasus ulkus diabetikum. Opsi E: Salah. Pioglitazone memerlukan waktu beberapa minggu hingga bulan untuk mencapai efek terapeutik maksimal dan dapat menyebabkan retensi cairan/edema yang memperburuk kondisi kaki diabetikum.",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Halaman 251 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3655"
   },
@@ -88621,7 +88621,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Glipizide",
       "mekanisme": "Golongan sulfonilurea (seperti glipizide dan glyburide/glibenklamid) merangsang sekresi insulin oleh sel beta pankreas secara independen terhadap kadar glukosa darah (glucose-independent). Akibatnya, pelepasan insulin tetap berlangsung meskipun kadar glukosa plasma telah turun ke batas normal, sehingga menimbulkan risiko hipoglikemia yang tinggi bahkan sebagai monoterapi. Risiko ini terutama perlu diwaspadai pada pasien usia lanjut, pola makan tidak teratur, atau gangguan fungsi ginjal.",
       "eliminasi": "Opsi A: Salah. Miglitol (penghambat alfa-glukosidase) hanya memperlambat absorpsi karbohidrat di usus dan tidak menyebabkan hipoglikemia bila diberikan sebagai monoterapi. Opsi B: Benar. Glipizide adalah golongan sulfonilurea yang menstimulasi sekresi insulin tanpa bergantung pada kadar glukosa darah sehingga berisiko tinggi menimbulkan hipoglikemia. Opsi C: Salah. Sitagliptin (inhibitor DPP-4) meningkatkan kadar GLP-1 endogen yang merangsang sekresi insulin secara bergantung glukosa (glucose-dependent), sehingga risiko hipoglikemia sebagai monoterapi sangat rendah. Opsi D: Salah. Pioglitazone (thiazolidinedione) bekerja meningkatkan sensitivitas insulin di jaringan perifer tanpa merangsang sekresi insulin, sehingga tidak menyebabkan hipoglikemia sebagai monoterapi. Opsi E: Salah. Canagliﬂozin (inhibitor SGLT2) menurunkan glukosa darah melalui ekskresi glukosa di urin secara independen dari insulin sehingga risiko hipoglikemia tunggal sangat minimal.",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Halaman 252 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3656"
   },
@@ -88647,7 +88647,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "(2), (4)",
       "mekanisme": "Akromegali disebabkan oleh hipersekresi growth hormone (GH), umumnya akibat adenoma hipoﬁsis anterior. Terapi farmakologi klasik bertujuan menekan sekresi GH menggunakan analog somatostatin (octreotide) dan agonis dopamin (bromocriptine atau cabergoline) yang secara paradoks menurunkan sekresi GH pada sebagian pasien akromegali. Sebaliknya, somatropin adalah rekombinan GH manusia yang diindikasikan untuk deﬁsiensi GH dan justru kontraindikasi pada akromegali. Catatan kritis: secara farmakologi modern, pegvisomant (antagonis reseptor GH) juga efektif untuk akromegali, tetapi dalam struktur opsi soal tipe K di mana pernyataan (1) pasti salah, pasangan yang paling tepat dan valid adalah (2) dan (4).",
       "eliminasi": "Opsi A: Salah. Memasukkan pernyataan (1) Somatropin yang merupakan preparat hormon pertumbuhan rekombinan untuk deﬁsiensi GH, bukan untuk terapi akromegali. Opsi B: Salah. Memasukkan pernyataan (1) Somatropin yang justru memperparah kelebihan GH pada akromegali. Opsi C: Benar. Octreotide (2) sebagai analog somatostatin dan bromocriptine (4) sebagai agonis dopamin merupakan terapi akromegali yang valid, sekaligus merupakan satu-satunya opsi multi- pilihan yang mengeksklusi pernyataan (1) yang salah. Opsi D: Salah. Meskipun bromocriptine (4) dapat digunakan pada akromegali, opsi ini mengabaikan octreotide (2) yang merupakan terapi farmakologi lini pertama akromegali. Opsi E: Salah. Memasukkan pernyataan (1) Somatropin yang kontraindikasi pada kondisi kelebihan GH.",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Hypothalamic & Pituitary Hormones (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 37 (Hypothalamic & Pituitary Hormones). Halaman 253 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Hypothalamic & Pituitary Hormones (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 37 (Hypothalamic & Pituitary Hormones). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3657"
   },
@@ -88687,7 +88687,7 @@ window.QUESTION_BANK = [
     "subtopic": null,
     "question": "Glukokortikoid yang lazim diberikan pada pasien sindrom nefrotik (nephrotic syndrome) adalah:",
     "options": [
-      "A. Betamethasone Halaman 254 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "A. Betamethasone Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "B. Hidrokortison",
       "C. Kortisol",
       "D. Methylprednisolone",
@@ -88716,7 +88716,7 @@ window.QUESTION_BANK = [
     "options": [
       "A. Betamethasone",
       "B. Dexamethasone",
-      "C. Budesonide Halaman 255 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "C. Budesonide Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "D. Methylprednisolone",
       "E. Hydrocortisone"
     ],
@@ -88741,7 +88741,7 @@ window.QUESTION_BANK = [
     "question": "Nava (45 tahun) datang ke UGD dengan sesak napas berat. Ia sudah lama menderita asma dan mendapat terapi glukokortikoid per oral. Dokter UGD memberikan adrenalin subkutan dan meresepkan glukokortikoid inhalasi. Obat yang dapat ditulis dokter pada resep tersebut adalah: (1) Betamethasone (2) Triamcinolone (3) Dexamethasone (4) Budesonide",
     "options": [
       "A. (1), (2), (3)",
-      "B. (1), (3) Halaman 256 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "B. (1), (3) Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "C. (2), (4)",
       "D. (4) saja",
       "E. (1), (2), (3), (4)"
@@ -88775,7 +88775,7 @@ window.QUESTION_BANK = [
     "answer": 2,
     "media": null,
     "discussion": {
-      "jawabanTepat": "Efektif untuk absence seizure Halaman 257 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "Efektif untuk absence seizure Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Magnesium sulfat (MgSO4) bekerja sebagai antagonis ﬁsiologis kalsium yang menghambat pelepasan asetilkolin di neuromuscular junction, menurunkan eksitabilitas membran saraf pusat (blokade reseptor NMDA), dan merelaksasi otot polos uterus serta vaskular. Secara klinis, MgSO4 merupakan obat pilihan utama untuk pencegahan dan tata laksana kejang eklamsia pada preeklamsia berat, serta digunakan sebagai tokolitik. Tanda awal toksisitas hipermagnesemia adalah hilangnya reﬂeks tendon dalam (patela), yang bila berlanjut dapat menyebabkan depresi pernapasan hingga henti jantung; namun MgSO4 sama sekali bukan antikonvulsan untuk absence seizure (yang diterapi dengan ethosuximide atau asam valproat).",
       "eliminasi": "Opsi A: Salah (pernyataan ini benar). Hipermagnesemia akibat kelebihan dosis MgSO4 (>10-12 mEq/L) menyebabkan paralisis otot pernapasan dan depresi napas. Opsi B: Salah (pernyataan ini benar). MgSO4 mendepresi sistem saraf pusat serta menekan eksitabilitas dan kontraktilitas otot jantung, otot rangka, dan otot polos. Opsi C: Benar (pernyataan ini salah/KECUALI). MgSO4 hanya efektif untuk kejang eklamsia, bukan untuk epilepsi absence seizure (obat pilihannya ethosuximide atau valproat). Opsi D: Salah (pernyataan ini benar). MgSO4 adalah terapi standar emas untuk pencegahan kejang pada preeklamsia berat dan pengobatan eklamsia. Opsi E: Salah (pernyataan ini benar). Penurunan atau hilangnya reﬂeks tendon dalam merupakan tanda klinis paling dini dari toksisitas MgSO4 yang wajib dipantau selama pemberian.",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Uterotonics & Tocolytics (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 37 & Ch. 40."
@@ -88802,7 +88802,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Dinoprostone",
-      "mekanisme": "Dinoprostone adalah sediaan sintetik prostaglandin E2 (PGE2) yang bekerja langsung pada reseptor prostaglandin di miometrium dan serviks untuk merangsang kontraksi uterus sekaligus mematangkan serta melunakkan serviks (cervical ripening). Berbeda dengan oksitosin yang efektivitasnya sangat rendah pada trimester pertama dan kedua karena jumlah reseptor Halaman 258 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) oksitosin miometrium masih sedikit, prostaglandin (dinoprostone atau misoprostol) efektif menginduksi kontraksi uterus di seluruh usia kehamilan. Oleh karena itu, dinoprostone dapat digunakan untuk terminasi kehamilan/induksi abortus medis pada trimester kedua maupun pematangan serviks.",
+      "mekanisme": "Dinoprostone adalah sediaan sintetik prostaglandin E2 (PGE2) yang bekerja langsung pada reseptor prostaglandin di miometrium dan serviks untuk merangsang kontraksi uterus sekaligus mematangkan serta melunakkan serviks (cervical ripening). Berbeda dengan oksitosin yang efektivitasnya sangat rendah pada trimester pertama dan kedua karena jumlah reseptor Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) oksitosin miometrium masih sedikit, prostaglandin (dinoprostone atau misoprostol) efektif menginduksi kontraksi uterus di seluruh usia kehamilan. Oleh karena itu, dinoprostone dapat digunakan untuk terminasi kehamilan/induksi abortus medis pada trimester kedua maupun pematangan serviks.",
       "eliminasi": "Opsi A: Salah. Ergonovin (ergometrin) menyebabkan kontraksi tetanik uterus yang kuat dan berkepanjangan sehingga hanya digunakan untuk perdarahan pascapersalinan, bukan induksi abortus atau persalinan. Opsi B: Salah. Ergotamine adalah alkaloid ergot vasokonstriktor yang digunakan untuk serangan migrain akut dan memiliki efek uterotonik lemah serta toksisitas vaskular tinggi. Opsi C: Salah. Oksitosin kurang efektif pada kehamilan awal karena ekspresi reseptor oksitosin di miometrium baru meningkat signiﬁkan menjelang aterm. Opsi D: Benar. Dinoprostone (PGE2) merangsang kontraksi uterus dan pelunakan serviks pada berbagai usia kehamilan sehingga tepat untuk terminasi kehamilan (induksi abortus). Opsi E: Salah. Magnesium sulfat bersifat tokolitik (menghambat kontraksi uterus), berlawanan dengan tujuan induksi abortus.",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Uterotonics & Prostaglandins (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 18 (The Eicosanoids) & Ch. 40."
     },
@@ -88828,7 +88828,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "(2), (4)",
-      "mekanisme": "Atonia uteri adalah kegagalan miometrium berkontraksi secara adekuat setelah persalinan yang merupakan penyebab tersering perdarahan pascapersalinan (PPH). Selain oksitosin, alkaloid ergot seperti ergonovine (ergometrin) dan derivat semisintetiknya metilergometrin (methylergonovine) sangat selektif bekerja pada otot polos uterus sebagai agonis parsial Halaman 259 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) reseptor alfa-adrenergik dan serotonergik (5-HT2). Obat-obat ini menghasilkan kontraksi uterus yang kuat, cepat, dan bertahan lama (tetanik) sehingga menjepit pembuluh darah spiralis dan menghentikan perdarahan pascapersalinan secara efektif.",
+      "mekanisme": "Atonia uteri adalah kegagalan miometrium berkontraksi secara adekuat setelah persalinan yang merupakan penyebab tersering perdarahan pascapersalinan (PPH). Selain oksitosin, alkaloid ergot seperti ergonovine (ergometrin) dan derivat semisintetiknya metilergometrin (methylergonovine) sangat selektif bekerja pada otot polos uterus sebagai agonis parsial Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) reseptor alfa-adrenergik dan serotonergik (5-HT2). Obat-obat ini menghasilkan kontraksi uterus yang kuat, cepat, dan bertahan lama (tetanik) sehingga menjepit pembuluh darah spiralis dan menghentikan perdarahan pascapersalinan secara efektif.",
       "eliminasi": "Opsi A: Salah. Cetirizine (1) adalah antihistamin H1 generasi kedua untuk alergi dan tidak memiliki efek uterotonik. Opsi B: Salah. Cetirizine (1) dan loratadine (3) keduanya adalah antihistamin H1, bukan obat uterotonika. Opsi C: Benar. Ergonovine (2) dan metilergometrin (4) merupakan alkaloid ergot uterotonik yang efektif mengatasi perdarahan pascapersalinan akibat atonia uteri. Opsi D: Salah. Selain metilergometrin (4), ergonovine (2) juga merupakan uterotonika golongan alkaloid ergot yang bekerja dengan mekanisme serupa. Opsi E: Salah. Memasukkan cetirizine (1) dan loratadine (3) yang tidak berperan pada tata laksana atonia uteri.",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Uterotonics (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 16 (Histamine, Serotonin, & the Ergot Alkaloids)."
     },
@@ -88855,7 +88855,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Gejala mirip kehamilan (mual, nyeri payudara)",
       "mekanisme": "Pil kontrasepsi oral kombinasi mengandung estrogen sintetik (umumnya etinilestradiol) dan progestin yang menekan aksis hipotalamus-hipoﬁsis-ovarium untuk menghambat ovulasi. Komponen estrogen eksogen secara paling sering menimbulkan efek samping ringan yang menyerupai gejala awal kehamilan (pseudo-pregnancy symptoms), seperti mual, nyeri atau rasa penuh pada payudara (mastalgia), kembung, dan sakit kepala ringan. Keluhan ini biasanya paling menonjol pada 1-3 siklus pertama penggunaan dan cenderung berkurang seiring adaptasi tubuh atau penurunan dosis estrogen.",
-      "eliminasi": "Opsi A: Salah. Amenore lebih khas terjadi pada kontrasepsi progestin saja (terutama suntik DMPA), sedangkan pil kombinasi umumnya justru membuat siklus perdarahan lucut (withdrawal bleeding) teratur. Halaman 260 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Benar. Mual, mastalgia (nyeri payudara), dan keluhan mirip kehamilan merupakan efek samping tersering akibat komponen estrogen dalam pil kontrasepsi oral kombinasi. Opsi C: Salah. Kloasma (melasma) dapat terjadi akibat stimulasi melanosit oleh estrogen- progestin, tetapi frekuensinya jauh lebih jarang dibanding mual dan nyeri payudara. Opsi D: Salah. Pil kontrasepsi kombinasi justru lebih sering dikaitkan dengan retensi cairan ringan atau sedikit peningkatan berat badan, bukan penurunan berat badan drastis. Opsi E: Salah. Estrogen dalam pil kombinasi meningkatkan sintesis angiotensinogen di hepar yang justru berisiko menaikkan tekanan darah ringan, bukan menyebabkan hipotensi ortostatik.",
+      "eliminasi": "Opsi A: Salah. Amenore lebih khas terjadi pada kontrasepsi progestin saja (terutama suntik DMPA), sedangkan pil kombinasi umumnya justru membuat siklus perdarahan lucut (withdrawal bleeding) teratur. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Benar. Mual, mastalgia (nyeri payudara), dan keluhan mirip kehamilan merupakan efek samping tersering akibat komponen estrogen dalam pil kontrasepsi oral kombinasi. Opsi C: Salah. Kloasma (melasma) dapat terjadi akibat stimulasi melanosit oleh estrogen- progestin, tetapi frekuensinya jauh lebih jarang dibanding mual dan nyeri payudara. Opsi D: Salah. Pil kontrasepsi kombinasi justru lebih sering dikaitkan dengan retensi cairan ringan atau sedikit peningkatan berat badan, bukan penurunan berat badan drastis. Opsi E: Salah. Estrogen dalam pil kombinasi meningkatkan sintesis angiotensinogen di hepar yang justru berisiko menaikkan tekanan darah ringan, bukan menyebabkan hipotensi ortostatik.",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Gonadal Hormones & Contraceptives (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 40 (The Gonadal Hormones & Inhibitors)."
     },
     "id": "Q3665"
@@ -88881,7 +88881,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Vitamin B12",
       "mekanisme": "Efektivitas kontrasepsi oral dapat menurun drastis akibat interaksi farmakokinetik dengan obat penginduksi enzim sitokrom P450 (khususnya CYP3A4) di hepar seperti rifampin, phenytoin, dan carbamazepine yang mempercepat metabolisme estrogen dan progestin. Selain itu, beberapa antibiotik (termasuk eritromisin/antibiotik spektrum luas dalam konsep klasik sirkulasi enterohepatik) dapat mengganggu ﬂora usus yang menghidrolisis konjugat estrogen sehingga menurunkan reabsorpsi enterohepatik estrogen. Sebaliknya, vitamin B12 (kobalamin) tidak menginduksi enzim CYP450 maupun mengganggu absorpsi atau sirkulasi enterohepatik steroid kontrasepsi oral.",
-      "eliminasi": "Opsi A: Benar (KECUALI). Vitamin B12 tidak memengaruhi metabolisme hepatik maupun absorpsi saluran cerna kontrasepsi oral sehingga tidak menurunkan efektivitasnya. Opsi B: Salah. Rifampin adalah penginduksi kuat CYP3A4 yang secara signiﬁkan mempercepat klirens estrogen dan progestin, menyebabkan kegagalan kontrasepsi. Opsi C: Salah. Dalam materi kuliah kontrasepsi klasik, antibiotik seperti eritromisin dikelompokkan sebagai obat yang dapat mengganggu ﬂora usus dan menurunkan sirkulasi enterohepatik estrogen. Halaman 261 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Phenytoin adalah antikonvulsan penginduksi enzim CYP450 hepatik yang mempercepat metabolisme hormon kontrasepsi oral dan meningkatkan risiko kehamilan tidak diinginkan. Opsi E: Salah. Carbamazepine juga merupakan penginduksi poten CYP3A4 yang menurunkan kadar plasma etinilestradiol dan progestin.",
+      "eliminasi": "Opsi A: Benar (KECUALI). Vitamin B12 tidak memengaruhi metabolisme hepatik maupun absorpsi saluran cerna kontrasepsi oral sehingga tidak menurunkan efektivitasnya. Opsi B: Salah. Rifampin adalah penginduksi kuat CYP3A4 yang secara signiﬁkan mempercepat klirens estrogen dan progestin, menyebabkan kegagalan kontrasepsi. Opsi C: Salah. Dalam materi kuliah kontrasepsi klasik, antibiotik seperti eritromisin dikelompokkan sebagai obat yang dapat mengganggu ﬂora usus dan menurunkan sirkulasi enterohepatik estrogen. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Phenytoin adalah antikonvulsan penginduksi enzim CYP450 hepatik yang mempercepat metabolisme hormon kontrasepsi oral dan meningkatkan risiko kehamilan tidak diinginkan. Opsi E: Salah. Carbamazepine juga merupakan penginduksi poten CYP3A4 yang menurunkan kadar plasma etinilestradiol dan progestin.",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Gonadal Hormones & Contraceptives (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 40 (The Gonadal Hormones & Inhibitors)."
     },
     "id": "Q3666"
@@ -88907,7 +88907,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Levonorgestrel",
       "mekanisme": "Intrauterine system hormonal atau LNG-IUS (levonorgestrel-releasing intrauterine system) mengandung progestin sintetik levonorgestrel yang dilepaskan secara lokal dan terkendali langsung ke dalam kavum uteri dalam dosis mikro harian selama 3 hingga 5 tahun (atau lebih). Pelepasan levonorgestrel secara lokal menyebabkan pengentalan mukus serviks yang menghambat penetrasi sperma, penipisan serta atroﬁ endometrium sehingga mencegah implantasi, dan penurunan jumlah perdarahan menstruasi. Karena bekerja terutama secara lokal di uterus, kadar sistemiknya rendah dan metode ini aman bagi ibu menyusui maupun wanita yang memiliki kontraindikasi terhadap estrogen.",
-      "eliminasi": "Opsi A: Benar. Levonorgestrel adalah progestin sintetik yang terkandung di dalam IUD hormonal (LNG-IUS). Opsi B: Salah. Ethinylestradiol adalah estrogen sintetik yang digunakan pada pil kontrasepsi kombinasi, bukan pada IUD hormonal. Opsi C: Salah. Mestranol adalah prodrug estrogen sintetik (dikonversi menjadi etinilestradiol di hati) yang tidak digunakan dalam sediaan IUD hormonal. Opsi D: Salah. Clomiphene adalah modulator reseptor estrogen selektif (SERM) yang digunakan untuk induksi ovulasi pada infertilitas, bukan kontrasepsi. Opsi E: Salah. Mifepristone adalah antagonis reseptor progesteron yang digunakan untuk terminasi kehamilan medis, bukan kandungan IUD hormonal. Halaman 262 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Benar. Levonorgestrel adalah progestin sintetik yang terkandung di dalam IUD hormonal (LNG-IUS). Opsi B: Salah. Ethinylestradiol adalah estrogen sintetik yang digunakan pada pil kontrasepsi kombinasi, bukan pada IUD hormonal. Opsi C: Salah. Mestranol adalah prodrug estrogen sintetik (dikonversi menjadi etinilestradiol di hati) yang tidak digunakan dalam sediaan IUD hormonal. Opsi D: Salah. Clomiphene adalah modulator reseptor estrogen selektif (SERM) yang digunakan untuk induksi ovulasi pada infertilitas, bukan kontrasepsi. Opsi E: Salah. Mifepristone adalah antagonis reseptor progesteron yang digunakan untuk terminasi kehamilan medis, bukan kandungan IUD hormonal. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Gonadal Hormones & Contraceptives (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 40 (The Gonadal Hormones & Inhibitors)."
     },
     "id": "Q3667"
@@ -88934,7 +88934,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Levonorgestrel",
       "mekanisme": "Kontrasepsi implan subdermal (KB susuk) merupakan metode kontrasepsi jangka panjang bebas estrogen yang hanya mengandung progestin (seperti levonorgestrel pada sediaan 2 batang/Jadelle/Indoplant atau etonogestrel pada sediaan 1 batang). Batang silikon/polimer yang ditanam subdermal di lengan atas melepaskan levonorgestrel secara konstan selama 3-5 tahun untuk menekan lonjakan LH (menghambat ovulasi), mengentalkan mukus serviks, dan menipiskan endometrium. Karena tidak mengandung estrogen, implan KB cocok untuk ibu menyusui dan wanita yang tidak dapat mentoleransi efek samping estrogen.",
       "eliminasi": "Opsi A: Benar. Levonorgestrel adalah hormon progestin utama yang terkandung pada sediaan KB susuk (implan subdermal) klasik maupun sediaan 2 batang. Opsi B: Salah. Estradiol valerat adalah ester estrogen yang digunakan pada terapi sulih hormon atau injeksi kombinasi, bukan komponen utama implan progestin. Opsi C: Salah. Oksitosin adalah hormon peptida hipoﬁsis posterior untuk induksi persalinan dan kontraksi uterus pascapersalinan. Opsi D: Salah. Clomiphene citrate merupakan agen penginduksi ovulasi (SERM) untuk terapi infertilitas. Opsi E: Salah. Bromocriptine adalah agonis dopamin yang digunakan untuk hiperprolaktinemia, akromegali, dan penyakit Parkinson.",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Gonadal Hormones & Contraceptives (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 40 (The Gonadal Hormones & Inhibitors). Halaman 263 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Gonadal Hormones & Contraceptives (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 40 (The Gonadal Hormones & Inhibitors). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3668"
   },
@@ -88960,7 +88960,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Mengubah endometrium fase proliferasi menjadi fase sekresi dan mengentalkan mukus serviks",
       "mekanisme": "Progesteron disekresikan terutama oleh korpus luteum pada fase luteal siklus menstruasi dan oleh plasenta selama kehamilan. Efek ﬁsiologis utamanya pada traktus reproduksi adalah mematangkan endometrium yang sebelumnya telah diproliferasi oleh estrogen menjadi endometrium fase sekresi yang kaya glikogen untuk mempersiapkan implantasi embrio, serta mengubah mukus serviks menjadi kental dan sedikit sehingga menghambat penetrasi sperma. Selain itu, progesteron menjaga ketenangan (relaksasi) miometrium selama kehamilan dan meningkatkan suhu basal tubuh sekitar 0,5 derajat Celsius pada fase luteal.",
       "eliminasi": "Opsi A: Benar. Progesteron memicu transformasi sekretorik pada endometrium pasca-estrogen dan mengentalkan mukus serviks. Opsi B: Salah. Lonjakan LH (LH surge) dipicu oleh umpan balik positif kadar tinggi estrogen di akhir fase folikuler, sedangkan progesteron justru menghambat lonjakan LH melalui umpan balik negatif. Opsi C: Salah. Pertumbuhan folikel primer di ovarium terutama distimulasi oleh FSH bersama estrogen intrafolikuler. Opsi D: Salah. Progesteron justru menurunkan eksitabilitas dan kontraktilitas otot polos miometrium (efek tokolitik ﬁsiologis) untuk mempertahankan kehamilan. Opsi E: Salah. Progesteron bersifat termogenik pada pusat termoregulasi hipotalamus sehingga menaikkan (bukan menurunkan) suhu basal tubuh pada fase luteal.",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Gonadal Hormones (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 40 (The Gonadal Hormones & Inhibitors). Halaman 264 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Gonadal Hormones (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 40 (The Gonadal Hormones & Inhibitors). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3669"
   },
@@ -88986,7 +88986,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "(1), (2), (3)",
       "mekanisme": "Pada pasangan usia subur yang baru menikah dan masih merencanakan kehamilan, pemilihan metode kontrasepsi harus difokuskan pada metode yang bersifat reversibel (kesuburan dapat kembali setelah penghentian). Pil kontrasepsi oral kombinasi, mini pil (progestin saja), dan injeksi medroxyprogesterone acetate (DMPA) semuanya merupakan kontrasepsi hormonal reversibel, meskipun secara klinis pil oral (kombinasi atau mini pil) memiliki waktu pemulihan kesuburan lebih cepat dibanding DMPA. Sebaliknya, tubektomi adalah prosedur sterilisasi bedah yang bersifat permanen (ireversibel) sehingga tidak sesuai bagi pasien yang masih merencanakan punya anak.",
       "eliminasi": "Opsi A: Benar. Injeksi DMPA (1), pil kontrasepsi oral kombinasi (2), dan mini pil (3) seluruhnya merupakan metode kontrasepsi reversibel, sedangkan tubektomi (4) bersifat permanen. Opsi B: Salah. Mengabaikan pil kontrasepsi oral kombinasi (2) yang justru merupakan salah satu pilihan paling ideal untuk penundaan kehamilan jangka pendek dengan pemulihan fertilitas cepat. Opsi C: Salah. Memasukkan tubektomi (4) yang bersifat sterilisasi permanen bagi pasien yang masih menginginkan anak. Opsi D: Salah. Tubektomi (4) tidak tepat bagi wanita usia 28 tahun yang baru menikah dan masih merencanakan kehamilan. Opsi E: Salah. Memasukkan tubektomi (4) yang bersifat ireversibel.",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Gonadal Hormones & Contraceptives (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 40 (The Gonadal Hormones & Inhibitors). Halaman 265 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Gonadal Hormones & Contraceptives (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 40 (The Gonadal Hormones & Inhibitors). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3670"
   },
@@ -89027,7 +89027,7 @@ window.QUESTION_BANK = [
     "subtopic": null,
     "question": "Kontrasepsi hormonal (termasuk progestin maupun kombinasi) tidak boleh diberikan pada wanita dengan kondisi berikut:",
     "options": [
-      "A. Riwayat kanker payudara atau tromboemboli vena  Halaman 266 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "A. Riwayat kanker payudara atau tromboemboli vena Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "B. Siklus menstruasi tidak teratur",
       "C. Riwayat anemia deﬁsiensi besi",
       "D. Riwayat dismenore primer",
@@ -89057,7 +89057,7 @@ window.QUESTION_BANK = [
       "A. Ethambutol",
       "B. Streptomycin",
       "C. Cimetidine",
-      "D. Erythromycin Halaman 267 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "D. Erythromycin Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "E. Rifampicin"
     ],
     "answer": 4,
@@ -89091,7 +89091,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Mini pil",
-      "mekanisme": "Pada ibu menyusui, kontrasepsi hormonal yang direkomendasikan adalah preparat yang hanya mengandung progestin (progestin-only contraceptives), seperti mini pil (progestin-only pill), karena tidak menghambat kerja prolaktin dan tidak menurunkan kuantitas maupun kualitas ASI. Halaman 268 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Sebaliknya, sediaan yang mengandung estrogen (pil kombinasi atau suntikan kombinasi) dapat menekan produksi ASI dan meningkatkan risiko tromboemboli pada periode pascapersalinan awal. Mini pil juga bersifat reversibel sehingga sangat sesuai bagi ibu muda yang masih mungkin merencanakan kehamilan di masa depan.",
+      "mekanisme": "Pada ibu menyusui, kontrasepsi hormonal yang direkomendasikan adalah preparat yang hanya mengandung progestin (progestin-only contraceptives), seperti mini pil (progestin-only pill), karena tidak menghambat kerja prolaktin dan tidak menurunkan kuantitas maupun kualitas ASI. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Sebaliknya, sediaan yang mengandung estrogen (pil kombinasi atau suntikan kombinasi) dapat menekan produksi ASI dan meningkatkan risiko tromboemboli pada periode pascapersalinan awal. Mini pil juga bersifat reversibel sehingga sangat sesuai bagi ibu muda yang masih mungkin merencanakan kehamilan di masa depan.",
       "eliminasi": "Opsi A: Salah. Suntikan kombinasi mengandung estrogen yang dapat menghambat sekresi dan menurunkan volume ASI. Opsi B: Salah. Pil oral kombinasi mengandung estrogen yang menekan laktasi sehingga dikontraindikasikan pada ibu menyusui eksklusif. Opsi C: Salah. Tubektomi adalah metode kontrasepsi mantap (permanen/sterilisasi), bukan kontrasepsi hormonal dan tidak sesuai untuk ibu muda yang belum menyelesaikan jumlah anak. Opsi D: Benar. Mini pil hanya mengandung progestin dosis rendah sehingga aman bagi ibu menyusui tanpa mengganggu produksi ASI dan tetap reversibel. Opsi E: Salah. Morning after pill adalah kontrasepsi darurat pascakoitus, bukan metode kontrasepsi rutin harian.",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Gonadal Hormones & Contraceptives (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 40 (The Gonadal Hormones & Inhibitors)."
     },
@@ -89118,7 +89118,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Libido meningkat",
-      "mekanisme": "KB suntik 3 bulan mengandung depot medroxyprogesterone acetate (DMPA) yang merupakan progestin kerja panjang. Efek samping tersering dari penggunaan KB suntik meliputi gangguan pola menstruasi (spotting hingga amenore akibat atroﬁ endometrium), kenaikan berat badan, sakit kepala atau migrain, hiperpigmentasi kulit (kloasma), peningkatan tekanan darah ringan pada sebagian pengguna, serta penurunan densitas mineral tulang pada pemakaian jangka panjang. Terkait fungsi seksual, progestin dosis tinggi justru lebih sering dikeluhkan menurunkan libido (atau tidak memengaruhinya), bukan meningkatkan libido. Halaman 269 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "KB suntik 3 bulan mengandung depot medroxyprogesterone acetate (DMPA) yang merupakan progestin kerja panjang. Efek samping tersering dari penggunaan KB suntik meliputi gangguan pola menstruasi (spotting hingga amenore akibat atroﬁ endometrium), kenaikan berat badan, sakit kepala atau migrain, hiperpigmentasi kulit (kloasma), peningkatan tekanan darah ringan pada sebagian pengguna, serta penurunan densitas mineral tulang pada pemakaian jangka panjang. Terkait fungsi seksual, progestin dosis tinggi justru lebih sering dikeluhkan menurunkan libido (atau tidak memengaruhinya), bukan meningkatkan libido. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah. Hiperpigmentasi kulit (kloasma) merupakan salah satu efek samping dermatologis yang dapat muncul pada penggunaan kontrasepsi hormonal. Opsi B: Benar (BUKAN efek samping). KB suntik hormonal justru cenderung menurunkan libido pada sebagian akseptor, bukan meningkatkannya. Opsi C: Salah. Amenore adalah efek samping yang sangat sering dan khas terjadi setelah beberapa kali penyuntikan DMPA 3 bulan. Opsi D: Salah. Peningkatan tekanan darah dapat terjadi sebagai efek samping kardiovaskular/retensi cairan pada penggunaan kontrasepsi hormonal suntik. Opsi E: Salah. Sakit kepala atau eksaserbasi migrain merupakan keluhan neurologis yang sering dilaporkan pengguna KB suntik.",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Gonadal Hormones & Contraceptives (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 40 (The Gonadal Hormones & Inhibitors)."
     },
@@ -89147,7 +89147,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Pioglitazone",
       "mekanisme": "Pioglitazone adalah obat golongan thiazolidinedione (TZD) yang bekerja terutama sebagai agonis PPAR-gamma serta memiliki aktivitas parsial pada PPAR-alfa. Selain meningkatkan sensitivitas insulin di jaringan adiposa, otot rangka, dan hati, pioglitazone memperbaiki proﬁl lipid aterogenik (menurunkan trigliserida dan asam lemak bebas serta meningkatkan HDL-C), menurunkan mediator inﬂamasi vaskular, dan memperbaiki fungsi endotel. Berbagai uji klinis (seperti PROactive dan CHICAGO/PERISCOPE) menunjukkan bahwa pioglitazone memperlambat progresivitas ketebalan intima-media karotis dan aterosklerosis koroner, berbeda dari rosiglitazone yang justru meningkatkan risiko iskemia miokard.",
-      "eliminasi": "Opsi A: Benar. Pioglitazone memiliki efek antiaterogenik dan perbaikan proﬁl lipid (menurunkan TG, menaikkan HDL) yang terbukti memperlambat progresivitas aterosklerosis. Opsi B: Salah. Glipizide (sulfonilurea) bekerja merangsang sekresi insulin dan tidak memiliki efek langsung memperlambat progresivitas aterosklerosis. Halaman 270 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah. Glibenclamide (sulfonilurea) tidak memperbaiki proﬁl lipid maupun menghambat progresivitas plak aterosklerosis. Opsi D: Salah. Repaglinide adalah golongan meglitinid yang merangsang sekresi insulin postprandial tanpa efek spesiﬁk menghambat progresivitas aterosklerosis. Opsi E: Salah. Nateglinide (meglitinid) hanya menurunkan lonjakan glukosa postprandial melalui stimulasi sekresi insulin jangka pendek.",
+      "eliminasi": "Opsi A: Benar. Pioglitazone memiliki efek antiaterogenik dan perbaikan proﬁl lipid (menurunkan TG, menaikkan HDL) yang terbukti memperlambat progresivitas aterosklerosis. Opsi B: Salah. Glipizide (sulfonilurea) bekerja merangsang sekresi insulin dan tidak memiliki efek langsung memperlambat progresivitas aterosklerosis. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi C: Salah. Glibenclamide (sulfonilurea) tidak memperbaiki proﬁl lipid maupun menghambat progresivitas plak aterosklerosis. Opsi D: Salah. Repaglinide adalah golongan meglitinid yang merangsang sekresi insulin postprandial tanpa efek spesiﬁk menghambat progresivitas aterosklerosis. Opsi E: Salah. Nateglinide (meglitinid) hanya menurunkan lonjakan glukosa postprandial melalui stimulasi sekresi insulin jangka pendek.",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs)."
     },
     "id": "Q3676"
@@ -89176,7 +89176,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Gangguan gastrointestinal dan asidosis laktat",
       "mekanisme": "Metformin (golongan biguanid) merupakan lini pertama diabetes melitus tipe 2 yang bekerja mengaktifkan AMPK untuk menurunkan glukoneogenesis hepatik dan meningkatkan ambilan glukosa perifer. Efek samping yang paling sering terjadi (hingga 20% pasien) adalah gangguan gastrointestinal berupa mual, rasa tidak nyaman di perut, kembung, dan diare yang bergantung dosis serta dapat diminimalkan dengan pemberian bersama makanan. Sementara itu, efek samping yang paling serius (meski jarang) adalah asidosis laktat akibat inhibisi kompleks I mitokondria dan penurunan bersihan laktat, sehingga metformin dikontraindikasikan pada gagal ginjal berat (eGFR <30 mL/menit), gagal jantung dekompensata, atau kondisi hipoksia jaringan.",
-      "eliminasi": "Opsi A: Benar. Gangguan gastrointestinal (mual, diare, kram perut) adalah efek samping tersering, sedangkan asidosis laktat adalah efek samping metabolik paling serius dan fatal dari metformin. Opsi B: Salah. Hipoglikemia berat dan kenaikan berat badan merupakan efek samping khas sulfonilurea atau insulin; metformin justru bersifat netral atau menurunkan berat badan dan jarang menyebabkan hipoglikemia tunggal. Opsi C: Salah. Edema perifer dan eksaserbasi gagal jantung kongestif adalah efek samping khas golongan thiazolidinedione (pioglitazone/rosiglitazone). Halaman 271 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Infeksi saluran kemih/genital mikotik dan ketoasidosis diabetikum euglikemik merupakan efek samping khas golongan inhibitor SGLT2. Opsi E: Salah. Risiko pankreatitis akut dan artralgia berat dikaitkan dengan terapi berbasis inkretin (inhibitor DPP-4 dan agonis reseptor GLP-1).",
+      "eliminasi": "Opsi A: Benar. Gangguan gastrointestinal (mual, diare, kram perut) adalah efek samping tersering, sedangkan asidosis laktat adalah efek samping metabolik paling serius dan fatal dari metformin. Opsi B: Salah. Hipoglikemia berat dan kenaikan berat badan merupakan efek samping khas sulfonilurea atau insulin; metformin justru bersifat netral atau menurunkan berat badan dan jarang menyebabkan hipoglikemia tunggal. Opsi C: Salah. Edema perifer dan eksaserbasi gagal jantung kongestif adalah efek samping khas golongan thiazolidinedione (pioglitazone/rosiglitazone). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Infeksi saluran kemih/genital mikotik dan ketoasidosis diabetikum euglikemik merupakan efek samping khas golongan inhibitor SGLT2. Opsi E: Salah. Risiko pankreatitis akut dan artralgia berat dikaitkan dengan terapi berbasis inkretin (inhibitor DPP-4 dan agonis reseptor GLP-1).",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs)."
     },
     "id": "Q3677"
@@ -89204,7 +89204,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Repaglinide",
       "mekanisme": "Repaglinide adalah obat antidiabetik oral golongan meglitinid (analog nonsulfonilurea) yang merangsang sekresi insulin kerja singkat untuk mengontrol glukosa postprandial. Obat ini dimetabolisme hampir seluruhnya di hati oleh enzim CYP3A4 dan CYP2C8 menjadi metabolit inaktif yang diekskresikan terutama melalui empedu ke feses (>90%), dengan ekskresi melalui ginjal sangat minimal (<10%). Proﬁl farmakokinetik tersebut menjadikan repaglinide pilihan yang aman bagi pasien diabetes melitus tipe 2 dengan gangguan fungsi ginjal (CKD) tanpa akumulasi metabolit aktif yang memicu hipoglikemia berat.",
-      "eliminasi": "Opsi A: Salah. Metformin diekskresikan utuh melalui ginjal sehingga terakumulasi pada gangguan ginjal dan meningkatkan risiko asidosis laktat secara signiﬁkan (kontraindikasi pada eGFR <30 mL/menit). Opsi B: Salah. Glimepiride menghasilkan metabolit aktif yang diekskresikan lewat ginjal sehingga berisiko menimbulkan hipoglikemia berkepanjangan pada pasien gagal ginjal. Opsi C: Salah. Glyburide (glibenklamid) memiliki metabolit aktif yang diekskresikan melalui ginjal dan sangat berisiko memicu hipoglikemia berat pada gangguan fungsi ginjal. Opsi D: Benar. Repaglinide dimetabolisme di hepar dan diekskresikan hampir seluruhnya lewat empedu (ekskresi ginjal minimal), sehingga paling aman pada gangguan fungsi ginjal. Opsi E: Salah. Meskipun glipizide relatif lebih aman dibanding glyburide karena metabolitnya inaktif, sebagian besar ekskresinya tetap melalui urin (~80%), sehingga repaglinide lebih unggul dalam ekskresi ginjal minimal. Halaman 272 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Metformin diekskresikan utuh melalui ginjal sehingga terakumulasi pada gangguan ginjal dan meningkatkan risiko asidosis laktat secara signiﬁkan (kontraindikasi pada eGFR <30 mL/menit). Opsi B: Salah. Glimepiride menghasilkan metabolit aktif yang diekskresikan lewat ginjal sehingga berisiko menimbulkan hipoglikemia berkepanjangan pada pasien gagal ginjal. Opsi C: Salah. Glyburide (glibenklamid) memiliki metabolit aktif yang diekskresikan melalui ginjal dan sangat berisiko memicu hipoglikemia berat pada gangguan fungsi ginjal. Opsi D: Benar. Repaglinide dimetabolisme di hepar dan diekskresikan hampir seluruhnya lewat empedu (ekskresi ginjal minimal), sehingga paling aman pada gangguan fungsi ginjal. Opsi E: Salah. Meskipun glipizide relatif lebih aman dibanding glyburide karena metabolitnya inaktif, sebagian besar ekskresinya tetap melalui urin (~80%), sehingga repaglinide lebih unggul dalam ekskresi ginjal minimal. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs)."
     },
     "id": "Q3678"
@@ -89233,7 +89233,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Insulin",
       "mekanisme": "Insulin merupakan terapi farmakologi lini pertama dan standar emas pada diabetes melitus gestasional (DMG) yang tidak terkendali dengan pengaturan diet dan aktivitas ﬁsik. Karena memiliki berat molekul besar (sekitar 5.800 Da), insulin tidak menembus sawar darah plasenta sehingga tidak menimbulkan efek langsung seperti teratogenisitas maupun hipoglikemia fetal akibat paparan obat. Kontrol glikemik yang ketat dengan insulin mencegah komplikasi kehamilan seperti makrosomia janin, polihidramnion, preeklamsia, dan hipoglikemia neonatal.",
       "eliminasi": "Opsi A: Salah. Acarbose kurang efektif mengendalikan hiperglikemia puasa pada DMG dan bukti keamanan jangka panjangnya pada kehamilan masih terbatas. Opsi B: Benar. Insulin tidak menembus sawar plasenta, memberikan kendali glikemik yang paling presisi, dan merupakan pilihan utama pada diabetes melitus gestasional. Opsi C: Salah. Glimepiride (sulfonilurea) dapat menembus plasenta dan berisiko menyebabkan hiperinsulinemia serta hipoglikemia neonatal. Opsi D: Salah. Metformin menembus sawar plasenta hingga mencapai kadar yang sebanding dengan darah ibu, sehingga bukan pilihan utama dibandingkan insulin. Opsi E: Salah. Glibenclamide dapat melintasi plasenta dan dikaitkan dengan risiko lebih tinggi terjadinya hipoglikemia neonatal serta makrosomia dibandingkan insulin.",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Halaman 273 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3679"
   },
@@ -89261,7 +89261,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Menghambat enzim tiroid peroksidase sehingga mencegah organiﬁkasi iodida dan coupling tirosin",
       "mekanisme": "Methimazole adalah obat antitiroid golongan tioamida yang menjadi lini pertama pada sebagian besar kasus hipertiroidisme (kecuali kehamilan trimester pertama). Obat ini bekerja menghambat enzim tiroid peroksidase (TPO) di dalam sel folikel tiroid, sehingga memblok reaksi oksidasi iodida, organiﬁkasi (iodinasi residu tirosin pada tiroglobulin membentuk MIT dan DIT), serta reaksi penggabungan (coupling) iodotirosin menjadi T3 dan T4. Berbeda dengan propiltiourasil (PTU), methimazole tidak menghambat enzim 5'-deiodinase perifer dan tidak menghambat pelepasan hormon tiroid yang sudah tersimpan di koloid, sehingga efek klinisnya baru tampak setelah 2-4 minggu.",
       "eliminasi": "Opsi A: Benar. Methimazole menghambat enzim tiroid peroksidase sehingga mencegah organiﬁkasi/iodinasi residu tirosin pada tiroglobulin dan proses coupling menjadi T3/T4. Opsi B: Salah. Methimazole tidak menghambat sekresi TSH hipoﬁsis; penurunan kadar T3/T4 justru merangsang umpan balik peningkatan TSH bila terjadi hipotiroidisme. Opsi C: Salah. Penghambatan ambilan iodida oleh simporter Na+/I- merupakan mekanisme kerja inhibitor anion seperti perklorat (ClO4-) dan tiosianat (SCN-). Opsi D: Salah. Destruksi permanen sel folikel tiroid melalui pancaran radiasi beta adalah mekanisme kerja iodium radioaktif (I-131). Opsi E: Salah. Penghambatan konversi T4 menjadi T3 di perifer (inhibisi 5'-deiodinase) dimiliki oleh PTU, propranolol, glukokortikoid, dan amiodaron, bukan mekanisme kerja methimazole.",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Thyroid & Antithyroid Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 38 (Thyroid & Antithyroid Drugs). Halaman 274 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Thyroid & Antithyroid Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 38 (Thyroid & Antithyroid Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3680"
   },
@@ -89289,7 +89289,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Levothyroxine",
       "mekanisme": "Gambaran klinis palpitasi, penurunan berat badan, takikardia, hipertensi sistolik, dan pembesaran kelenjar tiroid (goiter) menunjukkan kondisi hipertiroidisme (tirotoksikosis). Tata laksana hipertiroidisme meliputi penghambat sintesis hormon tiroid (methimazole dan PTU), penghambat pelepasan hormon tiroid serta vaskularitas (larutan Lugol/iodida dosis tinggi), media kontras beriodium (seperti diatrizoate/ipodate yang menghambat konversi perifer T4 menjadi T3 dan pelepasan hormon), serta beta-blocker untuk gejala simpatis. Sebaliknya, levothyroxine adalah preparat hormon tiroid sintetik (L-tiroksin/T4) untuk terapi sulih hipotiroidisme sehingga dikontraindikasikan karena akan memperburuk tirotoksikosis.",
       "eliminasi": "Opsi A: Salah. Diatrizoate (media kontras teriodinasi) dapat menghambat konversi perifer T4 ke T3 serta pelepasan hormon tiroid sehingga termasuk opsi adjunktif pada tirotoksikosis berat/badai tiroid. Opsi B: Salah. Methimazole adalah obat antitiroid lini pertama golongan tioamida yang menghambat sintesis hormon tiroid. Opsi C: Benar (TIDAK termasuk pilihan terapi). Levothyroxine adalah hormon T4 eksogen yang digunakan untuk mengobati hipotiroidisme, bukan hipertiroidisme. Opsi D: Salah. Propiltiourasil (PTU) adalah antitiroid golongan tioamida yang menghambat sintesis hormon tiroid dan konversi perifer T4 menjadi T3. Opsi E: Salah. Larutan Lugol (iodium/kalium iodida) digunakan pada persiapan praoperasi tiroid dan badai tiroid untuk menghambat organiﬁkasi (efek Wolﬀ-Chaikoﬀ) dan pelepasan hormon.",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Thyroid & Antithyroid Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 38 (Thyroid & Antithyroid Drugs). Halaman 275 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Thyroid & Antithyroid Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 38 (Thyroid & Antithyroid Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3681"
   },
@@ -89329,7 +89329,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Farmakologi Endokrin",
     "subtopic": null,
-    "question": "Nava (23 tahun) datang ke UGD dengan keluhan sesak napas sejak 1 jam lalu disertai batuk berdahak putih dan mengi. Ia memiliki riwayat asma yang tidak membaik dengan salbutamol Halaman 276 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) oral. Pemeriksaan ﬁsik menunjukkan wheezing pada kedua lapang paru dan didiagnosis eksaserbasi akut asma. Kortikosteroid yang dapat diberikan secara injeksi adalah:",
+    "question": "Nava (23 tahun) datang ke UGD dengan keluhan sesak napas sejak 1 jam lalu disertai batuk berdahak putih dan mengi. Ia memiliki riwayat asma yang tidak membaik dengan salbutamol Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) oral. Pemeriksaan ﬁsik menunjukkan wheezing pada kedua lapang paru dan didiagnosis eksaserbasi akut asma. Kortikosteroid yang dapat diberikan secara injeksi adalah:",
     "options": [
       "A. Methylprednisolone",
       "B. Beclomethasone",
@@ -89358,7 +89358,7 @@ window.QUESTION_BANK = [
     "subtopic": null,
     "question": "Di bawah ini adalah indikasi penggunaan oksitosin, KECUALI:",
     "options": [
-      "A. Peningkatan pengosongan ASI pada penyumbatan ASI atau mastitis puerperalis Halaman 277 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "A. Peningkatan pengosongan ASI pada penyumbatan ASI atau mastitis puerperalis Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "B. Membantu mengeluarkan plasenta",
       "C. Membantu induksi persalinan pada ketuban pecah dini",
       "D. Mencegah terjadinya abortus",
@@ -89388,7 +89388,7 @@ window.QUESTION_BANK = [
     "options": [
       "A. Menghambat sekresi TSH",
       "B. Menghambat proteolisis globulin pengikat tiroid",
-      "C. Menghambat penyerapan iodida oleh sel-sel di tiroid Halaman 278 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "C. Menghambat penyerapan iodida oleh sel-sel di tiroid Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "D. Mempercepat metabolisme perifer T3",
       "E. Mencegah penambahan iodium ke residu tirosin pada tiroglobulin"
     ],
@@ -89422,7 +89422,7 @@ window.QUESTION_BANK = [
     "answer": 0,
     "media": null,
     "discussion": {
-      "jawabanTepat": "Pil oral kombinasi (mengandung estrogen) Halaman 279 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "Pil oral kombinasi (mengandung estrogen) Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Estrogen eksogen yang terkandung dalam pil oral kombinasi (umumnya etinilestradiol) menghambat reseptor prolaktin di kelenjar mammae sehingga secara langsung menekan sintesis dan volume produksi ASI. Oleh karena itu, seluruh kontrasepsi hormonal kombinasi (pil, koyo, cincin vagina, maupun suntikan kombinasi) tidak dianjurkan pada ibu yang sedang menyusui, terutama selama 6 bulan pertama masa laktasi eksklusif. Sebagai alternatif yang aman, ibu menyusui dianjurkan menggunakan metode kontrasepsi progestin saja (mini pil, DMPA, implan, LNG-IUS) atau metode non-hormonal.",
       "eliminasi": "Opsi A: Benar. Komponen estrogen dalam pil oral kombinasi menekan aksi prolaktin pada kelenjar payudara sehingga menurunkan produksi ASI. Opsi B: Salah. Mini pil hanya mengandung progestin dan tidak menghambat produksi ASI sehingga aman bagi ibu menyusui. Opsi C: Salah. KB suntik 3 bulan (DMPA) hanya mengandung progestin dan tidak mengganggu laktasi (dapat diberikan setelah 6 minggu pascapersalinan). Opsi D: Salah. Implan levonorgestrel merupakan kontrasepsi progestin saja yang aman digunakan oleh ibu menyusui. Opsi E: Salah. IUD hormonal (LNG-IUS) melepaskan levonorgestrel secara lokal tanpa estrogen sehingga tidak memengaruhi produksi ASI.",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Gonadal Hormones & Contraceptives (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 40 (The Gonadal Hormones & Inhibitors)."
@@ -89450,7 +89450,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Fenasetin",
-      "mekanisme": "Dalam konsep biotransformasi obat, sebagian senyawa yang sudah memiliki aktivitas farmakologi tetap menghasilkan metabolit aktif dengan efek serupa obat induknya (active drug to active metabolite). Fenasetin memiliki efek analgesik-antipiretik dan mengalami O-dealkilasi oksidatif oleh enzim CYP450 di hepar menjadi asetaminofen (parasetamol) yang juga memiliki aktivitas analgesik-antipiretik yang sama. Sebaliknya, prednison merupakan prodrug (bentuk Halaman 280 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) inaktif) yang baru menjadi aktif secara farmakologis setelah direduksi oleh 11-beta- hidroksisteroid dehidrogenase tipe 1 di hati menjadi prednisolon.",
+      "mekanisme": "Dalam konsep biotransformasi obat, sebagian senyawa yang sudah memiliki aktivitas farmakologi tetap menghasilkan metabolit aktif dengan efek serupa obat induknya (active drug to active metabolite). Fenasetin memiliki efek analgesik-antipiretik dan mengalami O-dealkilasi oksidatif oleh enzim CYP450 di hepar menjadi asetaminofen (parasetamol) yang juga memiliki aktivitas analgesik-antipiretik yang sama. Sebaliknya, prednison merupakan prodrug (bentuk Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) inaktif) yang baru menjadi aktif secara farmakologis setelah direduksi oleh 11-beta- hidroksisteroid dehidrogenase tipe 1 di hati menjadi prednisolon.",
       "eliminasi": "Opsi A: Salah. Prednison adalah prodrug yang secara intrinsik tidak aktif (atau sangat lemah) dan harus mengalami aktivasi metabolik menjadi prednisolon agar berikatan dengan reseptor glukokortikoid. Opsi B: Salah. Kortisol (hidrokortison) adalah hormon aktif yang dimetabolisme (dioksidasi oleh 11-beta-HSD2) menjadi kortison yang bersifat inaktif. Opsi C: Salah. Deksametason adalah glukokortikoid aktif yang dimetabolisme di hepar (terutama oleh CYP3A4) menjadi metabolit hidroksilasi yang inaktif. Opsi D: Salah. Efedrin sebagian besar diekskresikan dalam bentuk utuh melalui urin dan hanya sebagian kecil mengalami demetilasi menjadi norefedrin, bukan contoh klasik metabolit aktif identik di farmakologi. Opsi E: Benar. Fenasetin adalah contoh klasik obat aktif yang dimetabolisme di hepar menjadi asetaminofen (parasetamol) dengan aktivitas analgesik-antipiretik yang sama dengan obat semula.",
       "rujukan": "Modul Kuliah FK UNAIR: Farmakokinetik – Biotransformasi & Endocrine Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 4 (Drug Biotransformation) & Ch. 39."
     },
@@ -89477,7 +89477,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Meningkatkan sekresi insulin",
-      "mekanisme": "Obat antidiabetik oral golongan sulfonilurea (seperti glibenklamid, glipizide, glimepiride, dan gliklazid) bekerja utama sebagai insulin secretagogue dengan meningkatkan sekresi insulin endogen dari sel beta pankreas. Sulfonilurea berikatan dengan reseptor SUR1 pada kanal kalium peka-ATP (K-ATP), menghambat eﬂuks ion K+, menyebabkan depolarisasi membran sel beta, membuka kanal Ca2+ berpintu voltase, dan memicu eksositosis granul insulin. Oleh karena itu, terapi sulfonilurea mensyaratkan masih adanya fungsi sel beta pankreas yang tersisa pada pasien DM tipe 2. Halaman 281 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Obat antidiabetik oral golongan sulfonilurea (seperti glibenklamid, glipizide, glimepiride, dan gliklazid) bekerja utama sebagai insulin secretagogue dengan meningkatkan sekresi insulin endogen dari sel beta pankreas. Sulfonilurea berikatan dengan reseptor SUR1 pada kanal kalium peka-ATP (K-ATP), menghambat eﬂuks ion K+, menyebabkan depolarisasi membran sel beta, membuka kanal Ca2+ berpintu voltase, dan memicu eksositosis granul insulin. Oleh karena itu, terapi sulfonilurea mensyaratkan masih adanya fungsi sel beta pankreas yang tersisa pada pasien DM tipe 2. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah. Sulfonilurea justru merangsang pelepasan insulin dari sel beta pankreas, bukan menurunkannya. Opsi B: Salah. Sulfonilurea tidak bekerja dengan menaikkan tekanan darah; efeknya berfokus pada homeostasis glukosa darah. Opsi C: Salah. Penghambatan absorpsi karbohidrat/gula di usus halus merupakan mekanisme kerja golongan inhibitor alfa-glukosidase (acarbose, miglitol). Opsi D: Salah. Pilihan (e) menyatakan mekanisme kerja utama sulfonilurea secara tepat. Opsi E: Benar. Mekanisme utama sulfonilurea adalah menutup kanal K-ATP sel beta pankreas sehingga meningkatkan sekresi insulin.",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs)."
     },
@@ -89505,7 +89505,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Meningkatkan risiko hipoglikemia",
       "mekanisme": "Metabolisme etanol di hepar oleh enzim alkohol dehidrogenase dan aldehida dehidrogenase menghasilkan peningkatan rasio NADH/NAD+ yang secara langsung menghambat jalur glukoneogenesis hepatik. Pada pasien diabetes yang menggunakan insulin atau sulfonilurea (serta antidiabetik lainnya), hambatan glukoneogenesis hati ini melumpuhkan mekanisme kompensasi ﬁsiologis terhadap penurunan glukosa darah sehingga secara drastis meningkatkan risiko hipoglikemia berat (terutama bila dikonsumsi saat perut kosong). Selain itu, konsumsi alkohol juga dapat menyamarkan gejala neuroglikopenik hipoglikemia dan meningkatkan risiko asidosis laktat pada pengguna metformin.",
-      "eliminasi": "Opsi A: Salah. Alkohol justru menghambat sekresi ADH sehingga bersifat diuretik akut, bukan menyebabkan retensi cairan sebagai bahaya utamanya dengan antidiabetik. Opsi B: Salah. Interaksi akut utama alkohol dengan antidiabetik bukan menurunkan efektivitasnya, melainkan mempotensiasi penurunan glukosa darah hingga hipoglikemia. Opsi C: Benar. Alkohol menghambat glukoneogenesis hepatik sehingga sangat meningkatkan risiko hipoglikemia berat pada pasien pengguna obat antidiabetik. Halaman 282 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Meskipun konsumsi alkohol kronis dapat menaikkan tekanan darah, alasan farmakologis utama pelarangannya bersama obat antidiabetik adalah risiko hipoglikemia akut. Opsi E: Salah. Pilihan (c) adalah jawaban yang tepat secara farmakologi klinis.",
+      "eliminasi": "Opsi A: Salah. Alkohol justru menghambat sekresi ADH sehingga bersifat diuretik akut, bukan menyebabkan retensi cairan sebagai bahaya utamanya dengan antidiabetik. Opsi B: Salah. Interaksi akut utama alkohol dengan antidiabetik bukan menurunkan efektivitasnya, melainkan mempotensiasi penurunan glukosa darah hingga hipoglikemia. Opsi C: Benar. Alkohol menghambat glukoneogenesis hepatik sehingga sangat meningkatkan risiko hipoglikemia berat pada pasien pengguna obat antidiabetik. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Meskipun konsumsi alkohol kronis dapat menaikkan tekanan darah, alasan farmakologis utama pelarangannya bersama obat antidiabetik adalah risiko hipoglikemia akut. Opsi E: Salah. Pilihan (c) adalah jawaban yang tepat secara farmakologi klinis.",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 23 & Ch. 41."
     },
     "id": "Q3689"
@@ -89533,7 +89533,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Insulin lispro, aspart, dan glulisine",
       "mekanisme": "Analog insulin kerja cepat (rapid-acting insulin) terdiri atas insulin lispro, insulin aspart, dan insulin glulisine. Ketiga analog ini dimodiﬁkasi pada rantai asam aminonya agar cepat terdisosiasi dari bentuk heksamer menjadi monomer di jaringan subkutan, menghasilkan mula kerja sangat cepat (5-15 menit), puncak kerja pada 1-2 jam, dan durasi kerja 3-5 jam. Proﬁl farmakokinetik tersebut menyerupai sekresi insulin prandial ﬁsiologis sehingga ideal disuntikkan sesaat sebelum makan untuk mengendalikan lonjakan glukosa postprandial.",
       "eliminasi": "Opsi A: Benar. Insulin lispro, aspart, dan glulisine merupakan tiga analog utama golongan rapid- acting insulin. Opsi B: Salah. Insulin NPH (Neutral Protamine Hagedorn) dan lente termasuk golongan insulin kerja menengah (intermediate-acting). Opsi C: Salah. Insulin glargine dan detemir merupakan analog insulin kerja panjang (long-acting) untuk kebutuhan insulin basal. Opsi D: Salah. Insulin degludec (ultra-long acting) dan ultralente merupakan sediaan insulin kerja panjang/sangat panjang. Opsi E: Salah. Regular insulin termasuk golongan kerja singkat (short-acting, onset 30-60 menit), sedangkan NPH adalah kerja menengah (intermediate-acting).",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Halaman 283 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3690"
   },
@@ -89560,7 +89560,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Hanya untuk pasien diabetes melitus tipe 1",
       "mekanisme": "Insulin mutlak diperlukan oleh seluruh pasien diabetes melitus tipe 1 karena deﬁsiensi insulin absolut akibat destruksi sel beta pankreas. Namun, insulin TIDAK hanya digunakan pada DM tipe 1; insulin juga diindikasikan luas pada pasien DM tipe 2 yang gagal mencapai target glikemik dengan antidiabetik oral, DM tipe 2 dengan stres metabolik berat/infeksi/ulkus/perioperatif, diabetes melitus gestasional, serta kegawatdaruratan hiperglikemia (KAD dan HHS). Di sisi lain, ambilan glukosa oleh otak/SSP (melalui transporter GLUT1 dan GLUT3) bersifat independen terhadap insulin, dan insulin secara efektif menekan lipolisis serta ketogenesis sehingga mencegah ketoasidosis.",
       "eliminasi": "Opsi A: Salah (pernyataan ini benar). Insulin kerja cepat/singkat (seperti regular insulin atau analog rapid-acting IV) digunakan dalam tata laksana kegawatdaruratan koma hiperglikemik (KAD/HHS). Opsi B: Benar (pernyataan ini TIDAK BENAR). Insulin digunakan tidak hanya pada DM tipe 1, tetapi juga pada DM tipe 2 tertentu, DM gestasional, dan kondisi hiperglikemia akut berat. Opsi C: Salah (pernyataan ini benar). Ambilan glukosa di sistem saraf pusat (otak) dimediasi oleh GLUT1 dan GLUT3 yang tidak bergantung pada insulin. Opsi D: Salah (pernyataan ini benar). Sediaan campuran (premixed) atau kombinasi basal-bolus antara kerja cepat/singkat dan menengah/panjang lazim dipakai untuk mengoptimalkan kontrol glikemik dan kepatuhan pasien. Opsi E: Salah (pernyataan ini benar). Insulin menghambat lipolisis jaringan adiposa dan ketogenesis hepatik sehingga mencegah terjadinya ketoasidosis diabetikum.",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Halaman 284 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3691"
   },
@@ -89587,7 +89587,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Dapat menghambat maturasi paru janin",
       "mekanisme": "Kortikosteroid antenatal (khususnya betamethasone atau dexamethasone yang mudah menembus sawar plasenta) justru secara klinis diberikan pada ibu hamil dengan ancaman persalinan prematur untuk MEMPERCEPAT maturasi paru janin. Glukokortikoid menstimulasi pneumosit tipe II pada alveolus janin untuk memproduksi surfaktan paru sehingga menurunkan risiko sindrom gangguan napas neonatus (respiratory distress syndrome/RDS). Sebaliknya, penggunaan kortikosteroid jangka panjang memang dapat menyebabkan hambatan pertumbuhan linear pada anak, katarak subkapsular posterior, osteoporosis akibat inhibisi osteoblas serta gangguan absorpsi kalsium, dan sebagian besar glukokortikoid (terutama kortisol/hidrokortison) juga memiliki efek mineralokortikoid.",
       "eliminasi": "Opsi A: Salah (pernyataan ini benar). Terapi glukokortikoid kronis pada anak menekan sintesis kolagen, aksi GH/IGF-1, dan proliferasi lempeng epiﬁsis sehingga menghambat pertumbuhan. Opsi B: Salah (pernyataan ini benar). Penggunaan kortikosteroid jangka panjang merupakan faktor risiko klasik terjadinya katarak subkapsular posterior dan glaukoma. Opsi C: Salah (pernyataan ini benar). Kortikosteroid menurunkan absorpsi kalsium di usus, meningkatkan ekskresi kalsium ginjal, dan menekan aktivitas osteoblas sehingga memicu osteoporosis. Opsi D: Benar (pernyataan ini TIDAK BENAR). Kortikosteroid justru mempercepat maturasi paru janin dan sintesis surfaktan, bukan menghambatnya. Opsi E: Salah (pernyataan ini benar). Glukokortikoid alami (kortisol) maupun beberapa sintetik (prednison/prednisolon) memiliki aktivitas mineralokortikoid dengan derajat bervariasi.",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Corticosteroids (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 39 (Adrenocorticosteroids & Adrenocortical Antagonists). Halaman 285 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Corticosteroids (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 39 (Adrenocorticosteroids & Adrenocortical Antagonists). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3692"
   },
@@ -89615,7 +89615,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Miglitol",
       "mekanisme": "Miglitol (bersama acarbose) termasuk golongan inhibitor enzim alfa-glukosidase yang bekerja secara kompetitif dan reversibel di brush border epitel usus halus. Dengan menghambat enzim glukoamilase, sukrase, maltase, dan isomaltase, miglitol memperlambat pemecahan oligosakarida dan disakarida menjadi monosakarida yang dapat diserap, sehingga menekan lonjakan glukosa darah postprandial tanpa menyebabkan kenaikan berat badan maupun hipoglikemia monoterapi. Obat ini harus diminum tepat bersama suapan pertama makan atau sesaat sebelum makan agar berada di lumen usus bersamaan dengan karbohidrat makanan.",
       "eliminasi": "Opsi A: Salah. Glipizide (sulfonilurea) merangsang sekresi insulin pankreas dan justru cenderung menyebabkan kenaikan berat badan serta risiko hipoglikemia. Opsi B: Benar. Miglitol adalah inhibitor alfa-glukosidase yang diminum sesaat sebelum/bersama suapan pertama makan untuk memperlambat pencernaan dan absorpsi karbohidrat di usus halus. Opsi C: Salah. Pioglitazone (thiazolidinedione) adalah insulin sensitizer di jaringan perifer yang sering menimbulkan efek samping penambahan berat badan dan edema. Opsi D: Salah. Exenatide adalah agonis reseptor GLP-1 injeksi yang merangsang sekresi insulin bergantung glukosa dan memperlambat pengosongan lambung, bukan penghambat enzim absorpsi karbohidrat usus. Opsi E: Salah. Sitagliptin adalah inhibitor enzim DPP-4 oral yang memperpanjang kerja hormon inkretin endogen, bukan penghambat absorpsi karbohidrat.",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Halaman 286 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3693"
   },
@@ -89642,7 +89642,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Insulin aspart",
       "mekanisme": "Ketoasidosis diabetikum (KAD) pada pasien diabetes melitus tipe 1 merupakan kegawatdaruratan endokrin akibat deﬁsiensi insulin absolut yang memicu hiperglikemia berat, lipolisis masif, dan akumulasi badan keton. Tata laksana akutnya (bersama resusitasi cairan dan koreksi kalium) memerlukan insulin kerja cepat atau kerja singkat (regular insulin IV atau analog rapid-acting seperti insulin aspart/lispro) untuk segera menurunkan glukosa darah serta menghentikan ketogenesis. Obat antidiabetik oral sama sekali tidak efektif pada DM tipe 1, sedangkan insulin kerja menengah dan panjang tidak cocok untuk koreksi akut KAD karena onsetnya lambat dan sulit dititrasi.",
       "eliminasi": "Opsi A: Salah. Tolbutamide adalah sulfonilurea generasi pertama yang tidak efektif pada DM tipe 1 karena sel beta pankreas sudah rusak. Opsi B: Benar. Insulin aspart adalah analog insulin kerja cepat (rapid-acting) yang dapat segera menurunkan hiperglikemia dan menghentikan ketogenesis pada KAD. Opsi C: Salah. Glyburide (sulfonilurea) tidak bermanfaat pada DM tipe 1 dan kontraindikasi pada kondisi ketoasidosis diabetikum. Opsi D: Salah. NPH insulin merupakan insulin kerja menengah (onset 1-2 jam, suspensi tidak boleh diberikan IV) sehingga tidak sesuai untuk terapi akut KAD. Opsi E: Salah. Insulin detemir adalah insulin basal kerja panjang dengan onset lambat dan tidak digunakan untuk koreksi cepat ketoasidosis.",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Halaman 287 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3694"
   },
@@ -89670,7 +89670,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Mengaktifkan reseptor PPAR-gamma yang mengatur transkripsi gen untuk pemanfaatan glukosa",
       "mekanisme": "Golongan thiazolidinedione (pioglitazone dan rosiglitazone) bekerja sebagai agonis reseptor inti peroxisome proliferator-activated receptor-gamma (PPAR-gamma) yang banyak diekspresikan di jaringan adiposa, otot rangka, dan hepar. Aktivasi PPAR-gamma membentuk heterodimer dengan reseptor retinoid X (RXR) dan memodulasi transkripsi berbagai gen yang terlibat dalam metabolisme glukosa dan lipid, termasuk meningkatkan ekspresi transporter GLUT4 serta adiponektin. Hasil akhirnya adalah peningkatan sensitivitas jaringan perifer terhadap insulin (insulin sensitizer) dan penurunan produksi glukosa hepatik dengan onset kerja penuh dalam beberapa minggu.",
       "eliminasi": "Opsi A: Salah. Analog amilin sintetik (37 asam amino) adalah pramlintide, bukan thiazolidinedione. Opsi B: Salah. Aktivasi tirosin kinase intrinsik dan autofosforilasi reseptor insulin merupakan mekanisme kerja hormon insulin secara langsung. Opsi C: Benar. Thiazolidinedione mengaktifkan reseptor inti PPAR-gamma yang mengatur transkripsi gen untuk meningkatkan sensitivitas insulin dan pemanfaatan glukosa. Opsi D: Salah. Penghambatan enzim DPP-4 yang mendegradasi GLP-1 merupakan mekanisme kerja golongan gliptin (sitagliptin, vildagliptin, linagliptin). Opsi E: Salah. Penghambatan SGLT2 di tubulus proksimal ginjal untuk menginduksi glukosuria adalah mekanisme kerja golongan gliﬂozin (empagliﬂozin, dapagliﬂozin, canagliﬂozin).",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Halaman 288 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Antidiabetic Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 41 (Pancreatic Hormones & Glucose-Lowering Drugs). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3695"
   },
@@ -89697,7 +89697,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Levonorgestrel",
       "mekanisme": "Levonorgestrel merupakan progestin pilihan utama untuk kontrasepsi darurat oral (emergency/post-coital contraception) yang efektif bila diminum dalam rentang maksimal 72 jam setelah hubungan seksual tanpa pengaman (dosis tunggal 1,5 mg atau 0,75 mg dua kali selang 12 jam). Mekanisme kerja utamanya adalah menghambat atau menunda lonjakan LH (LH surge) sehingga mencegah terjadinya ovulasi, di samping mengentalkan mukus serviks yang menghambat motilitas sperma. Semakin dini levonorgestrel dikonsumsi pascakoitus, semakin tinggi efektivitasnya dalam mencegah kehamilan (dan obat ini tidak mengganggu kehamilan yang sudah terimplantasi).",
       "eliminasi": "Opsi A: Benar. Levonorgestrel adalah obat kontrasepsi darurat oral (post-coital) standar yang dikonsumsi dalam 72 jam pascakoitus untuk mencegah/menunda ovulasi. Opsi B: Salah. Clomiphene citrate justru merupakan obat penginduksi ovulasi untuk meningkatkan kesuburan pada pasien infertilitas. Opsi C: Salah. Oksitosin adalah hormon uterotonika untuk induksi persalinan dan mengatasi atonia uteri, bukan kontrasepsi darurat. Opsi D: Salah. Bromocriptine adalah agonis dopamin untuk terapi hiperprolaktinemia dan akromegali. Opsi E: Salah. Estradiol valerat adalah preparat estrogen untuk terapi sulih hormon, bukan pilihan kontrasepsi darurat 72 jam.",
-      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Gonadal Hormones & Contraceptives (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 40 (The Gonadal Hormones & Inhibitors). Halaman 289 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Gonadal Hormones & Contraceptives (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 40 (The Gonadal Hormones & Inhibitors). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3696"
   },
@@ -89737,7 +89737,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Farmakologi Endokrin",
     "subtopic": null,
-    "question": "Obat atau modalitas terapi yang menurunkan produksi hormon tiroid dalam jangka panjang (permanen) adalah: Halaman 290 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Obat atau modalitas terapi yang menurunkan produksi hormon tiroid dalam jangka panjang (permanen) adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Radioactive iodine (I-131)",
       "B. Propranolol",
@@ -89767,7 +89767,7 @@ window.QUESTION_BANK = [
     "question": "Xeno (54 tahun) datang ke Unit Gawat Darurat rumah sakit dengan tanda-tanda insuﬁsiensi adrenal akut yang parah. Pasien harus segera diobati. Kombinasi obat berikut yang paling rasional untuk pasien ini adalah:",
     "options": [
       "A. Fludrocortisone dan metyrapone",
-      "B. Dexamethasone dan metyrapone Halaman 291 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "B. Dexamethasone dan metyrapone Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "C. Triamcinolone dan dexamethasone",
       "D. Aldosterone dan ﬂudrocortisone",
       "E. Cortisol dan ﬂudrocortisone"
@@ -89797,7 +89797,7 @@ window.QUESTION_BANK = [
       "B. Propranolol",
       "C. Radioactive iodine",
       "D. Levothyroxine",
-      "E. Prednisone Halaman 292 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Prednisone Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 1,
     "media": null,
@@ -89829,7 +89829,7 @@ window.QUESTION_BANK = [
     "answer": 2,
     "media": null,
     "discussion": {
-      "jawabanTepat": "Lugol's solution Halaman 293 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "Lugol's solution Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Sebelum menjalani reseksi bedah tiroid (tiroidektomi) pada pasien hipertiroidisme, pemberian iodida anorganik dosis tinggi berupa larutan Lugol (kombinasi iodium dan kalium iodida) selama 10-14 hari praoperasi merupakan prosedur standar. Iodida dosis tinggi secara cepat menghambat proteolisis tiroglobulin dan pelepasan hormon tiroid ke sirkulasi serta menekan organiﬁkasi (efek Wolﬀ-Chaikoﬀ). Lebih penting lagi bagi ahli bedah, larutan Lugol secara signiﬁkan mengurangi ukuran, vaskularitas, dan kerapuhan (friabilitas) kelenjar tiroid yang hiperplastik sehingga meminimalkan risiko perdarahan masif intraoperatif dan badai tiroid.",
       "eliminasi": "Opsi A: Salah. Radioactive iodine (I-131) adalah terapi ablasi deﬁnitif alternatif dari pembedahan, bukan obat persiapan praoperasi tiroidektomi. Opsi B: Salah. Propiltiourasil digunakan untuk mencapai status eutiroid sebelum operasi, tetapi tioamida justru cenderung meningkatkan vaskularitas kelenjar tiroid sehingga tetap membutuhkan larutan Lugol menjelang bedah. Opsi C: Benar. Lugol's solution diberikan 10-14 hari sebelum tiroidektomi untuk menghambat pelepasan hormon tiroid serta mengecilkan dan mengurangi vaskularitas kelenjar tiroid agar perdarahan bedah minimal. Opsi D: Salah. Methimazole dipakai untuk mengendalikan sintesis hormon tiroid jangka panjang/pre-eutiroid, namun tidak menurunkan vaskularitas kelenjar tiroid menjelang pembedahan seperti larutan Lugol. Opsi E: Salah. Metamizole (antalgin/dipiron) adalah analgesik-antipiretik, bukan obat antitiroid (sering menjadi pengecoh nama yang mirip dengan methimazole).",
       "rujukan": "Modul Kuliah FK UNAIR: Endocrine Drugs – Thyroid & Antithyroid Drugs (Dr. Maftuchah Rochmanti, dr., M.Kes., MFT_END_FKUA'23); Katzung's Basic & Clinical Pharmacology, 16th ed., Ch. 38 (Thyroid & Antithyroid Drugs)."
@@ -89850,7 +89850,7 @@ window.QUESTION_BANK = [
       "B. Sikloplegia",
       "C. Diare",
       "D. Spasme otot bergaris",
-      "E. Hiperventilasi Halaman 294 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Hiperventilasi Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 1,
     "media": null,
@@ -89882,7 +89882,7 @@ window.QUESTION_BANK = [
     "answer": 2,
     "media": null,
     "discussion": {
-      "jawabanTepat": "Menghambat pelepasan asetilkolin (ACh) di presinaps Halaman 295 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "jawabanTepat": "Menghambat pelepasan asetilkolin (ACh) di presinaps Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "mekanisme": "Toksin botulinum merupakan metaloprotease seng yang masuk ke dalam terminal akson saraf kolinergik presinaps dan memecah protein kompleks SNARE (seperti SNAP-25, sinaptobrevin/VAMP, atau sintaksin). Protein SNARE sangat esensial untuk proses fusi vesikel sinaptik dengan membran presinaps agar terjadi eksositosis neurotransmiter. Akibat pemotongan protein tersebut, pelepasan asetilkolin (ACh) ke celah sinaps terhambat secara ireversibel sehingga transmisi impuls ke otot rangka maupun efektor parasimpatis terhenti dan menyebabkan relaksasi/paralisis otot ﬂaksid. Pemulihan fungsi saraf baru terjadi setelah terbentuk tunas akson dan sintesis protein SNARE baru dalam beberapa minggu hingga bulan.",
       "eliminasi": "Opsi A: Salah. Penghambatan reseptor muskarinik postganglion merupakan mekanisme kerja obat antimuskarinik seperti atropin dan skopolamin. Opsi B: Salah. Penghambatan reseptor nikotinik di NMJ merupakan mekanisme kerja pelumpuh otot non-depolarisasi seperti rokuronium atau vekuronium. Opsi C: Benar. Toksin botulinum memecah protein SNARE di ujung saraf presinaps sehingga menghambat eksositosis/pelepasan asetilkolin. Opsi D: Salah. Transmisi utama di ganglion otonom diperantarai oleh reseptor nikotinik (NN), bukan target utama blokade toksin botulinum. Opsi E: Salah. Pengikatan dan inhibisi enzim asetilkolinesterase merupakan mekanisme kerja organofosfat, karbamat, dan ﬁsostigmin.",
       "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 6 & Chapter 58; Casarett & Doull's Toxicology."
@@ -89909,7 +89909,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Hipertermia",
-      "mekanisme": "Alkaloid belladonna (seperti atropin dan skopolamin) merupakan antagonis kompetitif reseptor muskarinik yang sangat poten di sistem saraf pusat maupun perifer. Pada anak-anak, efek toksik yang paling berbahaya dan sering berakibat fatal adalah hipertermia berat (atropine fever), yang bahkan dapat muncul pada dosis relatif kecil. Hipertermia ini terjadi akibat blokade reseptor muskarinik M3 pada kelenjar keringat yang diinervasi serabut simpatis kolinergik, Halaman 296 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) sehingga mekanisme pembuangan panas tubuh melalui evaporasi keringat (anhidrosis) terhenti total. Suhu tubuh yang melonjak ekstrem (>40–42 °C) pada anak dapat memicu kejang, kerusakan neuron permanen, kolaps kardiovaskular, dan kematian.",
+      "mekanisme": "Alkaloid belladonna (seperti atropin dan skopolamin) merupakan antagonis kompetitif reseptor muskarinik yang sangat poten di sistem saraf pusat maupun perifer. Pada anak-anak, efek toksik yang paling berbahaya dan sering berakibat fatal adalah hipertermia berat (atropine fever), yang bahkan dapat muncul pada dosis relatif kecil. Hipertermia ini terjadi akibat blokade reseptor muskarinik M3 pada kelenjar keringat yang diinervasi serabut simpatis kolinergik, Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) sehingga mekanisme pembuangan panas tubuh melalui evaporasi keringat (anhidrosis) terhenti total. Suhu tubuh yang melonjak ekstrem (>40–42 °C) pada anak dapat memicu kejang, kerusakan neuron permanen, kolaps kardiovaskular, dan kematian.",
       "eliminasi": "Opsi A: Salah. Meskipun membran mukosa sangat kering (xerostomia), dehidrasi bukanlah penyebab kematian utama yang paling akut dibandingkan hipertermia berat. Opsi B: Salah. Halusinasi dan delirium merupakan manifestasi toksisitas SSP yang khas, namun umumnya tidak langsung mengancam nyawa seperti hipertermia ekstrem. Opsi C: Salah. Toksisitas belladonna lebih menonjol menimbulkan takikardia daripada hipertensi berat yang mengancam nyawa. Opsi D: Benar. Hipertermia berat akibat supresi total sekresi keringat (anhidrosis) merupakan komplikasi paling berbahaya dan berpotensi fatal pada anak dengan keracunan alkaloid belladonna. Opsi E: Salah. Blokade konduksi interventrikular bukan merupakan efek toksik khas alkaloid belladonna (atropin justru mempercepat konduksi nodus AV).",
       "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 8 (Cholinoceptor-Blocking Drugs) & Chapter 58; Farmakologi dan Terapi FKUI Ed. 5."
     },
@@ -89935,7 +89935,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "(1), (3)",
-      "mekanisme": "Intoksikasi akut atropin menimbulkan tokidrom antikolinergik (antimuskarinik) yang secara klasik diingat dengan mnemonik 'hot as a hare, blind as a bat, dry as a bone, red as a beet, mad as a hatter'. Blokade reseptor M3 pada kelenjar keringat menyebabkan anhidrosis dan hipertermia (pernyataan 1 benar), sedangkan blokade reseptor M2 pada nodus sinoatrial menghilangkan tonus vagal sehingga memicu takikardia (pernyataan 3 benar). Pernyataan (2) miosis jelas salah karena atropin memblok otot sﬁngter pupil (M3) sehingga menimbulkan Halaman 297 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) midriasis dan sikloplegia. Catatan klinis: penurunan bising usus (4) sebenarnya juga merupakan bagian dari sindrom antimuskarinik, namun karena format pilihan tipe 1-2-3-4 tidak menyediakan kombinasi (1),(3),(4) sementara pernyataan (2) pasti salah, maka jawaban yang paling tepat adalah b. (1), (3).",
+      "mekanisme": "Intoksikasi akut atropin menimbulkan tokidrom antikolinergik (antimuskarinik) yang secara klasik diingat dengan mnemonik 'hot as a hare, blind as a bat, dry as a bone, red as a beet, mad as a hatter'. Blokade reseptor M3 pada kelenjar keringat menyebabkan anhidrosis dan hipertermia (pernyataan 1 benar), sedangkan blokade reseptor M2 pada nodus sinoatrial menghilangkan tonus vagal sehingga memicu takikardia (pernyataan 3 benar). Pernyataan (2) miosis jelas salah karena atropin memblok otot sﬁngter pupil (M3) sehingga menimbulkan Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) midriasis dan sikloplegia. Catatan klinis: penurunan bising usus (4) sebenarnya juga merupakan bagian dari sindrom antimuskarinik, namun karena format pilihan tipe 1-2-3-4 tidak menyediakan kombinasi (1),(3),(4) sementara pernyataan (2) pasti salah, maka jawaban yang paling tepat adalah b. (1), (3).",
       "eliminasi": "Opsi A: Salah. Memuat pernyataan (2) miosis, padahal intoksikasi atropin menyebabkan midriasis (dilatasi pupil). Opsi B: Benar. Pernyataan (1) hipertermia dan (3) takikardia keduanya benar secara farmakologis dan tidak mengandung pernyataan salah (miosis). Opsi C: Salah. Memuat pernyataan (2) miosis yang bertentangan dengan efek midriatik atropin. Opsi D: Salah. Mengabaikan manifestasi kardinal intoksikasi atropin yaitu hipertermia (1) dan takikardia (3). Opsi E: Salah. Memuat pernyataan (2) miosis yang keliru pada keracunan atropin.",
       "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 8 & Chapter 58; Farmakologi dan Terapi FKUI Ed. 5."
     },
@@ -89961,7 +89961,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Fisostigmin",
-      "mekanisme": "Trihexyphenidil adalah obat antimuskarinik sentral untuk mengatasi gejala ekstrapiramidal yang pada dosis berlebih memicu sindrom toksisitas antikolinergik sentral (kebingungan, delirium, depresi SSP) maupun perifer (takikardia 160x/menit). Fisostigmin merupakan inhibitor asetilkolinesterase reversibel berstruktur amina tersier (tidak bermuatan pada pH ﬁsiologis) sehingga bersifat lipoﬁlik dan mampu menembus sawar darah otak (blood-brain barrier). Dengan menghambat degradasi asetilkolin baik di SSP maupun perifer, ﬁsostigmin meningkatkan kadar ACh di sinaps untuk mengalahkan blokade kompetitif trihexyphenidil pada reseptor muskarinik. Oleh karena itu, ﬁsostigmin adalah antidotum spesiﬁk untuk keracunan antikolinergik yang disertai manifestasi SSP. Halaman 298 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "mekanisme": "Trihexyphenidil adalah obat antimuskarinik sentral untuk mengatasi gejala ekstrapiramidal yang pada dosis berlebih memicu sindrom toksisitas antikolinergik sentral (kebingungan, delirium, depresi SSP) maupun perifer (takikardia 160x/menit). Fisostigmin merupakan inhibitor asetilkolinesterase reversibel berstruktur amina tersier (tidak bermuatan pada pH ﬁsiologis) sehingga bersifat lipoﬁlik dan mampu menembus sawar darah otak (blood-brain barrier). Dengan menghambat degradasi asetilkolin baik di SSP maupun perifer, ﬁsostigmin meningkatkan kadar ACh di sinaps untuk mengalahkan blokade kompetitif trihexyphenidil pada reseptor muskarinik. Oleh karena itu, ﬁsostigmin adalah antidotum spesiﬁk untuk keracunan antikolinergik yang disertai manifestasi SSP. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "eliminasi": "Opsi A: Salah. Atropin adalah antagonis muskarinik yang justru akan memperberat gejala toksisitas antikolinergik. Opsi B: Salah. Bethanechol adalah agonis muskarinik amina kuartener yang tidak dapat menembus sawar darah otak sehingga tidak mampu mengatasi gejala SSP (kebingungan/delirium). Opsi C: Salah. Carbamylcholine (karbakol) adalah ester kolin bermuatan permanen yang tidak menembus SSP dan memiliki aktivitas nikotinik yang tidak diinginkan. Opsi D: Salah. Hyoscyamine adalah alkaloid antimuskarinik (isomer aktif atropin) yang akan memperparah keracunan antikolinergik. Opsi E: Benar. Fisostigmin adalah penghambat asetilkolinesterase amina tersier yang menembus sawar darah otak sehingga efektif membalikkan toksisitas antikolinergik sentral dan perifer.",
       "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 7, Chapter 8 & Chapter 58; Farmakologi dan Terapi FKUI Ed. 5."
     },
@@ -89988,7 +89988,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Mempercepat proses ekskresi",
       "mekanisme": "Aspirin (asam asetilsalisilat) dan metabolit aktifnya (asam salisilat) merupakan senyawa asam lemah (pKa sekitar 3,0–3,5). Pemberian natrium bikarbonat (NaHCO3) intravena bertujuan melakukan alkalinisasi urine (menargetkan pH urine 7,5–8,0) sekaligus mengoreksi asidemia sistemik. Di dalam lumen tubulus ginjal yang bersifat basa, asam salisilat akan terdisosiasi menjadi bentuk terionisasi (ion salisilat) yang bersifat hidroﬁlik dan tidak dapat berdifusi kembali menembus membran sel tubulus ginjal (fenomena ion trapping). Akibatnya, reabsorpsi tubulus menurun drastis dan proses ekskresi salisilat melalui urine meningkat berkali-kali lipat.",
-      "eliminasi": "Opsi A: Salah. Alkalinisasi urine justru menghambat (menurunkan) reabsorpsi salisilat di tubulus ginjal melalui mekanisme ion trapping. Opsi B: Salah. Natrium bikarbonat tidak menginduksi enzim metabolisme hepar untuk mempercepat biotransformasi aspirin. Opsi C: Benar. Alkalinisasi urine oleh natrium bikarbonat menjebak salisilat dalam bentuk terionisasi di tubulus ginjal sehingga mempercepat ekskresi renal. Halaman 299 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Tujuan utama pemberian bikarbonat pada keracunan salisilat adalah eliminasi renal (dan membatasi penetrasi ke SSP), bukan mempercepat distribusi ke jaringan. Opsi E: Salah. Natrium bikarbonat intravena tidak diberikan untuk mempercepat absorpsi aspirin di saluran cerna.",
+      "eliminasi": "Opsi A: Salah. Alkalinisasi urine justru menghambat (menurunkan) reabsorpsi salisilat di tubulus ginjal melalui mekanisme ion trapping. Opsi B: Salah. Natrium bikarbonat tidak menginduksi enzim metabolisme hepar untuk mempercepat biotransformasi aspirin. Opsi C: Benar. Alkalinisasi urine oleh natrium bikarbonat menjebak salisilat dalam bentuk terionisasi di tubulus ginjal sehingga mempercepat ekskresi renal. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Tujuan utama pemberian bikarbonat pada keracunan salisilat adalah eliminasi renal (dan membatasi penetrasi ke SSP), bukan mempercepat distribusi ke jaringan. Opsi E: Salah. Natrium bikarbonat intravena tidak diberikan untuk mempercepat absorpsi aspirin di saluran cerna.",
       "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 1 & Chapter 58 (Management of the Poisoned Patient); Casarett & Doull's Toxicology."
     },
     "id": "Q3707"
@@ -90018,7 +90018,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Nalokson",
       "mekanisme": "Nalokson adalah antagonis kompetitif murni pada reseptor opioid (dengan aﬁnitas tertinggi pada reseptor mu/μ) yang menjadi antidotum pilihan utama untuk keracunan akut opioid seperti morﬁn, heroin, maupun fentanil. Pemberian nalokson secara intravena atau intranasal bekerja sangat cepat (onset 1–2 menit) untuk menggeser opioid dari reseptornya sehingga segera membalikkan depresi napas, koma, dan miosis yang mengancam nyawa. Karena waktu paruh nalokson relatif singkat (30–60 menit) dibandingkan banyak opioid kerja panjang, pemantauan ketat dan dosis ulangan sering diperlukan untuk mencegah kembalinya depresi napas (renarkotisasi). Pada pengguna kronis seperti pasien ini, titrasi dosis rendah dianjurkan untuk menghindari sindrom putus obat (withdrawal) yang terlalu berat.",
-      "eliminasi": "Opsi A: Benar. Nalokson adalah antagonis murni reseptor opioid yang merupakan antidotum spesiﬁk dan lini pertama pada overdosis opioid akut. Opsi B: Salah. Pentazocine adalah agonis-antagonis campuran opioid yang dapat memperberat depresi SSP atau memicu disforia, bukan antidotum standar overdosis opioid. Opsi C: Salah. Fentanyl adalah agonis reseptor opioid mu yang sangat poten dan justru dapat menyebabkan overdosis fatal. Opsi D: Salah. Remifentanil adalah agonis opioid kerja sangat singkat yang digunakan untuk anestesi, bukan antidotum. Opsi E: Salah. Levorphanol adalah agonis opioid kuat dan bukan antagonis opioid. Halaman 300 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Benar. Nalokson adalah antagonis murni reseptor opioid yang merupakan antidotum spesiﬁk dan lini pertama pada overdosis opioid akut. Opsi B: Salah. Pentazocine adalah agonis-antagonis campuran opioid yang dapat memperberat depresi SSP atau memicu disforia, bukan antidotum standar overdosis opioid. Opsi C: Salah. Fentanyl adalah agonis reseptor opioid mu yang sangat poten dan justru dapat menyebabkan overdosis fatal. Opsi D: Salah. Remifentanil adalah agonis opioid kerja sangat singkat yang digunakan untuk anestesi, bukan antidotum. Opsi E: Salah. Levorphanol adalah agonis opioid kuat dan bukan antagonis opioid. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 31 & Chapter 58; Farmakologi dan Terapi FKUI Ed. 5."
     },
     "id": "Q3708"
@@ -90044,7 +90044,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Nitroprusside",
       "mekanisme": "Intoksikasi akut ergotamine (ergotisme) disebabkan oleh aktivasi berkepanjangan reseptor alfa- adrenergik dan serotonin (5-HT) pada otot polos pembuluh darah, yang memicu vasospasme arteri perifer berat hingga iskemia dan gangren ekstremitas (akral dingin, nadi sangat lemah). Natrium nitroprusside (nitroprusside) intravena merupakan vasodilator arteriolar dan vena kerja langsung yang sangat poten melalui pelepasan nitrit oksida (NO) yang mengaktifkan guanilil siklase dan meningkatkan cGMP otot polos vaskular. Sesuai panduan farmakologi klinis (Katzung), infus nitroprusside (atau nitrogliserin) merupakan terapi pilihan utama yang efektif untuk merelaksasi vasospasme refrakter akibat keracunan alkaloid ergot.",
-      "eliminasi": "Opsi A: Salah. Bromocriptine adalah turunan alkaloid ergot yang bekerja sebagai agonis dopamin D2 dan justru berisiko menimbulkan vasospasme. Opsi B: Salah. Ketanserin adalah antagonis reseptor 5-HT2A, namun tidak seefektif nitroprusside intravena dalam mengatasi vasospasme arteri berat akibat ergotisme. Opsi C: Salah. Pergolide adalah agonis dopamin turunan ergot untuk penyakit Parkinson, bukan antidotum vasospasme ergotamine. Opsi D: Benar. Natrium nitroprusside adalah vasodilator kerja langsung yang kuat dan merupakan terapi pilihan untuk membalikkan vasospasme berat pada keracunan ergotamine. Opsi E: Salah. LSD (lysergic acid diethylamide) adalah senyawa halusinogen turunan asam lisergat (ergot) yang tidak memiliki peran terapeutik sebagai antidotum. Halaman 301 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Bromocriptine adalah turunan alkaloid ergot yang bekerja sebagai agonis dopamin D2 dan justru berisiko menimbulkan vasospasme. Opsi B: Salah. Ketanserin adalah antagonis reseptor 5-HT2A, namun tidak seefektif nitroprusside intravena dalam mengatasi vasospasme arteri berat akibat ergotisme. Opsi C: Salah. Pergolide adalah agonis dopamin turunan ergot untuk penyakit Parkinson, bukan antidotum vasospasme ergotamine. Opsi D: Benar. Natrium nitroprusside adalah vasodilator kerja langsung yang kuat dan merupakan terapi pilihan untuk membalikkan vasospasme berat pada keracunan ergotamine. Opsi E: Salah. LSD (lysergic acid diethylamide) adalah senyawa halusinogen turunan asam lisergat (ergot) yang tidak memiliki peran terapeutik sebagai antidotum. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.) & Histamin-Serotonin-Ergot; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 16 (Histamine, Serotonin, & the Ergot Alkaloids)."
     },
     "id": "Q3709"
@@ -90071,7 +90071,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Benzena",
       "mekanisme": "Benzena merupakan pelarut organik hidrokarbon aromatik yang banyak digunakan dalam industri kimia, petrokimia, karet, dan cat. Paparan kronis benzena menghasilkan metabolit oksidatif reaktif di hepar dan sumsum tulang (seperti katekol, hidrokuinon, dan benzokuinon) yang merusak DNA sel punca hematopoietik. Efek toksik hematologis khas dari benzena adalah mielotoksisitas berat yang bermanifestasi sebagai pansitopenia, anemia aplastik, sindrom mielodisplasia, dan bersifat karsinogenik-leukemogenik kuat (terutama memicu Acute Myeloid Leukemia/AML). Oleh karena itu, paparan benzena di lingkungan kerja dibatasi secara sangat ketat.",
       "eliminasi": "Opsi A: Salah. DDT adalah insektisida organoklorin yang toksisitas utamanya berupa neurotoksisitas (hipereksitabilitas SSP dan kejang) serta gangguan endokrin. Opsi B: Salah. Karbon monoksida (CO) menyebabkan hipoksia jaringan akut melalui pembentukan karboksihemoglobin, bukan mielotoksisitas atau leukemia. Opsi C: Salah. Glifosat adalah herbisida yang pada keracunan akut terutama menyebabkan iritasi saluran cerna, asidosis metabolik, dan syok, bukan toksin khas sumsum tulang. Opsi D: Salah. Piretrum (piretrin/piretroid) adalah insektisida yang bekerja pada kanal natrium saraf serangga dengan toksisitas hematologis sangat rendah pada manusia. Opsi E: Benar. Benzena merupakan bahan kimia toksik klasik penyebab depresi sumsum tulang (anemia aplastik) dan bersifat leukemogenik (AML).",
-      "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 56 (Introduction to Toxicology: Occupational & Environmental); Casarett & Doull's Toxicology. Halaman 302 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 56 (Introduction to Toxicology: Occupational & Environmental); Casarett & Doull's Toxicology. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3710"
   },
@@ -90097,7 +90097,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "CO",
       "mekanisme": "Gas karbon monoksida (CO) adalah polutan utama hasil pembakaran tidak sempurna bahan bakar kendaraan bermotor yang menumpuk saat kemacetan lalu lintas. CO tidak berwarna dan tidak berbau, tetapi memiliki aﬁnitas ikatan terhadap hemoglobin sekitar 200–240 kali lebih kuat dibandingkan oksigen sehingga membentuk karboksihemoglobin (COHb) dan menggeser kurva disosiasi oksihemoglobin ke kiri. Akibatnya, penghantaran oksigen ke jaringan (terutama otak dan miokardium) menurun tajam (hipoksia histotoksik/anemik). Manifestasi klinis awal keracunan CO ringan-sedang berupa nyeri kepala berdenyut akibat vasodilatasi serebral kompensatorik serta takikardia (denyut jantung meningkat) untuk mempertahankan curah oksigen jaringan.",
       "eliminasi": "Opsi A: Salah. Nikotin adalah alkaloid dalam asap tembakau, bukan gas polutan utama emisi kendaraan bermotor di kemacetan. Opsi B: Salah. Ozon (O3) adalah gas iritan saluran napas bawah yang terutama menimbulkan batuk, iritasi tenggorokan, dan penurunan fungsi paru. Opsi C: Benar. Inhalasi karbon monoksida (CO) membentuk karboksihemoglobin yang memicu hipoksia jaringan sehingga menimbulkan gejala awal nyeri kepala berdenyut dan takikardia. Opsi D: Salah. Sulfur dioksida (SO2) adalah gas larut air yang terutama menyebabkan iritasi mata, saluran napas atas, dan bronkospasme. Opsi E: Salah. Nitrogen dioksida (NO2) merupakan gas iritan saluran napas dalam yang pada paparan tinggi memicu bronkiolitis dan edema paru, bukan gejala khas nyeri kepala berdenyut mendadak akibat hipoksia COHb.",
-      "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 56 & Chapter 58; Casarett & Doull's Toxicology. Halaman 303 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 56 & Chapter 58; Casarett & Doull's Toxicology. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3711"
   },
@@ -90136,7 +90136,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Toksikologi",
     "subtopic": null,
-    "question": "Apa penyebab paling umum dari terjadinya toksisitas obat? Halaman 304 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Apa penyebab paling umum dari terjadinya toksisitas obat? Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Overdosis",
       "B. Alergi obat",
@@ -90167,7 +90167,7 @@ window.QUESTION_BANK = [
     "options": [
       "A. Acetylcysteine",
       "B. Atropin",
-      "C. Ethanol  Halaman 305 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "C. Ethanol Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "D. Neostigmin",
       "E. Nitroprusside"
     ],
@@ -90196,7 +90196,7 @@ window.QUESTION_BANK = [
       "B. Overdosis Heroin",
       "C. Overdosis Kokain",
       "D. Withdrawal syndrome karena Morﬁn",
-      "E. Abstinence syndrome karena Flunitrazepam Halaman 306 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Abstinence syndrome karena Flunitrazepam Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 1,
     "media": null,
@@ -90229,7 +90229,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Mengisi kembali cadangan glutation di hati untuk mendetoksiﬁkasi NAPQI",
-      "mekanisme": "Pada overdosis parasetamol, jalur konjugasi glukuronidasi dan sulfasi menjadi jenuh sehingga proporsi parasetamol yang dioksidasi oleh enzim CYP2E1 menjadi metabolit toksik N-asetil-p- Halaman 307 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) benzokuinonimin (NAPQI) meningkat tajam. Ketika cadangan glutation hepatik terkuras (>70%), NAPQI berikatan secara kovalen dengan protein hepatosit dan memicu nekrosis hati akut. N- acetylcysteine (NAC) bertindak sebagai prekursor L-sistein (donor gugus sulfhidril/-SH) yang mengisi kembali sintesis cadangan glutation di hati sekaligus dapat berkonjugasi langsung dengan NAPQI membentuk senyawa asam merkapturat yang non-toksik dan mudah diekskresikan. Pemberian NAC paling efektif apabila dimulai dalam 8 jam pertama pascaingesti parasetamol dosis toksik.",
+      "mekanisme": "Pada overdosis parasetamol, jalur konjugasi glukuronidasi dan sulfasi menjadi jenuh sehingga proporsi parasetamol yang dioksidasi oleh enzim CYP2E1 menjadi metabolit toksik N-asetil-p- Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) benzokuinonimin (NAPQI) meningkat tajam. Ketika cadangan glutation hepatik terkuras (>70%), NAPQI berikatan secara kovalen dengan protein hepatosit dan memicu nekrosis hati akut. N- acetylcysteine (NAC) bertindak sebagai prekursor L-sistein (donor gugus sulfhidril/-SH) yang mengisi kembali sintesis cadangan glutation di hati sekaligus dapat berkonjugasi langsung dengan NAPQI membentuk senyawa asam merkapturat yang non-toksik dan mudah diekskresikan. Pemberian NAC paling efektif apabila dimulai dalam 8 jam pertama pascaingesti parasetamol dosis toksik.",
       "eliminasi": "Opsi A: Benar. N-acetylcysteine menyediakan gugus sulfhidril/sistein untuk memulihkan cadangan glutation hepatik guna mendetoksiﬁkasi NAPQI. Opsi B: Salah. Penghambatan kompetitif enzim alkohol dehidrogenase adalah mekanisme kerja etanol dan fomepizole pada keracunan metanol/etilen glikol. Opsi C: Salah. NAC tidak bekerja sebagai kelator saluran cerna; pengikatan obat di saluran cerna dilakukan oleh arang aktif (activated charcoal). Opsi D: Salah. Alkalinisasi urine untuk mempercepat ekskresi adalah mekanisme natrium bikarbonat pada intoksikasi salisilat (aspirin). Opsi E: Salah. Blokade reseptor opioid mu di SSP merupakan mekanisme kerja nalokson pada overdosis opioid.",
       "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 36 & Chapter 58; Casarett & Doull's Toxicology."
     },
@@ -90256,7 +90256,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Memiliki nilai LD50 yang sangat rendah (sangat poten), namun pada dosis terkontrol dapat dimanfaatkan untuk terapi medis",
-      "mekanisme": "Dalam toksikologi kuantitatif, nilai LD50 (median lethal dose) berbanding terbalik dengan potensi toksisitas suatu zat: semakin kecil nilai LD50, semakin toksik dan poten zat tersebut. Toksin botulinum merupakan salah satu racun biologis paling poten yang dikenal manusia dengan nilai LD50 sangat rendah (sekitar 1–2 nanogram/kgBB secara parenteral). Meskipun demikian, sesuai prinsip bahwa dosis menentukan efek racun maupun obat, toksin botulinum tipe A dan B dalam dosis mikro yang sangat terkontrol secara luas dimanfaatkan dalam dunia Halaman 308 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) medis untuk mengatasi blefarospasme, strabismus, distonia servikal, spastisitas otot, hiperhidrosis, migrain kronis, hingga estetika.",
+      "mekanisme": "Dalam toksikologi kuantitatif, nilai LD50 (median lethal dose) berbanding terbalik dengan potensi toksisitas suatu zat: semakin kecil nilai LD50, semakin toksik dan poten zat tersebut. Toksin botulinum merupakan salah satu racun biologis paling poten yang dikenal manusia dengan nilai LD50 sangat rendah (sekitar 1–2 nanogram/kgBB secara parenteral). Meskipun demikian, sesuai prinsip bahwa dosis menentukan efek racun maupun obat, toksin botulinum tipe A dan B dalam dosis mikro yang sangat terkontrol secara luas dimanfaatkan dalam dunia Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) medis untuk mengatasi blefarospasme, strabismus, distonia servikal, spastisitas otot, hiperhidrosis, migrain kronis, hingga estetika.",
       "eliminasi": "Opsi A: Benar. Toksin botulinum memiliki LD50 sangat rendah (toksisitas/potensi ekstrem), tetapi pada dosis mikro terkontrol bermanfaat besar untuk terapi klinis. Opsi B: Salah. Nilai LD50 yang tinggi menunjukkan toksisitas rendah, sedangkan toksin botulinum justru memiliki LD50 terendah (paling toksik). Opsi C: Salah. Toksin botulinum menghambat pelepasan asetilkolin di presinaps, bukan merangsang pelepasannya. Opsi D: Salah. Keracunan toksin botulinum menimbulkan efek sistemik berat berupa paralisis ﬂaksid desendens hingga gagal napas yang mematikan. Opsi E: Salah. Toksin botulinum memiliki banyak indikasi terapeutik resmi di bidang neurologi, oftalmologi, rehabilitasi medik, dan dermatologi.",
       "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 6 & Chapter 56; Casarett & Doull's Toxicology."
     },
@@ -90284,7 +90284,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Metabolisme",
       "mekanisme": "Toksikokinetik mencakup empat fase utama perjalanan zat toksik dalam tubuh, yakni absorpsi, distribusi, metabolisme (biotransformasi), dan ekskresi/eliminasi. Pada kasus intoksikasi etilen glikol, pemberian fomepizole (4-metilpirazol) secara spesiﬁk mengintervensi tahap metabolisme dengan cara menghambat enzim alkohol dehidrogenase (ADH) di hepar secara kompetitif. Penghambatan biotransformasi ini mencegah pembentukan metabolit toksik asam glikolat dan asam oksalat yang bertanggung jawab atas asidosis metabolik berat dan gagal ginjal akut. Dengan memblok tahap metabolisme, etilen glikol tetap berada dalam bentuk induk yang relatif kurang toksik hingga dibersihkan dari tubuh.",
-      "eliminasi": "Opsi A: Salah. Tahap absorpsi dipengaruhi oleh tindakan dekontaminasi saluran cerna seperti arang aktif atau bilas lambung, bukan oleh fomepizole. Halaman 309 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Benar. Fomepizole menghambat enzim alkohol dehidrogenase sehingga secara langsung memblok tahap metabolisme (biotransformasi) etilen glikol. Opsi C: Salah. Fomepizole tidak mengubah volume distribusi atau ikatan protein plasma dari etilen glikol. Opsi D: Salah. Fase farmasetikal berkaitan dengan disintegrasi dan disolusi sediaan sebelum absorpsi, bukan target kerja fomepizole. Opsi E: Salah. Tahap eliminasi aktif dipercepat melalui hemodialisis atau alkalinisasi urine, sedangkan mekanisme primer fomepizole adalah menghambat metabolisme.",
+      "eliminasi": "Opsi A: Salah. Tahap absorpsi dipengaruhi oleh tindakan dekontaminasi saluran cerna seperti arang aktif atau bilas lambung, bukan oleh fomepizole. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi B: Benar. Fomepizole menghambat enzim alkohol dehidrogenase sehingga secara langsung memblok tahap metabolisme (biotransformasi) etilen glikol. Opsi C: Salah. Fomepizole tidak mengubah volume distribusi atau ikatan protein plasma dari etilen glikol. Opsi D: Salah. Fase farmasetikal berkaitan dengan disintegrasi dan disolusi sediaan sebelum absorpsi, bukan target kerja fomepizole. Opsi E: Salah. Tahap eliminasi aktif dipercepat melalui hemodialisis atau alkalinisasi urine, sedangkan mekanisme primer fomepizole adalah menghambat metabolisme.",
       "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 23 & Chapter 58; Casarett & Doull's Toxicology."
     },
     "id": "Q3718"
@@ -90311,7 +90311,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Heroin dengan nalokson",
       "mekanisme": "Antagonisme farmakologis (kompetitif pada reseptor) terjadi apabila dua senyawa bersaing secara langsung untuk menduduki sisi ikatan pada reseptor yang sama, di mana antagonis tidak memiliki aktivitas intrinsik sehingga menghalangi efek agonis. Pasangan heroin (agonis reseptor opioid mu) dengan nalokson (antagonis kompetitif murni reseptor opioid mu) merupakan contoh klasik antagonisme farmakologis kompetitif. Jenis antagonisme ini berbeda dengan antagonisme ﬁsiologis/fungsional (dua obat bekerja pada reseptor berbeda dengan efek ﬁsiologis berlawanan) maupun antagonisme kimiawi (dua zat bereaksi secara kimiawi langsung tanpa melibatkan reseptor).",
-      "eliminasi": "Opsi A: Benar. Nalokson bersaing secara kompetitif dengan heroin pada reseptor opioid mu yang sama (antagonisme farmakologis/reseptor). Opsi B: Salah. Histamin (reseptor H1, bronkokonstriksi/vasodilatasi) dengan epinefrin (reseptor beta-2/alfa-1, bronkodilatasi/vasokonstriksi) adalah contoh antagonisme ﬁsiologis/fungsional. Opsi C: Salah. Heparin (bermuatan negatif) dengan protamin sulfat (bermuatan positif) membentuk kompleks stabil secara elektrostatik sehingga termasuk antagonisme kimiawi. Opsi D: Salah. Asam lambung (HCl) dengan antasida (basa lemah) mengalami reaksi netralisasi asam-basa langsung yang termasuk antagonisme kimiawi. Halaman 310 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah. Logam berat dengan EDTA membentuk kompleks kelat larut air yang termasuk antagonisme kimiawi (kelasi).",
+      "eliminasi": "Opsi A: Benar. Nalokson bersaing secara kompetitif dengan heroin pada reseptor opioid mu yang sama (antagonisme farmakologis/reseptor). Opsi B: Salah. Histamin (reseptor H1, bronkokonstriksi/vasodilatasi) dengan epinefrin (reseptor beta-2/alfa-1, bronkodilatasi/vasokonstriksi) adalah contoh antagonisme ﬁsiologis/fungsional. Opsi C: Salah. Heparin (bermuatan negatif) dengan protamin sulfat (bermuatan positif) membentuk kompleks stabil secara elektrostatik sehingga termasuk antagonisme kimiawi. Opsi D: Salah. Asam lambung (HCl) dengan antasida (basa lemah) mengalami reaksi netralisasi asam-basa langsung yang termasuk antagonisme kimiawi. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah. Logam berat dengan EDTA membentuk kompleks kelat larut air yang termasuk antagonisme kimiawi (kelasi).",
       "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.) & Farmakodinamik; Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 2 & Chapter 58; Farmakologi dan Terapi FKUI Ed. 5."
     },
     "id": "Q3719"
@@ -90338,7 +90338,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Atropin dan pralidoksim (2-PAM)",
       "mekanisme": "Pestisida organofosfat menghambat enzim asetilkolinesterase (AChE) secara ireversibel melalui fosforilasi, sehingga terjadi akumulasi asetilkolin masif di sinaps muskarinik, nikotinik, dan SSP yang memicu krisis kolinergik (SLUDGE, bronkorea, bronkospasme, bradikardia, miosis, serta fasikulasi/paralisis otot). Terapi antidotum utama terdiri atas kombinasi dua agen dengan mekanisme saling melengkapi: atropin sebagai antagonis kompetitif reseptor muskarinik untuk segera menghentikan sekresi bronkus (bronkorea) dan bronkospasme yang mengancam nyawa, serta pralidoksim (2-PAM) sebagai reaktivator enzim AChE yang memutus ikatan fosfat-enzim sebelum terjadi proses 'aging' sehingga memulihkan transmisi nikotinik di neuromuscular junction.",
-      "eliminasi": "Opsi A: Benar. Atropin mengatasi toksisitas muskarinik (SLUDGE dan bronkorea), sedangkan pralidoksim (2-PAM) mereaktivasi asetilkolinesterase untuk memulihkan gejala nikotinik (kelemahan otot). Opsi B: Salah. Nalokson adalah antidotum overdosis opioid, sedangkan ﬂumazenil adalah antidotum overdosis benzodiazepin. Opsi C: Salah. N-asetilsistein adalah antidotum parasetamol, sedangkan natrium bikarbonat digunakan pada intoksikasi aspirin atau antidepresan trisiklik. Opsi D: Salah. Fomepizole dan etanol merupakan antidotum intoksikasi alkohol toksik (metanol dan etilen glikol). Opsi E: Salah. Fisostigmin adalah inhibitor AChE (justru memperberat keracunan organofosfat), sedangkan deferoksamin adalah kelator untuk keracunan besi (Fe). Halaman 311 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Benar. Atropin mengatasi toksisitas muskarinik (SLUDGE dan bronkorea), sedangkan pralidoksim (2-PAM) mereaktivasi asetilkolinesterase untuk memulihkan gejala nikotinik (kelemahan otot). Opsi B: Salah. Nalokson adalah antidotum overdosis opioid, sedangkan ﬂumazenil adalah antidotum overdosis benzodiazepin. Opsi C: Salah. N-asetilsistein adalah antidotum parasetamol, sedangkan natrium bikarbonat digunakan pada intoksikasi aspirin atau antidepresan trisiklik. Opsi D: Salah. Fomepizole dan etanol merupakan antidotum intoksikasi alkohol toksik (metanol dan etilen glikol). Opsi E: Salah. Fisostigmin adalah inhibitor AChE (justru memperberat keracunan organofosfat), sedangkan deferoksamin adalah kelator untuk keracunan besi (Fe). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 7 & Chapter 58; Casarett & Doull's Toxicology."
     },
     "id": "Q3720"
@@ -90366,7 +90366,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Intoksikasi aspirin dengan natrium bikarbonat dan overdosis morﬁn/heroin dengan nalokson",
       "mekanisme": "Penatalaksanaan intoksikasi akut memerlukan pemilihan antidotum atau terapi eliminasi yang spesiﬁk sesuai sifat farmakokinetik dan farmakodinamik toksin. Pada intoksikasi aspirin (salisilat), pemberian natrium bikarbonat intravena mengalkalinisasi urine sehingga asam salisilat terperangkap dalam bentuk terionisasi (ion trapping) di lumen tubulus ginjal dan ekskresinya meningkat pesat. Sementara itu, pada overdosis morﬁn atau heroin (opioid), nalokson bekerja sebagai antagonis kompetitif murni reseptor opioid mu yang segera membalikkan depresi pernapasan dan koma. Oleh karena itu, pasangan terapi pada opsi a merupakan kombinasi yang tepat secara toksikologi klinis.",
       "eliminasi": "Opsi A: Benar. Natrium bikarbonat mempercepat ekskresi aspirin lewat alkalinisasi urine, dan nalokson membalikkan overdosis morﬁn/heroin melalui blokade reseptor opioid. Opsi B: Salah. Pasangan terbalik: nalokson tidak mengatasi keracunan aspirin dan natrium bikarbonat bukan antidotum overdosis opioid. Opsi C: Salah. Atropin adalah antidotum keracunan organofosfat/muskarinik, sedangkan ﬂumazenil adalah antidotum overdosis benzodiazepin. Opsi D: Salah. Fomepizole digunakan untuk keracunan metanol/etilen glikol, sedangkan N- asetilsistein untuk keracunan parasetamol. Opsi E: Salah. Vitamin K adalah antidotum keracunan warfarin, sedangkan protamin sulfat adalah antidotum overdosis heparin.",
-      "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 58 (Management of the Poisoned Patient); Farmakologi dan Terapi FKUI Ed. 5. Halaman 312 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah FK UNAIR: General Principles of Toxicology (Nurina H., dr., M.Si.); Katzung BG, Vanderah TW. Basic & Clinical Pharmacology, 16th ed., Chapter 58 (Management of the Poisoned Patient); Farmakologi dan Terapi FKUI Ed. 5. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3721"
   },
@@ -90391,7 +90391,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Cisplatin",
       "mekanisme": "Cisplatin merupakan agen antikanker golongan analog platinum (alkylating-like agent) yang menjadi tulang punggung terapi kanker testis (sering dikombinasikan dalam regimen BEP bersama bleomycin dan etoposide). Obat ini bekerja membentuk ikatan silang (cross-linking) intrastrand dan interstrand pada basa guanin DNA sehingga menghambat replikasi dan memicu apoptosis sel tumor. Efek samping pembatas dosis (dose-limiting toxicity) yang paling khas dari cisplatin adalah nefrotoksisitas berat akibat kerusakan sel epitel tubulus proksimal ginjal, di samping ototoksisitas, neuropati perifer, serta mual-muntah hebat. Risiko nefrotoksisitas ini dicegah melalui hidrasi cairan intravena agresif (normal saline) disertai diuresis osmotik (manitol) atau digantikan dengan analognya, carboplatin, yang jauh kurang nefrotoksik.",
-      "eliminasi": "Opsi A: Benar. Cisplatin adalah analog platinum utama pada kanker testis dengan efek samping khas berupa nefrotoksisitas berat yang memerlukan hidrasi agresif atau substitusi dengan carboplatin. Opsi B: Salah. Leuprolide adalah agonis GnRH yang digunakan sebagai terapi hormonal pada kanker prostat dan kanker payudara, bukan terapi sitotoksik kanker testis dan tidak bersifat nefrotoksik. Opsi C: Salah. Vinblastine adalah golongan vinca alkaloid dengan efek samping utama mielosupresi (neutropenia) dan gangguan gastrointestinal, bukan nefrotoksisitas. Opsi D: Salah. Etoposide adalah inhibitor topoisomerase II yang juga digunakan pada kanker testis, tetapi efek samping utamanya adalah mielosupresi, alopesia, dan mukositis, bukan nefrotoksisitas. Halaman 313 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah. Bleomycin adalah antibiotik sitotoksik pada regimen kanker testis yang memiliki efek samping khas berupa ﬁbrosis paru (toksisitas pulmonal) dan hiperpigmentasi kulit, bukan nefrotoksisitas.",
+      "eliminasi": "Opsi A: Benar. Cisplatin adalah analog platinum utama pada kanker testis dengan efek samping khas berupa nefrotoksisitas berat yang memerlukan hidrasi agresif atau substitusi dengan carboplatin. Opsi B: Salah. Leuprolide adalah agonis GnRH yang digunakan sebagai terapi hormonal pada kanker prostat dan kanker payudara, bukan terapi sitotoksik kanker testis dan tidak bersifat nefrotoksik. Opsi C: Salah. Vinblastine adalah golongan vinca alkaloid dengan efek samping utama mielosupresi (neutropenia) dan gangguan gastrointestinal, bukan nefrotoksisitas. Opsi D: Salah. Etoposide adalah inhibitor topoisomerase II yang juga digunakan pada kanker testis, tetapi efek samping utamanya adalah mielosupresi, alopesia, dan mukositis, bukan nefrotoksisitas. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi E: Salah. Bleomycin adalah antibiotik sitotoksik pada regimen kanker testis yang memiliki efek samping khas berupa ﬁbrosis paru (toksisitas pulmonal) dan hiperpigmentasi kulit, bukan nefrotoksisitas.",
       "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Pharmacotherapy in the Cancer Diseases (Prof. Dr. Arifa Mustika, dr., M.Si.); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 54 (Cancer Chemotherapy); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed."
     },
     "id": "Q3722"
@@ -90418,7 +90418,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Menghambat polimerisasi tubulin sehingga menyebabkan kematian sel",
       "mekanisme": "Vincristine merupakan obat antikanker golongan vinca alkaloid yang sangat efektif digunakan dalam regimen induksi acute lymphoblastic leukemia (ALL) dan limfoma. Mekanisme kerjanya adalah berikatan secara spesiﬁk dengan protein beta-tubulin sehingga menghambat polimerisasi tubulin menjadi mikrotubulus yang dibutuhkan untuk membentuk benang gelendong mitosis (mitotic spindle). Akibatnya, proses pembelahan sel terhenti pada tahap metafase (fase M) sehingga memicu kematian sel kanker secara apoptosis. Efek samping khas pembatas dosis vincristine adalah neurotoksisitas perifer (neuropati sensorimotor, areﬂeksia, konstipasi/ileus) dengan efek mielosupresi yang relatif minimal.",
-      "eliminasi": "Opsi A: Salah. Berikatan atau berinterkalasi langsung pada DNA merupakan mekanisme kerja antibiotik sitotoksik seperti doxorubicin dan dactinomycin. Opsi B: Salah. Penghambatan enzim topoisomerase II merupakan mekanisme kerja golongan epipodoﬁlotoksin (etoposide) dan antrasiklin (doxorubicin). Opsi C: Salah. Transfer gugus alkil ke rantai DNA (terutama pada atom N7 guanin) merupakan mekanisme kerja golongan alkylating agents seperti cyclophosphamide dan busulfan. Opsi D: Benar. Vincristine menghambat polimerisasi tubulin menjadi mikrotubulus sehingga menghentikan mitosis pada fase M dan menyebabkan kematian sel. Opsi E: Salah. Penghambatan enzim dihydrofolate reductase (DHFR) merupakan mekanisme kerja antimetabolit analog asam folat, yaitu methotrexate. Halaman 314 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Berikatan atau berinterkalasi langsung pada DNA merupakan mekanisme kerja antibiotik sitotoksik seperti doxorubicin dan dactinomycin. Opsi B: Salah. Penghambatan enzim topoisomerase II merupakan mekanisme kerja golongan epipodoﬁlotoksin (etoposide) dan antrasiklin (doxorubicin). Opsi C: Salah. Transfer gugus alkil ke rantai DNA (terutama pada atom N7 guanin) merupakan mekanisme kerja golongan alkylating agents seperti cyclophosphamide dan busulfan. Opsi D: Benar. Vincristine menghambat polimerisasi tubulin menjadi mikrotubulus sehingga menghentikan mitosis pada fase M dan menyebabkan kematian sel. Opsi E: Salah. Penghambatan enzim dihydrofolate reductase (DHFR) merupakan mekanisme kerja antimetabolit analog asam folat, yaitu methotrexate. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Pharmacotherapy in the Cancer Diseases (Prof. Dr. Arifa Mustika, dr., M.Si.); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 54 (Cancer Chemotherapy); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed."
     },
     "id": "Q3723"
@@ -90445,7 +90445,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Methotrexate",
       "mekanisme": "Methotrexate merupakan agen antikanker golongan antimetabolit (antagonis asam folat) yang menjadi obat pilihan utama (drug of choice) untuk terapi choriocarcinoma (penyakit trofoblastik gestasional) dengan angka kesembuhan yang sangat tinggi. Obat ini bekerja menghambat enzim dihydrofolate reductase (DHFR) sehingga mengganggu sintesis timidilat, purin, dan DNA pada fase S siklus sel. Pada dosis tinggi atau regimen sitotoksik, efek samping utamanya meliputi mielosupresi (depresi sumsum tulang), mukositis/stomatitis, hepatotoksisitas, dan nefrotoksisitas yang dapat dicegah atau ditangani dengan terapi penyelamatan (rescue therapy) menggunakan leucovorin (asam folinat). Pada dosis rendah mingguan, methotrexate juga luas digunakan sebagai imunosupresan/DMARD untuk rheumatoid arthritis dan psoriasis berat.",
-      "eliminasi": "Opsi A: Benar. Methotrexate adalah terapi lini pertama choriocarcinoma dengan efek samping khas mielosupresi dan mukositis, serta diindikasikan pada dosis rendah untuk rheumatoid arthritis dan psoriasis. Opsi B: Salah. Cisplatin adalah analog platinum yang terutama digunakan pada kanker testis, ovarium, dan paru dengan efek samping utama nefrotoksisitas dan ototoksisitas, bukan untuk RA atau psoriasis. Opsi C: Salah. Tamoxifen adalah Selective Estrogen Receptor Modulator (SERM) untuk kanker payudara reseptor estrogen positif, bukan terapi choriocarcinoma maupun RA/psoriasis. Halaman 315 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Vincristine adalah vinca alkaloid untuk leukemia (ALL) dan limfoma dengan efek samping dominan neurotoksisitas perifer, bukan pilihan utama choriocarcinoma atau RA. Opsi E: Salah. Bleomycin adalah antibiotik sitotoksik untuk kanker testis dan limfoma Hodgkin dengan efek samping khas ﬁbrosis paru dan toksisitas minimal pada sumsum tulang.",
+      "eliminasi": "Opsi A: Benar. Methotrexate adalah terapi lini pertama choriocarcinoma dengan efek samping khas mielosupresi dan mukositis, serta diindikasikan pada dosis rendah untuk rheumatoid arthritis dan psoriasis. Opsi B: Salah. Cisplatin adalah analog platinum yang terutama digunakan pada kanker testis, ovarium, dan paru dengan efek samping utama nefrotoksisitas dan ototoksisitas, bukan untuk RA atau psoriasis. Opsi C: Salah. Tamoxifen adalah Selective Estrogen Receptor Modulator (SERM) untuk kanker payudara reseptor estrogen positif, bukan terapi choriocarcinoma maupun RA/psoriasis. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) Opsi D: Salah. Vincristine adalah vinca alkaloid untuk leukemia (ALL) dan limfoma dengan efek samping dominan neurotoksisitas perifer, bukan pilihan utama choriocarcinoma atau RA. Opsi E: Salah. Bleomycin adalah antibiotik sitotoksik untuk kanker testis dan limfoma Hodgkin dengan efek samping khas ﬁbrosis paru dan toksisitas minimal pada sumsum tulang.",
       "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Pharmacotherapy in the Cancer Diseases (Prof. Dr. Arifa Mustika, dr., M.Si.); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 54 (Cancer Chemotherapy); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed."
     },
     "id": "Q3724"
@@ -90473,7 +90473,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Enzim dihydrofolate reductase",
       "mekanisme": "Methotrexate adalah antimetabolit analog asam folat yang bekerja secara spesiﬁk pada fase S siklus sel dengan menghambat secara kompetitif dan beraﬁnitas tinggi enzim dihydrofolate reductase (DHFR). Penghambatan DHFR mencegah reduksi dihydrofolate (FH2) menjadi tetrahydrofolate (FH4/THF), yaitu kofaktor esensial untuk reaksi transfer gugus satu-karbon dalam biosintesis purin dan timidilat (dTMP). Akibat deplesi THF intraseluler, sintesis DNA, RNA, dan protein terhenti sehingga proliferasi sel kanker yang cepat membelah terhambat dan memicu kematian sel.",
-      "eliminasi": "Opsi A: Salah. Tetrahydrofolatase bukan nama enzim target methotrexate; tetrahydrofolate (THF) justru merupakan produk aktif hasil reduksi oleh enzim DHFR yang kadarnya menurun akibat methotrexate. Opsi B: Salah. Enzim thymidylate synthetase (thymidylate synthase) merupakan target inhibisi utama dari antimetabolit analog pirimidin 5-ﬂuorouracil (5-FU) melalui metabolit aktif FdUMP. Opsi C: Salah. Thymidine monophosphate (dTMP) adalah produk nukleotida hasil reaksi thymidylate synthase yang pembentukannya berkurang secara tidak langsung, bukan enzim target utama methotrexate. Opsi D: Salah. Uridine monophosphate (UMP) adalah prekursor metabolisme pirimidin, bukan enzim yang dihambat oleh methotrexate. Opsi E: Benar. Methotrexate secara langsung dan kompetitif menghambat enzim dihydrofolate reductase (DHFR) sehingga mengganggu metabolisme asam folat dan sintesis DNA. Halaman 316 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Tetrahydrofolatase bukan nama enzim target methotrexate; tetrahydrofolate (THF) justru merupakan produk aktif hasil reduksi oleh enzim DHFR yang kadarnya menurun akibat methotrexate. Opsi B: Salah. Enzim thymidylate synthetase (thymidylate synthase) merupakan target inhibisi utama dari antimetabolit analog pirimidin 5-ﬂuorouracil (5-FU) melalui metabolit aktif FdUMP. Opsi C: Salah. Thymidine monophosphate (dTMP) adalah produk nukleotida hasil reaksi thymidylate synthase yang pembentukannya berkurang secara tidak langsung, bukan enzim target utama methotrexate. Opsi D: Salah. Uridine monophosphate (UMP) adalah prekursor metabolisme pirimidin, bukan enzim yang dihambat oleh methotrexate. Opsi E: Benar. Methotrexate secara langsung dan kompetitif menghambat enzim dihydrofolate reductase (DHFR) sehingga mengganggu metabolisme asam folat dan sintesis DNA. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Pharmacotherapy in the Cancer Diseases (Prof. Dr. Arifa Mustika, dr., M.Si.); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 54 (Cancer Chemotherapy); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed."
     },
     "id": "Q3725"
@@ -90499,7 +90499,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Tamoxifen",
       "mekanisme": "Tamoxifen adalah obat terapi hormonal golongan Selective Estrogen Receptor Modulator (SERM) yang menjadi lini pertama pada wanita premenopause dengan kanker payudara reseptor estrogen (ER) positif. Sesuai sifat selektif jaringannya, tamoxifen bertindak sebagai antagonis kompetitif reseptor estrogen di jaringan payudara sehingga menghambat proliferasi sel kanker, namun bekerja sebagai agonis parsial di jaringan tulang sehingga mempertahankan kepadatan mineral tulang dan tidak menyebabkan osteoporosis. Meskipun demikian, efek agonis parsial tamoxifen pada jaringan endometrium meningkatkan risiko hiperplasia dan karsinoma endometrium serta kejadian tromboemboli vena.",
-      "eliminasi": "Opsi A: Salah. Fulvestrant adalah antagonis reseptor estrogen murni (Selective Estrogen Receptor Degrader/SERD) tanpa efek agonis di tulang, sehingga berisiko menurunkan densitas tulang (osteoporosis). Opsi B: Salah. Rituximab adalah antibodi monoklonal anti-CD20 yang digunakan untuk keganasan hematologi sel B (limfoma non-Hodgkin dan CLL), bukan untuk kanker payudara ER-positif. Opsi C: Salah. Trastuzumab adalah antibodi monoklonal yang menargetkan reseptor HER2 pada kanker payudara HER2-positif, bukan pemblokir reseptor estrogen. Opsi D: Salah. Flutamide adalah antagonis reseptor androgen nonsteroid yang digunakan untuk terapi kanker prostat, bukan kanker payudara. Opsi E: Benar. Tamoxifen adalah SERM yang bekerja sebagai antagonis reseptor estrogen di payudara sekaligus agonis parsial di tulang sehingga melindungi dari osteoporosis. Halaman 317 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Fulvestrant adalah antagonis reseptor estrogen murni (Selective Estrogen Receptor Degrader/SERD) tanpa efek agonis di tulang, sehingga berisiko menurunkan densitas tulang (osteoporosis). Opsi B: Salah. Rituximab adalah antibodi monoklonal anti-CD20 yang digunakan untuk keganasan hematologi sel B (limfoma non-Hodgkin dan CLL), bukan untuk kanker payudara ER-positif. Opsi C: Salah. Trastuzumab adalah antibodi monoklonal yang menargetkan reseptor HER2 pada kanker payudara HER2-positif, bukan pemblokir reseptor estrogen. Opsi D: Salah. Flutamide adalah antagonis reseptor androgen nonsteroid yang digunakan untuk terapi kanker prostat, bukan kanker payudara. Opsi E: Benar. Tamoxifen adalah SERM yang bekerja sebagai antagonis reseptor estrogen di payudara sekaligus agonis parsial di tulang sehingga melindungi dari osteoporosis. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Pharmacotherapy in the Cancer Diseases (Prof. Dr. Arifa Mustika, dr., M.Si.); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 54 (Cancer Chemotherapy); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed."
     },
     "id": "Q3726"
@@ -90525,7 +90525,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Down regulation ekspresi reseptor HER2",
       "mekanisme": "Trastuzumab merupakan terapi target (targeted therapy) berupa antibodi monoklonal humanisasi (IgG1) yang berikatan secara spesiﬁk dengan domain ekstraseluler reseptor HER2 (Human Epidermal Growth Factor Receptor 2 / ErbB2) yang mengalami overekspresi pada sekitar 20–25% kasus kanker payudara. Pengikatan trastuzumab menginduksi internalisasi dan down-regulation ekspresi reseptor HER2 di permukaan sel tumor, menghambat kaskade sinyal proliferasi intraseluler (jalur PI3K/AKT dan MAPK), serta memicu lisis sel tumor melalui antibody- dependent cellular cytotoxicity (ADCC). Efek samping serius yang wajib dipantau selama terapi trastuzumab adalah kardiotoksisitas (penurunan fraksi ejeksi ventrikel kiri/gagal jantung), terutama bila dikombinasikan dengan antrasiklin.",
-      "eliminasi": "Opsi A: Salah. Penghambatan enzim dihydrofolate reductase (DHFR) merupakan mekanisme kerja methotrexate. Opsi B: Benar. Trastuzumab berikatan spesiﬁk dengan reseptor HER2 sehingga menyebabkan down-regulation ekspresi reseptor HER2, menghambat sinyal proliferasi, dan menginduksi ADCC. Opsi C: Salah. Penghambatan enzim topoisomerase II merupakan mekanisme kerja etoposide dan golongan antrasiklin (seperti doxorubicin). Opsi D: Salah. Penghambatan enzim thymidylate synthase merupakan mekanisme kerja utama 5- ﬂuorouracil (5-FU). Opsi E: Salah. Down-regulation (degradasi) reseptor estrogen merupakan mekanisme kerja fulvestrant (SERD), bukan trastuzumab. Halaman 318 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Penghambatan enzim dihydrofolate reductase (DHFR) merupakan mekanisme kerja methotrexate. Opsi B: Benar. Trastuzumab berikatan spesiﬁk dengan reseptor HER2 sehingga menyebabkan down-regulation ekspresi reseptor HER2, menghambat sinyal proliferasi, dan menginduksi ADCC. Opsi C: Salah. Penghambatan enzim topoisomerase II merupakan mekanisme kerja etoposide dan golongan antrasiklin (seperti doxorubicin). Opsi D: Salah. Penghambatan enzim thymidylate synthase merupakan mekanisme kerja utama 5- ﬂuorouracil (5-FU). Opsi E: Salah. Down-regulation (degradasi) reseptor estrogen merupakan mekanisme kerja fulvestrant (SERD), bukan trastuzumab. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Pharmacotherapy in the Cancer Diseases (Prof. Dr. Arifa Mustika, dr., M.Si.); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 54 (Cancer Chemotherapy); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed."
     },
     "id": "Q3727"
@@ -90551,7 +90551,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Flutamide",
       "mekanisme": "Flutamide adalah antagonis reseptor androgen nonsteroid (antiandrogen kompetitif) yang bekerja memblokir pengikatan testosteron dan dihidrotestosteron (DHT) pada reseptor androgen di jaringan prostat sehingga menghambat pertumbuhan sel kanker prostat yang bergantung pada androgen. Dalam praktik klinis, ﬂutamide sering dikombinasikan dengan agonis GnRH (seperti leuprolide atau goserelin) untuk mencapai blokade androgen total (combined androgen blockade) sekaligus mencegah fenomena tumor ﬂare akibat lonjakan testosteron awal pada awal pemberian agonis GnRH. Efek samping yang perlu diperhatikan dari ﬂutamide antara lain ginekomastia, gangguan saluran cerna, dan hepatotoksisitas.",
-      "eliminasi": "Opsi A: Salah. Metiltestosteron adalah androgen sintetik yang justru merangsang pertumbuhan sel kanker prostat sehingga dikontraindikasikan pada kondisi ini. Opsi B: Benar. Flutamide adalah antiandrogen kompetitif yang secara selektif memblokir reseptor androgen untuk menekan aktivitas androgen pada kanker prostat. Opsi C: Salah. Tamoxifen adalah SERM yang menargetkan reseptor estrogen untuk terapi kanker payudara ER-positif, bukan kanker prostat. Opsi D: Salah. Estradiol adalah hormon estrogen; meskipun estrogen dosis tinggi (seperti diethylstilbestrol) dahulu pernah dipakai untuk menekan LH/testosteron, penggunaannya ditinggalkan karena risiko komplikasi tromboemboli kardiovaskular yang tinggi. Opsi E: Salah. Progesteron (progestin) digunakan untuk terapi hormonal kanker endometrium, bukan untuk menekan aktivitas androgen pada kanker prostat. Halaman 319 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Metiltestosteron adalah androgen sintetik yang justru merangsang pertumbuhan sel kanker prostat sehingga dikontraindikasikan pada kondisi ini. Opsi B: Benar. Flutamide adalah antiandrogen kompetitif yang secara selektif memblokir reseptor androgen untuk menekan aktivitas androgen pada kanker prostat. Opsi C: Salah. Tamoxifen adalah SERM yang menargetkan reseptor estrogen untuk terapi kanker payudara ER-positif, bukan kanker prostat. Opsi D: Salah. Estradiol adalah hormon estrogen; meskipun estrogen dosis tinggi (seperti diethylstilbestrol) dahulu pernah dipakai untuk menekan LH/testosteron, penggunaannya ditinggalkan karena risiko komplikasi tromboemboli kardiovaskular yang tinggi. Opsi E: Salah. Progesteron (progestin) digunakan untuk terapi hormonal kanker endometrium, bukan untuk menekan aktivitas androgen pada kanker prostat. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Pharmacotherapy in the Cancer Diseases (Prof. Dr. Arifa Mustika, dr., M.Si.); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 54 (Cancer Chemotherapy); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed."
     },
     "id": "Q3728"
@@ -90577,7 +90577,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Vincristine",
       "mekanisme": "Berdasarkan selektivitas kerjanya terhadap siklus sel, obat kemoterapi antikanker dibagi menjadi cell cycle-speciﬁc (CCS) dan cell cycle-nonspeciﬁc (CCNS). Vincristine (golongan vinca alkaloid) merupakan agen cell cycle-speciﬁc (CCS) yang bekerja secara eksklusif pada fase M (mitosis) dengan menghambat polimerisasi tubulin sehingga menghentikan pembelahan sel pada tahap metafase. Agen CCS lainnya meliputi antimetabolit (fase S seperti methotrexate dan 5-FU), taxane (fase M seperti paclitaxel), serta epipodoﬁlotoksin dan bleomycin (fase G2/M), yang paling efektif pada tumor dengan fraksi pertumbuhan tinggi.",
-      "eliminasi": "Opsi A: Benar. Vincristine adalah agen cell cycle-speciﬁc (CCS) yang hanya aktif pada fase M (mitosis) siklus sel. Opsi B: Salah. Cisplatin adalah analog platinum yang bersifat cell cycle-nonspeciﬁc (CCNS) karena membentuk ikatan silang DNA di semua fase siklus sel. Opsi C: Salah. Cyclophosphamide adalah golongan alkylating agent yang bersifat cell cycle- nonspeciﬁc (CCNS) karena merusak DNA baik pada sel yang sedang membelah maupun istirahat. Opsi D: Salah. Doxorubicin adalah antibiotik sitotoksik golongan antrasiklin yang secara klasik dikelompokkan sebagai cell cycle-nonspeciﬁc (CCNS). Opsi E: Salah. Busulfan adalah alkylating agent golongan alkil sulfonat yang bersifat cell cycle- nonspeciﬁc (CCNS). Halaman 320 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Benar. Vincristine adalah agen cell cycle-speciﬁc (CCS) yang hanya aktif pada fase M (mitosis) siklus sel. Opsi B: Salah. Cisplatin adalah analog platinum yang bersifat cell cycle-nonspeciﬁc (CCNS) karena membentuk ikatan silang DNA di semua fase siklus sel. Opsi C: Salah. Cyclophosphamide adalah golongan alkylating agent yang bersifat cell cycle- nonspeciﬁc (CCNS) karena merusak DNA baik pada sel yang sedang membelah maupun istirahat. Opsi D: Salah. Doxorubicin adalah antibiotik sitotoksik golongan antrasiklin yang secara klasik dikelompokkan sebagai cell cycle-nonspeciﬁc (CCNS). Opsi E: Salah. Busulfan adalah alkylating agent golongan alkil sulfonat yang bersifat cell cycle- nonspeciﬁc (CCNS). Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Pharmacotherapy in the Cancer Diseases (Prof. Dr. Arifa Mustika, dr., M.Si.); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 54 (Cancer Chemotherapy); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed."
     },
     "id": "Q3729"
@@ -90605,7 +90605,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "(1), (2), (3)",
       "mekanisme": "Golongan vinca alkaloid merupakan obat antikanker asal tumbuhan (Catharanthus roseus atau Vinca rosea) beserta derivat semisintetiknya yang mencakup vincristine (1), vinorelbine (2), dan vinblastine (3). Ketiganya bekerja secara cell cycle-speciﬁc pada fase M dengan mengikat beta- tubulin dan menghambat polimerisasi mikrotubulus sehingga menghentikan mitosis. Sebaliknya, cyclophosphamide (4) bukan golongan vinca alkaloid, melainkan agen pengalkilasi (alkylating agent) golongan nitrogen mustard yang bersifat cell cycle-nonspeciﬁc. Dengan demikian, pernyataan yang benar adalah (1), (2), dan (3).",
-      "eliminasi": "Opsi A: Benar. Vincristine (1), vinorelbine (2), dan vinblastine (3) seluruhnya termasuk golongan vinca alkaloid, sedangkan cyclophosphamide (4) adalah alkylating agent. Opsi B: Salah. Pilihan ini tidak menyertakan vinorelbine (2), padahal vinorelbine merupakan derivat semisintetik golongan vinca alkaloid yang digunakan pada kanker paru dan payudara. Opsi C: Salah. Pilihan ini menyertakan cyclophosphamide (4) yang termasuk golongan alkylating agent dan mengabaikan vincristine (1) serta vinblastine (3). Opsi D: Salah. Cyclophosphamide (4) bukan vinca alkaloid, melainkan agen alkilasi golongan nitrogen mustard. Opsi E: Salah. Pernyataan (4) salah karena cyclophosphamide termasuk golongan alkylating agent, bukan vinca alkaloid. Halaman 321 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Benar. Vincristine (1), vinorelbine (2), dan vinblastine (3) seluruhnya termasuk golongan vinca alkaloid, sedangkan cyclophosphamide (4) adalah alkylating agent. Opsi B: Salah. Pilihan ini tidak menyertakan vinorelbine (2), padahal vinorelbine merupakan derivat semisintetik golongan vinca alkaloid yang digunakan pada kanker paru dan payudara. Opsi C: Salah. Pilihan ini menyertakan cyclophosphamide (4) yang termasuk golongan alkylating agent dan mengabaikan vincristine (1) serta vinblastine (3). Opsi D: Salah. Cyclophosphamide (4) bukan vinca alkaloid, melainkan agen alkilasi golongan nitrogen mustard. Opsi E: Salah. Pernyataan (4) salah karena cyclophosphamide termasuk golongan alkylating agent, bukan vinca alkaloid. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Pharmacotherapy in the Cancer Diseases (Prof. Dr. Arifa Mustika, dr., M.Si.); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 54 (Cancer Chemotherapy); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed."
     },
     "id": "Q3730"
@@ -90631,7 +90631,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Bleomycin",
       "mekanisme": "Bleomycin merupakan antibiotik glikopeptida sitotoksik dalam regimen ABVD untuk limfoma Hodgkin yang bekerja membentuk kompleks dengan ion besi (Fe2+) dan menghasilkan radikal bebas oksigen yang memutus untai DNA (fase G2). Efek samping pembatas dosis yang paling khas dan berpotensi fatal dari bleomycin adalah toksisitas paru (pneumonitis interstisial yang berprogresi menjadi ﬁbrosis paru), dengan manifestasi batuk kering, sesak napas, demam, dan inﬁltrat paru. Kerentanan jaringan paru dan kulit terhadap bleomycin disebabkan oleh sangat rendahnya ekspresi enzim inaktivator bleomycin hydrolase di kedua organ tersebut.",
-      "eliminasi": "Opsi A: Salah. Doxorubicin (antrasiklin) memiliki efek samping khas berupa kardiotoksisitas kumulatif (kardiomiopati dilatasi/gagal jantung) akibat stres oksidatif pada miosit jantung, bukan ﬁbrosis paru. Opsi B: Salah. Vinblastine (vinca alkaloid) memiliki efek samping utama berupa mielosupresi (neutropenia) dan gangguan saluran cerna, bukan ﬁbrosis paru. Opsi C: Benar. Bleomycin secara khas menyebabkan toksisitas pulmonal (pneumonitis interstisial dan ﬁbrosis paru) karena deﬁsiensi enzim bleomycin hydrolase di jaringan paru. Opsi D: Salah. Dacarbazine (alkylating agent) memiliki efek samping dominan berupa mual- muntah berat (emetogenik tinggi) dan mielosupresi, bukan ﬁbrosis paru. Opsi E: Salah. Vincristine tidak termasuk dalam regimen ABVD dan efek samping utamanya adalah neuropati perifer, bukan toksisitas paru. Halaman 322 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Salah. Doxorubicin (antrasiklin) memiliki efek samping khas berupa kardiotoksisitas kumulatif (kardiomiopati dilatasi/gagal jantung) akibat stres oksidatif pada miosit jantung, bukan ﬁbrosis paru. Opsi B: Salah. Vinblastine (vinca alkaloid) memiliki efek samping utama berupa mielosupresi (neutropenia) dan gangguan saluran cerna, bukan ﬁbrosis paru. Opsi C: Benar. Bleomycin secara khas menyebabkan toksisitas pulmonal (pneumonitis interstisial dan ﬁbrosis paru) karena deﬁsiensi enzim bleomycin hydrolase di jaringan paru. Opsi D: Salah. Dacarbazine (alkylating agent) memiliki efek samping dominan berupa mual- muntah berat (emetogenik tinggi) dan mielosupresi, bukan ﬁbrosis paru. Opsi E: Salah. Vincristine tidak termasuk dalam regimen ABVD dan efek samping utamanya adalah neuropati perifer, bukan toksisitas paru. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Pharmacotherapy in the Cancer Diseases (Prof. Dr. Arifa Mustika, dr., M.Si.); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 54 (Cancer Chemotherapy); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed."
     },
     "id": "Q3731"
@@ -90660,7 +90660,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Trastuzumab",
       "mekanisme": "Trastuzumab merupakan terapi target (targeted therapy) golongan antibodi monoklonal humanisasi (ditandai akhiran -zumab) yang menargetkan domain ekstraseluler reseptor HER2 pada kanker payudara dan kanker lambung HER2-positif. Berbeda dengan kemoterapi sitotoksik konvensional yang merusak semua sel yang cepat membelah secara nonspesiﬁk, antibodi monoklonal dirancang untuk mengenali antigen atau reseptor spesiﬁk pada permukaan sel tumor guna menghambat jalur transduksi sinyal proliferasi dan memicu destruksi sel tumor yang diperantarai sistem imun (ADCC). Contoh antibodi monoklonal antikanker lain meliputi rituximab (anti-CD20), bevacizumab (anti-VEGF), dan cetuximab (anti-EGFR).",
       "eliminasi": "Opsi A: Benar. Trastuzumab adalah antibodi monoklonal humanisasi anti-HER2 yang digunakan dalam terapi target kanker payudara dan kanker gaster HER2-positif. Opsi B: Salah. Siklofosfamid (cyclophosphamide) adalah obat kemoterapi sitotoksik golongan alkylating agent (nitrogen mustard). Opsi C: Salah. Methotrexate adalah obat kemoterapi golongan antimetabolit (analog asam folat/inhibitor DHFR). Opsi D: Salah. Cisplatin adalah obat kemoterapi golongan analog platinum (alkylating-like agent). Opsi E: Salah. Vincristine adalah obat kemoterapi golongan vinca alkaloid (inhibitor polimerisasi mikrotubulus).",
-      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Pharmacotherapy in the Cancer Diseases (Prof. Dr. Arifa Mustika, dr., M.Si.); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 54 (Cancer Chemotherapy); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Halaman 323 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Pharmacotherapy in the Cancer Diseases (Prof. Dr. Arifa Mustika, dr., M.Si.); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 54 (Cancer Chemotherapy); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3732"
   },
@@ -90688,7 +90688,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Menghambat sintesis DNA, merusak DNA, atau mengganggu proses mitosis sel yang cepat membelah",
       "mekanisme": "Prinsip mekanisme kerja umum (common mechanism of action) dari sebagian besar agen kemoterapi sitotoksik konvensional adalah menargetkan proses replikasi dan pembelahan sel yang berlangsung cepat. Hal ini dicapai melalui penghambatan sintesis prekursor DNA/RNA (golongan antimetabolit seperti methotrexate dan 5-FU), perusakan langsung struktur atau ikatan silang DNA (alkylating agents, analog platinum, antibiotik sitotoksik), atau gangguan fungsi mikrotubulus pada proses mitosis (vinca alkaloid dan taxane) yang berujung pada aktivasi jalur apoptosis. Karena tidak sepenuhnya selektif, mekanisme ini juga memengaruhi jaringan normal yang cepat berproliferasi seperti sumsum tulang, epitel mukosa gastrointestinal, dan folikel rambut.",
       "eliminasi": "Opsi A: Benar. Obat kemoterapi sitotoksik umumnya bekerja menghambat sintesis DNA, merusak integritas DNA, atau mengganggu mitosis sel yang cepat berproliferasi sehingga memicu apoptosis. Opsi B: Salah. Peningkatan perbaikan DNA justru menjadi salah satu mekanisme resistensi sel tumor terhadap kemoterapi, bukan mekanisme kerja obat antikanker. Opsi C: Salah. Aktivasi proliferasi sel kanker bertentangan dengan tujuan terapi antikanker yang seharusnya menghentikan pertumbuhan dan membunuh sel tumor. Opsi D: Salah. Penghambatan pompa proton (H+/K+-ATPase) merupakan mekanisme kerja obat tukak lambung golongan PPI (seperti omeprazole), bukan kemoterapi antikanker. Opsi E: Salah. Stimulasi sitokin pro-pertumbuhan tumor justru akan mempercepat progresivitas dan angiogenesis kanker.",
-      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Pharmacotherapy in the Cancer Diseases (Prof. Dr. Arifa Mustika, dr., M.Si.); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 54 (Cancer Chemotherapy); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Halaman 324 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Pharmacotherapy in the Cancer Diseases (Prof. Dr. Arifa Mustika, dr., M.Si.); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 54 (Cancer Chemotherapy); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3733"
   },
@@ -90714,7 +90714,7 @@ window.QUESTION_BANK = [
     "discussion": {
       "jawabanTepat": "Berikatan dengan FKBP-12 untuk menghambat kalsineurin dan menekan transkripsi gen IL-2",
       "mekanisme": "Tacrolimus (FK506) merupakan antibiotik makrolida golongan calcineurin inhibitor dengan potensi imunosupresif sekitar 10–100 kali lebih kuat dibandingkan siklosporin. Di dalam sitoplasma limfosit T, tacrolimus berikatan dengan protein imunoﬁlin intraseluler FKBP-12; kompleks tacrolimus-FKBP-12 ini kemudian menghambat aktivitas fosfatase kalsineurin sehingga mencegah defosforilasi dan translokasi faktor transkripsi NFAT ke nukleus. Akibatnya, transkripsi gen sitokin proinﬂamasi, terutama interleukin-2 (IL-2), terhambat sehingga aktivasi dan proliferasi sel T tertekan. Secara klinis, tacrolimus digunakan secara sistemik untuk mencegah rejeksi transplantasi organ padat dan dalam sediaan topikal sebagai terapi dermatitis atopik sedang hingga berat.",
-      "eliminasi": "Opsi A: Benar. Tacrolimus berikatan dengan FKBP-12 untuk menghambat kalsineurin, mencegah aktivasi NFAT, dan menekan transkripsi gen sitokin IL-2 pada limfosit T. Opsi B: Salah. Penghambatan enzim inosine monophosphate dehydrogenase (IMPDH) merupakan mekanisme kerja mycophenolate mofetil (MMF) untuk menghambat sintesis purin limfosit. Opsi C: Salah. Penghambatan langsung reseptor IL-2 (CD25) di permukaan sel T teraktivasi merupakan mekanisme kerja antibodi monoklonal basiliximab. Opsi D: Salah. Penghambatan jalur mTOR (mammalian target of rapamycin) setelah berikatan dengan FKBP-12 merupakan mekanisme kerja sirolimus dan everolimus. Opsi E: Salah. Pengikatan antigen CD20 untuk menginduksi lisis limfosit B merupakan mekanisme kerja antibodi monoklonal rituximab. Halaman 325 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "eliminasi": "Opsi A: Benar. Tacrolimus berikatan dengan FKBP-12 untuk menghambat kalsineurin, mencegah aktivasi NFAT, dan menekan transkripsi gen sitokin IL-2 pada limfosit T. Opsi B: Salah. Penghambatan enzim inosine monophosphate dehydrogenase (IMPDH) merupakan mekanisme kerja mycophenolate mofetil (MMF) untuk menghambat sintesis purin limfosit. Opsi C: Salah. Penghambatan langsung reseptor IL-2 (CD25) di permukaan sel T teraktivasi merupakan mekanisme kerja antibodi monoklonal basiliximab. Opsi D: Salah. Penghambatan jalur mTOR (mammalian target of rapamycin) setelah berikatan dengan FKBP-12 merupakan mekanisme kerja sirolimus dan everolimus. Opsi E: Salah. Pengikatan antigen CD20 untuk menginduksi lisis limfosit B merupakan mekanisme kerja antibodi monoklonal rituximab. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed."
     },
     "id": "Q3734"
@@ -90741,7 +90741,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Menghambat transkripsi gen interleukin (terutama IL-2)",
       "mekanisme": "Cyclosporine (siklosporin) adalah peptida siklik lipoﬁlik golongan calcineurin inhibitor yang secara selektif menekan imunitas yang diperantarai sel T. Di dalam sitoplasma limfosit T, cyclosporine berikatan dengan protein imunoﬁlin bernama sikloﬁlin (cyclophilin); kompleks cyclosporine-sikloﬁlin selanjutnya menghambat enzim kalsineurin fosfatase. Penghambatan kalsineurin mencegah defosforilasi faktor transkripsi NFAT (Nuclear Factor of Activated T-cells) sehingga NFAT tidak dapat masuk ke inti sel dan transkripsi gen sitokin proinﬂamasi, terutama interleukin-2 (IL-2), terhenti. Efek samping utama yang membatasi dosis cyclosporine meliputi nefrotoksisitas, hipertensi, hiperplasia gingiva, hirsutisme, dan neurotoksisitas.",
       "eliminasi": "Opsi A: Salah. Cyclosporine tidak bekerja dengan mengaktivasi TGF-beta sebagai mekanisme imunosupresif utamanya, meskipun perubahan ekspresi TGF-beta dikaitkan dengan efek samping ﬁbrosis ginjal kronis. Opsi B: Salah. Cyclosporine bersifat imunosupresan yang menekan respons imun seluler, bukan mengaktivasi sel Natural Killer (NK). Opsi C: Benar. Kompleks cyclosporine-sikloﬁlin menghambat kalsineurin sehingga menekan aktivasi NFAT dan menghambat transkripsi gen interleukin, terutama IL-2. Opsi D: Salah. Target utama cyclosporine adalah limfosit T (terutama sel T helper), bukan penghambatan langsung terhadap sel plasma. Opsi E: Salah. Cyclosporine bekerja selektif pada imunitas seluler (sel T) dan tidak bekerja dengan menghambat produksi IgM secara langsung.",
-      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Halaman 326 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3735"
   },
@@ -90767,7 +90767,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "IVIG",
       "mekanisme": "Intravenous Immunoglobulin (IVIG) merupakan preparat imunoglobulin G (IgG) poliklonal manusia yang berperan sebagai imunomodulator pada berbagai kelainan autoimun dan reaksi hipersensitivitas berat, termasuk Stevens-Johnson Syndrome (SJS) dan Toxic Epidermal Necrolysis (TEN). Pada SJS/TEN berat, antibodi alami di dalam sediaan IVIG memblokir interaksi antara reseptor kematian Fas (CD95) dengan ligan FasL pada permukaan keratinosit sehingga menghambat proses apoptosis keratinosit yang masif. Selain itu, IVIG juga memodulasi ekspresi reseptor Fc pada makrofag, menetralisasi sitokin proinﬂamasi, serta mempercepat katabolisme autoantibodi patogenik.",
       "eliminasi": "Opsi A: Salah. Interferon-gamma (IFN-gamma) adalah imunostimulan pengaktivasi makrofag yang diindikasikan pada chronic granulomatous disease dan osteopetrosis maligna, bukan SJS. Opsi B: Salah. Bacillus Calmette-Guerin (BCG) adalah imunostimulan yang diberikan secara intravesikal untuk terapi kanker kandung kemih superﬁsial, bukan untuk SJS. Opsi C: Salah. Interleukin-2 (aldesleukin) adalah imunostimulan untuk mengaktivasi sel T dan sel NK pada karsinoma sel ginjal dan melanoma metastatik. Opsi D: Benar. IVIG merupakan agen imunomodulator yang digunakan pada kasus SJS/TEN berat untuk menghambat apoptosis keratinosit yang diperantarai jalur Fas-FasL. Opsi E: Salah. Levamisole adalah obat antelmintik dengan sifat imunomodulator (stimulasi sel T) yang dahulu pernah digunakan sebagai adjuvan kanker kolorektal, bukan terapi SJS.",
-      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Halaman 327 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3736"
   },
@@ -90793,7 +90793,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Tacrolimus",
       "mekanisme": "Tacrolimus adalah imunosupresan golongan calcineurin inhibitor yang dimetabolisme secara ekstensif oleh enzim sitokrom P450 CYP3A4 di hepar dan dinding usus. Pemberian bersama phenytoin—suatu penginduksi kuat (potent inducer) CYP3A4—akan mempercepat klirens dan menurunkan kadar plasma tacrolimus secara drastis sehingga meningkatkan risiko penolakan cangkok (graft rejection). Di samping nefrotoksisitas dan hiperglikemia, efek samping yang sangat menonjol pada tacrolimus adalah neurotoksisitas sistem saraf pusat berupa tremor, nyeri kepala, parestesia, ensefalopati (PRES), hingga kejang.",
       "eliminasi": "Opsi A: Salah. Basiliximab adalah antibodi monoklonal anti-CD25 yang didegradasi melalui katabolisme protein, tidak berinteraksi dengan CYP3A4 (phenytoin), dan tidak menyebabkan neurotoksisitas/kejang. Opsi B: Salah. Mycophenolate mofetil dimetabolisme melalui konjugasi glukuronidasi (UGT) dengan efek samping dominan berupa gangguan gastrointestinal (diare) dan mielosupresi, bukan neurotoksisitas/kejang. Opsi C: Salah. Meskipun sirolimus juga dimetabolisme CYP3A4, proﬁl efek samping utamanya adalah hiperlipidemia, trombositopenia, anemia, dan gangguan penyembuhan luka, bukan neurotoksisitas dan kejang. Opsi D: Benar. Tacrolimus merupakan substrat CYP3A4 yang berinteraksi kuat dengan inducer phenytoin serta memiliki efek samping khas berupa neurotoksisitas (tremor, ensefalopati, dan kejang). Opsi E: Salah. Azathioprine dimetabolisme melalui jalur xanthine oxidase dan TPMT (berinteraksi dengan allopurinol), dengan efek samping utama berupa mielosupresi dan hepatotoksisitas.",
-      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Halaman 328 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3737"
   },
@@ -90819,7 +90819,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Leﬂunomide",
       "mekanisme": "Leﬂunomide adalah agen imunosupresan dan DMARD yang diubah menjadi metabolit aktif teriﬂunomide untuk menghambat enzim dihydroorotate dehydrogenase (DHODH), sehingga menghentikan sintesis pirimidin de novo dan proliferasi limfosit. Obat ini memiliki sifat embriotoksik dan teratogenik yang sangat kuat sehingga dikontraindikasikan secara mutlak pada ibu hamil (kategori X). Karena metabolit aktifnya mengalami sirkulasi enterohepatik dengan waktu paruh eliminasi yang sangat panjang (sekitar 2 minggu hingga bertahan berbulan-bulan), pasien wanita usia subur yang merencanakan kehamilan wajib menjalani prosedur eliminasi cepat (washout) menggunakan kolestiramin.",
       "eliminasi": "Opsi A: Salah. Prednison merupakan kortikosteroid yang relatif aman dan sering digunakan pada ibu hamil dengan penyakit autoimun bila indikasi klinis jelas karena sebagian besar diinaktivasi oleh enzim 11-beta-HSD2 plasenta. Opsi B: Benar. Leﬂunomide bersifat teratogenik berat (kategori X) dan kontraindikasi mutlak pada kehamilan karena penghambatan sintesis pirimidin janin serta waktu paruh yang sangat panjang. Opsi C: Salah. Methylprednisolone termasuk kortikosteroid yang masih dapat dipertimbangkan pada kehamilan untuk mengontrol eksaserbasi penyakit autoimun berat. Opsi D: Salah. Levamisole bukan obat teratogenik kuat kategori X seperti leﬂunomide pada konteks pilihan terapi imunosupresan/DMARD. Opsi E: Salah. Hidroksiklorokuin dinilai aman selama kehamilan dan justru dianjurkan untuk tetap dilanjutkan pada ibu hamil dengan Systemic Lupus Erythematosus (SLE) guna mencegah kekambuhan.",
-      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Halaman 329 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3738"
   },
@@ -90846,7 +90846,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "Siklosporin",
       "mekanisme": "Siklosporin (cyclosporine), bersama tacrolimus, merupakan obat imunosupresan golongan calcineurin inhibitor (CNI) yang menjadi komponen utama regimen pencegahan penolakan (rejeksi) cangkok pada transplantasi organ padat (ginjal, hati, jantung, dan paru) baik sebelum maupun sesudah transplantasi. Dengan mengikat sikloﬁlin dan menghambat kalsineurin di dalam sel T, siklosporin memblokir transkripsi gen IL-2 sehingga menekan proliferasi klonal limfosit T aloreaktif secara selektif tanpa menyebabkan mielosupresi. Penggunaan klinisnya memerlukan pemantauan kadar obat terapeutik (therapeutic drug monitoring) secara ketat guna meminimalkan risiko nefrotoksisitas dan hipertensi.",
       "eliminasi": "Opsi A: Benar. Siklosporin termasuk golongan calcineurin inhibitor (CNI) yang menjadi terapi utama pencegahan rejeksi pre- dan pascatransplantasi organ. Opsi B: Salah. Basiliximab termasuk golongan antibodi monoklonal antagonis reseptor IL-2 (anti- CD25) yang dipakai untuk terapi induksi transplantasi, bukan calcineurin inhibitor. Opsi C: Salah. Azathioprine termasuk golongan antimetabolit (analog purin) yang menghambat sintesis DNA/RNA limfosit, bukan calcineurin inhibitor. Opsi D: Salah. Mycophenolate mofetil termasuk golongan antimetabolit penghambat enzim IMPDH, bukan calcineurin inhibitor. Opsi E: Salah. Sirolimus (rapamycin) termasuk golongan mTOR inhibitor (menghambat proliferasi sel T terhadap sinyal IL-2), bukan calcineurin inhibitor.",
-      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Halaman 330 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3739"
   },
@@ -90873,7 +90873,7 @@ window.QUESTION_BANK = [
       "jawabanTepat": "CAR-T cell",
       "mekanisme": "Chimeric Antigen Receptor T-cell (CAR-T cell) adalah bentuk imunoterapi seluler berbasis rekayasa genetik yang digunakan pada keganasan hematologi seperti acute lymphoblastic leukemia (ALL) sel B refrakter/relaps dan limfoma sel B besar difus. Prosedurnya meliputi pengambilan limfosit T autolog dari darah pasien (leukoferesis), modiﬁkasi genetik ex vivo menggunakan vektor virus agar sel T mengekspresikan reseptor antigen kimerik (misalnya anti- CD19), ekspansi sel, lalu infus kembali ke tubuh pasien. Sel CAR-T ini mampu mengenali dan melisiskan sel leukemia secara spesiﬁk tanpa bergantung pada presentasi MHC, dengan efek samping khas yang perlu diwaspadai berupa cytokine release syndrome (CRS) dan neurotoksisitas (ICANS).",
       "eliminasi": "Opsi A: Salah. Anti-CTLA-4 (seperti ipilimumab) adalah antibodi monoklonal golongan immune checkpoint inhibitor, bukan terapi rekayasa genetik sel T. Opsi B: Salah. Agonis reseptor IL-2 (aldesleukin) adalah sitokin rekombinan yang menstimulasi proliferasi sel T dan sel NK secara nonspesiﬁk, bukan modiﬁkasi reseptor genetik. Opsi C: Salah. BCG adalah imunostimulan mikroba hidup yang dilemahkan untuk terapi intravesikal kanker kandung kemih superﬁsial. Opsi D: Salah. Anti-PD-1 (seperti nivolumab dan pembrolizumab) adalah antibodi monoklonal immune checkpoint inhibitor yang memblokir sinyal penghambat pada sel T, bukan terapi rekayasa genetik. Opsi E: Benar. CAR-T cell merupakan terapi genetik/imunoterapi yang memodiﬁkasi sel T pasien agar mengekspresikan reseptor spesiﬁk terhadap antigen permukaan sel kanker (seperti CD19 pada leukemia sel B).",
-      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Halaman 331 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     },
     "id": "Q3740"
   },
@@ -90913,7 +90913,7 @@ window.QUESTION_BANK = [
     "course": "Farmakologi",
     "topic": "Immunofarmakologi",
     "subtopic": null,
-    "question": "Seorang pasien Psoriasis diberikan obat methotrexate. Pernyataan yang TIDAK TEPAT mengenai obat tersebut adalah: Halaman 332 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+    "question": "Seorang pasien Psoriasis diberikan obat methotrexate. Pernyataan yang TIDAK TEPAT mengenai obat tersebut adalah: Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
     "options": [
       "A. Bekerja dengan menghambat metabolisme asam folat",
       "B. Merupakan obat imunosupresan",
@@ -90944,7 +90944,7 @@ window.QUESTION_BANK = [
     "options": [
       "A. Prednisone",
       "B. Siklosporin",
-      "C. Thalidomide  Halaman 333 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
+      "C. Thalidomide Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)",
       "D. Methotrexate",
       "E. Takrolimus"
     ],
@@ -90974,7 +90974,7 @@ window.QUESTION_BANK = [
       "B. CAR-T cell",
       "C. Thalidomide",
       "D. Levamisole",
-      "E. Dexamethasone Halaman 334 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
+      "E. Dexamethasone Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis)"
     ],
     "answer": 2,
     "media": null,
@@ -91007,7 +91007,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Pasien dengan tuberkulosis (TB)",
-      "mekanisme": "Obat golongan imunosupresan bertujuan menekan respons imun yang berlebihan atau merusak jaringan tubuh sendiri, sehingga diindikasikan pada penyakit autoimun, pencegahan penolakan transplantasi organ, reaksi alergi/inﬂamasi kronis seperti asma bronkial (kortikosteroid), serta Halaman 335 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) sebagian protokol keganasan/kanker (misalnya kortikosteroid, methotrexate, dan siklofosfamid). Sebaliknya, pada infeksi aktif seperti tuberkulosis (TB), imunosupresan tidak diindikasikan (bahkan kontraindikasi) karena pertahanan tubuh terhadap Mycobacterium tuberculosis sangat bergantung pada imunitas seluler (sel T helper dan makrofag). Penekanan sistem imun pada pasien TB justru memperberat infeksi, menghambat eradikasi basil, dan memicu reaktivasi atau diseminasi TB milier.",
+      "mekanisme": "Obat golongan imunosupresan bertujuan menekan respons imun yang berlebihan atau merusak jaringan tubuh sendiri, sehingga diindikasikan pada penyakit autoimun, pencegahan penolakan transplantasi organ, reaksi alergi/inﬂamasi kronis seperti asma bronkial (kortikosteroid), serta Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) sebagian protokol keganasan/kanker (misalnya kortikosteroid, methotrexate, dan siklofosfamid). Sebaliknya, pada infeksi aktif seperti tuberkulosis (TB), imunosupresan tidak diindikasikan (bahkan kontraindikasi) karena pertahanan tubuh terhadap Mycobacterium tuberculosis sangat bergantung pada imunitas seluler (sel T helper dan makrofag). Penekanan sistem imun pada pasien TB justru memperberat infeksi, menghambat eradikasi basil, dan memicu reaktivasi atau diseminasi TB milier.",
       "eliminasi": "Opsi A: Salah. Penyakit autoimun (seperti SLE, rheumatoid arthritis, dan psoriasis) merupakan indikasi utama penggunaan imunosupresan untuk menekan serangan sistem imun terhadap jaringan sendiri. Opsi B: Salah. Transplantasi organ merupakan indikasi utama imunosupresan (CNI, antimetabolit, kortikosteroid) guna mencegah penolakan (rejeksi) cangkok. Opsi C: Salah. Beberapa agen yang bersifat imunosupresan (seperti kortikosteroid, methotrexate, dan siklofosfamid) juga digunakan dalam regimen terapi berbagai jenis kanker. Opsi D: Benar. Tuberkulosis (TB) adalah infeksi bakteri intraseluler aktif yang bukan merupakan indikasi imunosupresan karena penekanan imunitas seluler akan memperparah infeksi TB. Opsi E: Salah. Asma bronkial merupakan indikasi penggunaan imunosupresan/antiinﬂamasi golongan kortikosteroid (inhalasi maupun sistemik saat eksaserbasi) untuk menekan inﬂamasi saluran napas.",
       "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed."
     },
@@ -91034,7 +91034,7 @@ window.QUESTION_BANK = [
     "media": null,
     "discussion": {
       "jawabanTepat": "Prednisone",
-      "mekanisme": "Prednisone adalah imunosupresan dan antiinﬂamasi golongan glukokortikoid (kortikosteroid) yang sangat efektif untuk mengatasi reaksi hipersensitivitas akut seperti urtikaria akut akibat alergi obat. Di dalam sel, prednisone (setelah diaktifkan di hati menjadi prednisolon) berikatan dengan reseptor glukokortikoid sitoplasmik dan menginduksi sintesis protein lipokortin-1 Halaman 336 dari 336Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (annexin A1) yang menghambat enzim fosfolipase A2 (PLA2). Penghambatan PLA2 mencegah pembebasan asam arakidonat dari fosfolipid membran sehingga secara bersamaan menekan sintesis prostaglandin (jalur siklooksigenase) dan leukotrien (jalur lipooksigenase), sekaligus menghambat transkripsi sitokin proinﬂamasi dan menekan imunitas seluler.",
+      "mekanisme": "Prednisone adalah imunosupresan dan antiinﬂamasi golongan glukokortikoid (kortikosteroid) yang sangat efektif untuk mengatasi reaksi hipersensitivitas akut seperti urtikaria akut akibat alergi obat. Di dalam sel, prednisone (setelah diaktifkan di hati menjadi prednisolon) berikatan dengan reseptor glukokortikoid sitoplasmik dan menginduksi sintesis protein lipokortin-1 Bank Soal Farmakologi UAB 2026 (Terdeduplikasi & Teranalisis) (annexin A1) yang menghambat enzim fosfolipase A2 (PLA2). Penghambatan PLA2 mencegah pembebasan asam arakidonat dari fosfolipid membran sehingga secara bersamaan menekan sintesis prostaglandin (jalur siklooksigenase) dan leukotrien (jalur lipooksigenase), sekaligus menghambat transkripsi sitokin proinﬂamasi dan menekan imunitas seluler.",
       "eliminasi": "Opsi A: Salah. Cyclosporine adalah calcineurin inhibitor yang menghambat transkripsi IL-2 pada sel T, tetapi tidak menghambat enzim fosfolipase A2 maupun sintesis prostaglandin dan leukotrien. Opsi B: Salah. Cyclophosphamide adalah agen pengalkilasi (alkylating agent) yang merusak DNA limfosit yang berproliferasi, bukan penghambat sintesis prostaglandin dan leukotrien serta bukan terapi urtikaria akut. Opsi C: Salah. Mycophenolate mofetil bekerja menghambat enzim IMPDH pada sintesis purin limfosit dan tidak menghambat sintesis prostaglandin maupun leukotrien. Opsi D: Salah. Inﬂiximab adalah antibodi monoklonal anti-TNF-alfa yang digunakan pada penyakit autoimun kronis (RA, penyakit Crohn), bukan penghambat sintesis prostaglandin/leukotrien untuk urtikaria akut. Opsi E: Benar. Prednisone (glukokortikoid) menekan imunitas seluler sekaligus menghambat fosfolipase A2 melalui induksi lipokortin-1 sehingga menghambat sintesis prostaglandin dan leukotrien.",
       "rujukan": "Modul Kuliah Farmakologi Klinis FK UNAIR: Immunopharmacology (Dr. Maftuchah Rochmanti, dr., M.Kes., MFTImmPhFMUA'19); Katzung's Basic & Clinical Pharmacology, 16th ed., Chapter 55 (Immunopharmacology); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed."
     },
@@ -91220,6 +91220,1756 @@ window.QUESTION_BANK = [
       "mekanisme": "Subgrup A terutama terdiri dari A1 (~80%) dan A2 (~20%). Individu dengan golongan darah A2 atau A2B dapat membentuk antibodi anti-A1 yang bereaksi dengan eritrosit A1. Oleh karena itu, pembedaan A1 dan A2 penting untuk menghindari reaksi inkompatibilitas dengan antibodi anti-A1 saat reverse grouping maupun crossmatch.",
       "eliminasi": "• A: SALAH - Penentuan Rhesus berkaitan dengan antigen D, bukan subgrup A1/A2.\n• B: SALAH - Bukan tujuan utama penggolongan subgrup A1/A2.\n• C: BENAR - Untuk menghindari reaksi dengan antibodi anti-A1.\n• D: SALAH - Antigen D berkaitan dengan sistem Rhesus, bukan subgrup ABO.\n• E: SALAH - Karena opsi lain tidak tepat.",
       "rujukan": "PPT Bab 8 (Penentuan Golongan Darah)"
+    }
+  },
+  {
+    "id": "PK548",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 1 #1",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 1 — Flebotomi, Hemoglobin (Hb), dan Hitung Leukosit",
+    "subtopic": null,
+    "question": "Antikoagulan yang digunakan pada praktikum pemeriksaan Hb Sahli dan Hitung Leukosit adalah",
+    "options": [
+      "A. K3 EDTA atau K2 EDTA",
+      "B. Heparin",
+      "C. Na Sitrat",
+      "D. NaF",
+      "E. Serum Separator Tube (SST)"
+    ],
+    "answer": 0,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "K3 EDTA atau K2 EDTA",
+      "mekanisme": "Pemeriksaan hematologi rutin seperti kadar hemoglobin (Hb Sahli) dan hitung jumlah leukosit memerlukan sampel whole blood yang tidak membeku dan morfologi selnya tetap terjaga. K2 EDTA atau K3 EDTA (ethylenediaminetetraacetic acid) bekerja dengan mengikat ion kalsium (Ca2+) secara ireversibel sehingga menghambat kaskade koagulasi tanpa merusak ukuran maupun bentuk sel darah.",
+      "eliminasi": "• K3 EDTA atau K2 EDTA (Benar): Antikoagulan standar emas untuk pemeriksaan hematologi rutin (Hb, hitung sel, HDT) karena paling baik mempertahankan morfologi sel darah.\n• Heparin (Salah): Umumnya digunakan untuk analisis gas darah dan kimia klinik; pada apusan darah dapat menimbulkan latar belakang kebiruan dan agregasi leukosit/trombosit.\n• Na Sitrat (Salah): Digunakan untuk pemeriksaan hemostasis/koagulasi (rasio 1:9) dan LED Westergren (rasio 1:4) karena bersifat reversibel mengikat Ca2+.\n• NaF (Salah): Natrium fluorida digunakan untuk pemeriksaan glukosa darah karena menghambat glikolisis (enzim enolase).\n• Serum Separator Tube / SST (Salah): Mengandung aktivator bekuan dan gel pemisah untuk menghasilkan serum (pemeriksaan kimia klinik/serologi), bukan whole blood.",
+      "rujukan": "Bain, B. J., Bates, I., & Laffan, M. A. (2017). Dacie and Lewis Practical Haematology (12th ed.). Elsevier; CLSI H03-A6."
+    }
+  },
+  {
+    "id": "PK549",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 1 #2",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 1 — Flebotomi, Hemoglobin (Hb), dan Hitung Leukosit",
+    "subtopic": null,
+    "question": "Lokasi yang TIDAK dianjurkan dalam pengambilan sampel darah kapiler adalah sbb",
+    "options": [
+      "A. Lobulus auricularis",
+      "B. Ujung jari tangan III",
+      "C. Ujung jari tangan IV",
+      "D. Calcaneus pada bayi",
+      "E. Hallux vagus"
+    ],
+    "answer": 4,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Hallux vagus",
+      "mekanisme": "Pengambilan darah kapiler (skin puncture) pada orang dewasa dilakukan pada permukaan palmar ujung jari tangan III (jari tengah) atau IV (jari manis) yang tidak dominan, atau pada lobulus auricularis (cuping telinga). Pada bayi (<1 tahun), lokasi yang dianjurkan adalah bagian lateral atau medial tumit (calcaneus). Hallux valgus (ibu jari kaki yang mengalami deviasi lateral) bukanlah lokasi pengambilan darah kapiler.",
+      "eliminasi": "• Lobulus auricularis (Salah — lokasi alternatif): Dapat digunakan pada kondisi tertentu bila jari tangan tidak memungkinkan (misalnya luka bakar).\n• Ujung jari tangan III (Salah — lokasi utama): Lokasi standar pengambilan darah kapiler pada dewasa dan anak >1 tahun.\n• Ujung jari tangan IV (Salah — lokasi utama): Lokasi standar bersama jari III karena tidak terhubung langsung dengan selubung tendon fleksor pergelangan tangan.\n• Calcaneus pada bayi (Salah — lokasi standar bayi): Bagian lateral/medial permukaan plantar tumit aman untuk bayi untuk menghindari cedera tulang kalkaneus.\n• Hallux vagus (Benar — tidak dianjurkan): Merupakan deformitas ibu jari kaki; jari kaki tidak dianjurkan untuk pungsi kapiler rutin karena aliran darah lebih lambat dan risiko infeksi lebih tinggi.",
+      "rujukan": "CLSI GP42-A6 (Procedures and Devices for the Collection of Diagnostic Capillary Blood Specimens); Keohane, E. M. et al. (2020). Rodak's Hematology (6th ed.)."
+    }
+  },
+  {
+    "id": "PK550",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 1 #3",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 1 — Flebotomi, Hemoglobin (Hb), dan Hitung Leukosit",
+    "subtopic": null,
+    "question": "Pada pemeriksaan hitung leukosit, digunakan reagen larutan turk yang bertujuan untuk :",
+    "options": [
+      "A. Melisiskan leukosit dan Trombosit",
+      "B. Larutan isotonis",
+      "C. Larutan hipertonis",
+      "D. Melisiskan eritrosit",
+      "E. Bersifat basa kuat"
+    ],
+    "answer": 3,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Melisiskan eritrosit",
+      "mekanisme": "Larutan Turk terdiri atas asam asetat glasial 2% (atau 1–3%) dan gentian violet 1% dalam akuades. Asam asetat glasial berfungsi melisiskan eritrosit (sel darah merah yang jumlahnya ribuan kali lebih banyak daripada leukosit) sehingga tidak mengganggu pengamatan, sedangkan gentian violet mewarnai inti leukosit menjadi ungu agar mudah dihitung di kamar hitung Improved Neubauer.",
+      "eliminasi": "• Melisiskan leukosit dan Trombosit (Salah): Leukosit justru dipertahankan dan diwarnai intinya agar dapat dihitung.\n• Larutan isotonis (Salah): Larutan Turk bersifat hipotonis/asam lemah agar eritrosit mengalami hemolisis.\n• Larutan hipertonis (Salah): Larutan hipertonis menyebabkan krenasi eritrosit, bukan lisis.\n• Melisiskan eritrosit (Benar): Asam asetat dalam larutan Turk melisiskan membran eritrosit sehingga hanya sel berinti (leukosit) yang tersisa.\n• Bersifat basa kuat (Salah): Komponen utamanya adalah asam asetat glasial (asam lemah).",
+      "rujukan": "Bain, B. J. et al. (2017). Dacie and Lewis Practical Haematology (12th ed.); Buku Pedoman Praktikum Patologi Klinik FK UNAIR."
+    }
+  },
+  {
+    "id": "PK551",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 1 #4",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 1 — Flebotomi, Hemoglobin (Hb), dan Hitung Leukosit",
+    "subtopic": null,
+    "question": "Pemeriksaan dibawah ini yang dapat menggunakan sampel darah kapiler adalah :",
+    "options": [
+      "A. LED metode Westergren",
+      "B. LED metode Wintrobe",
+      "C. Hb Sahli",
+      "D. Hematokrit metode Wintrobe",
+      "E. Clotting time"
+    ],
+    "answer": 2,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Hb Sahli",
+      "mekanisme": "Pemeriksaan Hb Sahli hanya membutuhkan volume darah sangat kecil (20 mikroliter / 0,02 mL) sehingga dapat menggunakan sampel darah kapiler langsung dari ujung jari maupun darah vena EDTA. Pemeriksaan makro seperti LED Westergren, LED/Hematokrit Wintrobe, dan Clotting time (metode Lee-White) membutuhkan volume darah vena dalam jumlah lebih besar (1–5 mL).",
+      "eliminasi": "• LED metode Westergren (Salah): Membutuhkan darah vena dengan antikoagulan Na sitrat 3,8% (4:1) dalam tabung sepanjang 300 mm.\n• LED metode Wintrobe (Salah): Membutuhkan sekitar 1 mL darah vena EDTA untuk mengisi tabung Wintrobe 100 mm.\n• Hb Sahli (Benar): Hanya memerlukan 20 µL darah yang dapat diambil dari pungsi kapiler.\n• Hematokrit metode Wintrobe (Salah): Menggunakan tabung makro Wintrobe yang memerlukan darah vena (~1 mL), berbeda dengan mikrohematokrit yang dapat memakai darah kapiler.\n• Clotting time (Salah): Metode Lee-White memerlukan 3–4 mL darah vena tanpa antikoagulan.",
+      "rujukan": "Gandasoebrata, R. (2013). Penuntun Laboratorium Klinik. Dian Rakyat; Buku Pedoman Praktikum Patologi Klinik FK UNAIR."
+    }
+  },
+  {
+    "id": "PK552",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 1 #5",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 1 — Flebotomi, Hemoglobin (Hb), dan Hitung Leukosit",
+    "subtopic": null,
+    "question": "Pada keadaan berikut, tidak dianjurkan pengambilan darah vena pada lengan kiri, KECUALI :",
+    "options": [
+      "A. Hemiplegi sinistra",
+      "B. Radikal mastektomi sinistra",
+      "C. Phlebitis vena brachialis sinistra",
+      "D. Infus pada vena cephalica sinistra",
+      "E. Pasien Kidal"
+    ],
+    "answer": 4,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Pasien Kidal",
+      "mekanisme": "Flebotomi vena dikontraindikasikan pada sisi lengan yang mengalami gangguan aliran limfe (pasca-mastektomi radikal), parestesia/hemiplegia (risiko stasis dan cedera), infeksi/inflamasi lokal (flebitis), atau sedang terpasang jalur infus intravena (risiko kontaminasi dan pengenceran spesimen). Sebaliknya, preferensi tangan dominan (pasien kidal) bukan merupakan kontraindikasi medis pengambilan darah vena.",
+      "eliminasi": "• Hemiplegi sinistra (Salah — kontraindikasi): Sirkulasi dan tonus otot terganggu sehingga meningkatkan risiko hematoma dan komplikasi.\n• Radikal mastektomi sinistra (Salah — kontraindikasi): Risiko limfedema dan infeksi berat akibat pengangkatan kelenjar getah bening aksila.\n• Phlebitis vena brachialis sinistra (Salah — kontraindikasi): Vena yang meradang tidak boleh ditusuk karena nyeri dan risiko penyebaran infeksi/trombus.\n• Infus pada vena cephalica sinistra (Salah — kontraindikasi): Darah akan tercampur cairan infus sehingga hasil laboratorium tidak valid.\n• Pasien Kidal (Benar — BUKAN kontraindikasi): Tidak memengaruhi integritas vena maupun keakuratan hasil laboratorium.",
+      "rujukan": "CLSI GP41 (Collection of Diagnostic Venous Blood Specimens, 7th ed.); McPherson, R. A. & Pincus, M. R. (2022). Henry's Clinical Diagnosis and Management by Laboratory Methods."
+    }
+  },
+  {
+    "id": "PK553",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 1 #6",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 1 — Flebotomi, Hemoglobin (Hb), dan Hitung Leukosit",
+    "subtopic": null,
+    "question": "Larutan Rees-Ecker dipakai untuk penghitungan jumlah :",
+    "options": [
+      "A. Eritrosit",
+      "B. Lekosit",
+      "C. Trombosit",
+      "D. Retikulosit",
+      "E. Normoblas"
+    ],
+    "answer": 2,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Trombosit",
+      "mekanisme": "Larutan Rees-Ecker mengandung natrium sitrat (mencegah agregasi trombosit), formaldehid 40% (mengawetkan/memfiksasi sel), dan Brilliant Cresyl Blue (BCB) dalam akuades. BCB mewarnai trombosit menjadi biru muda mengilap sehingga mudah dibedakan dari artefak pada kamar hitung.",
+      "eliminasi": "• Eritrosit (Salah): Menggunakan larutan pengencer Hayem atau Gower.\n• Lekosit (Salah): Menggunakan larutan Turk.\n• Trombosit (Benar): Rees-Ecker merupakan reagen klasik untuk hitung trombosit manual.\n• Retikulosit (Salah): Menggunakan pewarnaan supravital Brilliant Cresyl Blue (BCB) atau New Methylene Blue tanpa formaldehid.\n• Normoblas (Salah): Dinilai pada hapusan darah tepi (HDT) per 100 leukosit untuk mengoreksi hitung leukosit.",
+      "rujukan": "Gandasoebrata, R. (2013). Penuntun Laboratorium Klinik; Bain, B. J. et al. (2017). Dacie and Lewis Practical Haematology."
+    }
+  },
+  {
+    "id": "PK554",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 1 #7",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 1 — Flebotomi, Hemoglobin (Hb), dan Hitung Leukosit",
+    "subtopic": null,
+    "question": "Berikut yang termasuk metode kolorimetrik untuk penentuan hemoglobin :",
+    "options": [
+      "A. Metode hematin asam (Sahli)",
+      "B. Metode hematin-alkali",
+      "C. Metode oksihemoglobin",
+      "D. Metode sianmethemoglobin"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Semua opsi benar (Metode hematin asam (Sahli), Metode hematin-alkali, Metode oksihemoglobin, dan Metode sianmethemoglobin)",
+      "mekanisme": "Penentuan kadar hemoglobin secara kolorimetrik didasarkan pada pengukuran intensitas warna senyawa hemoglobin atau derivatnya (baik secara visual maupun spektrofotometri). Keempat metode di atas merupakan metode kolorimetrik: Sahli mengubah Hb menjadi hematin asam (cokelat), hematin-alkali menggunakan NaOH, metode oksihemoglobin menggunakan NH4OH/Na2CO3, dan metode sianmethemoglobin (metode rujukan ICSH) mengubah Hb menjadi HiCN menggunakan reagen Drabkin.",
+      "eliminasi": "• Metode hematin asam (Sahli) (Benar): Kolorimetri visual dengan HCl 0,1 N.\n• Metode hematin-alkali (Benar): Kolorimetri dengan mengubah Hb menjadi hematin alkali menggunakan NaOH.\n• Metode oksihemoglobin (Benar): Kolorimetri dengan mengukur oksihemoglobin pada panjang gelombang 540 nm.\n• Metode sianmethemoglobin (Benar): Kolorimetri spektrofotometrik rujukan (ICSH) yang mengukur hampir seluruh bentuk Hb (kecuali sulfhemoglobin).",
+      "rujukan": "ICSH / Bain, B. J. et al. (2017). Dacie and Lewis Practical Haematology (12th ed.); Buku Pedoman Praktikum Patologi Klinik FK UNAIR."
+    }
+  },
+  {
+    "id": "PK555",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 1 #8",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 1 — Flebotomi, Hemoglobin (Hb), dan Hitung Leukosit",
+    "subtopic": null,
+    "question": "Berikut yang TIDAK termasuk dalam faktor kesalahan alat pada pemeriksaan Hb Sahli :",
+    "options": [
+      "A. Volume pipet kurang tepat",
+      "B. Warna kaca standar yang berubah",
+      "C. Kadar larutan HCl kurang tepat",
+      "D. Pipet sahli tidak dikalibrasi",
+      "E. Subjektivitas dalam pengamatan hasil (interpretasi) terhadap warna kaca standar"
+    ],
+    "answer": 4,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Subjektivitas dalam pengamatan hasil (interpretasi) terhadap warna kaca standar",
+      "mekanisme": "Sumber kesalahan pemeriksaan Hb Sahli dikelompokkan menjadi kesalahan alat/reagen dan kesalahan pemeriksa (operator). Ketidaktepatan volume pipet, pipet tidak terkalibrasi, pemudaran warna kaca standar pembanding, serta konsentrasi HCl 0,1 N yang tidak sesuai termasuk faktor alat dan reagen. Sebaliknya, subjektivitas mata pemeriksa saat membandingkan warna merupakan kesalahan manusia/operator.",
+      "eliminasi": "• Volume pipet kurang tepat (Salah): Merupakan kesalahan alat (pipet Sahli).\n• Warna kaca standar yang berubah (Salah): Merupakan kesalahan alat (komparator warna memudar seiring usia).\n• Kadar larutan HCl kurang tepat (Salah): Merupakan kesalahan reagen/alat.\n• Pipet sahli tidak dikalibrasi (Salah): Merupakan kesalahan alat.\n• Subjektivitas dalam pengamatan hasil (Benar): Merupakan faktor pemeriksa (human error), bukan faktor kesalahan alat.",
+      "rujukan": "Gandasoebrata, R. (2013). Penuntun Laboratorium Klinik; Buku Pedoman Praktikum Patologi Klinik FK UNAIR."
+    }
+  },
+  {
+    "id": "PK556",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 1 #9",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 1 — Flebotomi, Hemoglobin (Hb), dan Hitung Leukosit",
+    "subtopic": null,
+    "question": "Berikut merupakan metode yang digunakan dalam penentuan kadar hemoglobin :",
+    "options": [
+      "A. Metode cupri-sulfat",
+      "B. Metode gasometrik",
+      "C. Metode kimia",
+      "D. Metose kolorimetri"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Semua opsi benar (Metode cupri-sulfat, Metode gasometrik, Metode kimia, dan Metode kolorimetri)",
+      "mekanisme": "Secara historis dan klinis, kadar hemoglobin dapat ditentukan melalui empat pendekatan utama: (1) Metode gravimetrik/berat jenis (cupri-sulfat untuk skrining donor darah), (2) Metode gasometrik (mengukur kapasitas pengikatan O2 atau CO oleh Hb, metode Van Slyke), (3) Metode kimia (menentukan kadar besi/Fe dalam Hb), dan (4) Metode kolorimetri (visual maupun fotometrik seperti sianmethemoglobin).",
+      "eliminasi": "• Metode cupri-sulfat (Benar): Mengukur berat jenis tetesan darah dalam larutan CuSO4 (sering untuk skrining donor darah).\n• Metode gasometrik (Benar): Mengukur volume oksigen yang diikat Hb (1 g Hb mengikat ~1,34 mL O2).\n• Metode kimia (Benar): Mengukur kadar besi (Fe) total; setiap 100 g Hb mengandung ~0,347 g Fe.\n• Metose kolorimetri (Benar): Mengukur intensitas warna derivat Hb (Sahli, oksihemoglobin, sianmethemoglobin).",
+      "rujukan": "Keohane, E. M. et al. (2020). Rodak's Hematology (6th ed.); Buku Pedoman Praktikum Patologi Klinik FK UNAIR."
+    }
+  },
+  {
+    "id": "PK557",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 1 #10",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 1 — Flebotomi, Hemoglobin (Hb), dan Hitung Leukosit",
+    "subtopic": null,
+    "question": "Yang termasuk dalam jenis spesimen darah dalam pemeriksaan hematologi adalah :",
+    "options": [
+      "A. Sampel whole blood",
+      "B. Darah kapiler",
+      "C. Hemolisat",
+      "D. Supernatan"
+    ],
+    "answer": 0,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Sampel whole blood",
+      "mekanisme": "Pemeriksaan hematologi rutin (darah lengkap, Hb, leukosit, trombosit, hematokrit, LED, dan HDT) pada prinsipnya menggunakan spesimen whole blood (darah lengkap dengan antikoagulan yang sesuai seperti EDTA). Darah kapiler merupakan jalur/cara pengambilan, sedangkan hemolisat dan supernatan adalah fraksi hasil lisis atau sentrifugasi.",
+      "eliminasi": "• Sampel whole blood (Benar): Spesimen utama pemeriksaan hematologi karena masih mengandung seluruh komponen seluler dan plasma.\n• Darah kapiler (Salah dalam konteks opsi tunggal): Merupakan sumber/lokasi pengambilan darah (pungsi kulit), sedangkan jenis spesimen utamanya tetap whole blood.\n• Hemolisat (Salah): Merupakan suspensi sel darah merah yang telah dilisiskan (misalnya untuk elektroforesis Hb).\n• Supernatan (Salah): Cairan bagian atas hasil sentrifugasi (plasma/serum) yang bebas sel.",
+      "rujukan": "CLSI H03-A6; Buku Pedoman Praktikum Patologi Klinik FK UNAIR."
+    }
+  },
+  {
+    "id": "PK558",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 2 #1",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 2 — Hitung Retikulosit, Pembuatan & Pewarnaan HDT, dan Hitung Trombosit",
+    "subtopic": null,
+    "question": "Antikoagulan yang digunakan pada praktikum pemeriksaan hitung retikulosit adalah :",
+    "options": [
+      "A. Heparin",
+      "B. Na Sitrat",
+      "C. NaF",
+      "D. K3 EDTA atau K2 EDTA"
+    ],
+    "answer": 3,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "K3 EDTA atau K2 EDTA",
+      "mekanisme": "Hitung retikulosit menggunakan pewarnaan supravital (Brilliant Cresyl Blue atau New Methylene Blue) terhadap sel darah merah yang masih hidup/segar. Antikoagulan K2 EDTA atau K3 EDTA digunakan karena tidak merusak ribosom/RNA sisa di dalam retikulosit yang akan terpresipitasi menjadi benang-benang retikulum biru.",
+      "eliminasi": "• Heparin (Salah): Dapat menyebabkan latar belakang kebiruan dan penggumpalan pada sediaan apus.\n• Na Sitrat (Salah): Mengencerkan spesimen (rasio 1:9 atau 1:4) dan dikhususkan untuk koagulasi/LED.\n• NaF (Salah): Khusus untuk pemeriksaan glukosa.\n• K3 EDTA atau K2 EDTA (Benar): Antikoagulan standar untuk hitung retikulosit dan pemeriksaan hematologi lainnya.",
+      "rujukan": "Bain, B. J. et al. (2017). Dacie and Lewis Practical Haematology (12th ed.); CLSI H44-A2."
+    }
+  },
+  {
+    "id": "PK559",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 2 #2",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 2 — Hitung Retikulosit, Pembuatan & Pewarnaan HDT, dan Hitung Trombosit",
+    "subtopic": null,
+    "question": "Pewarnaan yang digunakan dalam pembuatan HDT (Hapusan Darah Tepi) adalah",
+    "options": [
+      "A. Romanowsky (Giemsa)",
+      "B. Gram",
+      "C. Ziehl-Nielsen",
+      "D. Brilliant Cresyl Blue",
+      "E. Rees-Ecker"
+    ],
+    "answer": 0,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Romanowsky (Giemsa)",
+      "mekanisme": "Pembuatan Hapusan Darah Tepi (HDT) menggunakan kelompok pewarna Romanowsky (seperti Wright, Giemsa, Wright-Giemsa, atau May-Grünwald-Giemsa). Pewarna ini mengombinasikan zat warna basa (Azure B / methylene blue teroksidasi) dan zat warna asam (Eosin Y) untuk membedakan inti sel, sitoplasma, dan granula.",
+      "eliminasi": "• Romanowsky (Giemsa) (Benar): Pewarnaan standar untuk evaluasi morfologi sel darah pada HDT.\n• Gram (Salah): Pewarnaan mikrobiologi untuk membedakan bakteri Gram-positif dan Gram-negatif.\n• Ziehl-Nielsen (Salah): Pewarnaan bakteri tahan asam (BTA), seperti Mycobacterium tuberculosis.\n• Brilliant Cresyl Blue (Salah): Pewarnaan supravital khusus untuk hitung retikulosit (bukan HDT rutin).\n• Rees-Ecker (Salah): Reagen pengencer untuk hitung trombosit di kamar hitung.",
+      "rujukan": "Keohane, E. M. et al. (2020). Rodak's Hematology (6th ed.); Bain, B. J. (2015). Blood Cells: A Practical Guide."
+    }
+  },
+  {
+    "id": "PK560",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 2 #3",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 2 — Hitung Retikulosit, Pembuatan & Pewarnaan HDT, dan Hitung Trombosit",
+    "subtopic": null,
+    "question": "Prosedur pemeriksaan hitung retikulosit untuk sampel darah anemis adalah sbb :\n1. Perbandingan darah terhadap cat BCB adalah 1:1\n2. Sampel darah tidak perlu dimasukkan ke dalam tabung antikoagulan\n3. Retikulosit hanya diperiksa dengan sediaan basah saja\n4. Perbandingan darah terhadap cat BCB adalah 2:1",
+    "options": [
+      "A. 1",
+      "B. 2",
+      "C. 3",
+      "D. 4"
+    ],
+    "answer": 3,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "4 (Perbandingan darah terhadap cat BCB adalah 2:1)",
+      "mekanisme": "Pada kondisi normal, perbandingan darah terhadap cat Brilliant Cresyl Blue (BCB) adalah 1:1. Namun pada pasien anemia, jumlah eritrosit per mikroliter sangat berkurang (hematokrit rendah), sehingga bila tetap memakai rasio 1:1 lapang pandang akan terlalu jarang dan memakan waktu lama. Oleh karena itu, volume darah ditingkatkan menjadi 2:1 terhadap cat BCB (sebaliknya pada polisitemia digunakan rasio 1:2).",
+      "eliminasi": "• 1 (Salah): Rasio 1:1 digunakan untuk sampel darah dengan hematokrit normal.\n• 2 (Salah): Sampel darah vena tetap harus ditampung dalam tabung antikoagulan EDTA.\n• 3 (Salah): Retikulosit dapat diperiksa dengan sediaan basah maupun sediaan kering (hapusan tipis setelah inkubasi).\n• 4 (Benar): Pada sampel anemis, proporsi darah diperbanyak (2 bagian darah : 1 bagian cat BCB) agar kepadatan sel memadai saat pembacaan.",
+      "rujukan": "Buku Pedoman Praktikum Patologi Klinik FK UNAIR; Bain, B. J. et al. (2017). Dacie and Lewis Practical Haematology."
+    }
+  },
+  {
+    "id": "PK561",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 2 #4",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 2 — Hitung Retikulosit, Pembuatan & Pewarnaan HDT, dan Hitung Trombosit",
+    "subtopic": null,
+    "question": "Pada kondisi anemia, didapatkan bias dalam penghitungan retikulosit sehingga perlu dilakukan koreksi retikulosit.\nSEBAB\nJumlah eritrosit relatif rendah sehingga jumlah retikulosit yang terhitung relatif tinggi.",
+    "options": [
+      "A. Pernyataan benar, alasan benar, berhubungan",
+      "B. Pernyataan benar, alasan benar, tidak berhubungan",
+      "C. Pernyataan salah, alasan benar, berhubungan",
+      "D. Pernyataan salah, alasan benar, tidak berhubungan"
+    ],
+    "answer": 0,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Pernyataan benar, alasan benar, berhubungan",
+      "mekanisme": "Hitung retikulosit dinyatakan dalam persen (%) terhadap total 1.000 eritrosit. Pada anemia, jumlah eritrosit matur di sirkulasi menurun, sehingga proporsi retikulosit tampak lebih tinggi secara relatif (pseudoretikulositosis) meskipun produksi absolut sumsum tulang belum tentu meningkat. Oleh sebab itu diperlukan koreksi retikulosit: Retikulosit Terkoreksi (%) = Retikulosit (%) x (Hematokrit Pasien / Hematokrit Normal).",
+      "eliminasi": "• Pernyataan benar, alasan benar, berhubungan (Benar): Alasan secara langsung menjelaskan mekanisme terjadinya bias persentase retikulosit pada anemia.\n• Opsi lainnya (Salah): Pernyataan dan alasan sama-sama benar serta memiliki hubungan sebab-akibat langsung.",
+      "rujukan": "Keohane, E. M. et al. (2020). Rodak's Hematology (6th ed.); CLSI H44-A2."
+    }
+  },
+  {
+    "id": "PK562",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 2 #5",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 2 — Hitung Retikulosit, Pembuatan & Pewarnaan HDT, dan Hitung Trombosit",
+    "subtopic": null,
+    "question": "Berikut adalah sampel darah yang dapat digunakan untuk pembuatan HDT (hapusan darah tepi) :\n1. Whole blood dengan antikoagulan EDTA\n2. Hemolisat\n3. Kapiler\n4. Plasma sitrat",
+    "options": [
+      "A. 1 dan 4",
+      "B. 1 dan 3",
+      "C. 2 dan 3",
+      "D. 2 dan 4"
+    ],
+    "answer": 1,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "1 dan 3",
+      "mekanisme": "Hapusan darah tepi (HDT) memerlukan sel-sel darah utuh (eritrosit, leukosit, dan trombosit). Spesimen yang ideal adalah darah kapiler segar tanpa antikoagulan atau whole blood dengan antikoagulan EDTA (sebaiknya dibuat hapusan dalam waktu <2 jam setelah pengambilan).",
+      "eliminasi": "• 1 dan 3 (Benar): Whole blood EDTA dan darah kapiler segar mengandung seluruh sel darah dengan morfologi terjaga.\n• Hemolisat (Salah): Sel darah sudah mengalami lisis/pecah sehingga morfologi tidak dapat dinilai.\n• Plasma sitrat (Salah): Hanya berisi cairan plasma tanpa sel darah.",
+      "rujukan": "CLSI H20-A2 (Reference Leukocyte (WBC) Differential Count); Bain, B. J. (2015). Blood Cells: A Practical Guide."
+    }
+  },
+  {
+    "id": "PK563",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 2 #6",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 2 — Hitung Retikulosit, Pembuatan & Pewarnaan HDT, dan Hitung Trombosit",
+    "subtopic": null,
+    "question": "Syarat pembuatan hapusan darah tepi yang benar adalah sebagai berikut, KECUALI :",
+    "options": [
+      "A. Sampel darah yang telah didapatkan, segera diperiksa dalam waktu 2 jam.",
+      "B. Pengeringan hapusan dapat dilakukan dengan ditiup.",
+      "C. Cat Romanowsky digunakan dalam mewarnai HDT.",
+      "D. Hapusan darah dipastikan kering sebelum difiksasi dengan metanol.",
+      "E. Tebal dan tipisnya hapusan tergantung sudut kaca penggesek (spreader)."
+    ],
+    "answer": 1,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Pengeringan hapusan dapat dilakukan dengan ditiup.",
+      "mekanisme": "Hapusan darah tepi harus dikeringkan secara alami di udara (air-dried) pada suhu ruang atau dibantu kipas angin lembut tanpa panas. Meniup hapusan dengan mulut sangat dilarang karena uap air dan embusan napas menyebabkan artefak krenasi eritrosit, hemolisis parsial, atau kontaminasi.",
+      "eliminasi": "• Sampel segera diperiksa dalam 2 jam (Salah — syarat benar): Penundaan >2 jam menyebabkan perubahan morfologi sel (vakuolisasi neutrofil, krenasi).\n• Pengeringan dapat dilakukan dengan ditiup (Benar — KECUALI): Meniup dengan mulut menimbulkan kelembapan/artefak air pada eritrosit.\n• Cat Romanowsky digunakan (Salah — syarat benar): Merupakan pewarna standar HDT.\n• Kering sebelum fiksasi metanol (Salah — syarat benar): Jika masih basah, air akan mencemari metanol dan melisiskan eritrosit.\n• Sudut spreader memengaruhi ketebalan (Salah — syarat benar): Sudut standar 30°–45°; sudut lebih besar membuat hapusan lebih tebal.",
+      "rujukan": "CLSI H20-A2; Buku Pedoman Praktikum Patologi Klinik FK UNAIR."
+    }
+  },
+  {
+    "id": "PK564",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 2 #7",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 2 — Hitung Retikulosit, Pembuatan & Pewarnaan HDT, dan Hitung Trombosit",
+    "subtopic": null,
+    "question": "Berikut merupakan pernyataan yang BENAR mengenai sifat pengikatan cat Romanowsky pada sediaan HDT :",
+    "options": [
+      "A. Azure B berikatan dengan molekul anionik (grup fosfat DNA).",
+      "B. Eosin Y berikatan dengan sisi kation protein.",
+      "C. Asam nukleat mengikat cat-basa Azure B.",
+      "D. Molekul hemoglobin pada eritrosit mengikat cat-asam Eosin Y."
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Semua opsi benar (keempat pernyataan dipilih)",
+      "mekanisme": "Prinsip efek Romanowsky-Giemsa didasarkan pada interaksi elektrostatik antara dua komponen pewarna utama: (1) Azure B (kationik/basa) berikatan dengan komponen sel yang bermuatan negatif/asam (anionik) seperti gugus fosfat DNA/RNA pada inti leukosit dan granula azurofilik; (2) Eosin Y (anionik/asam) berikatan dengan komponen bermuatan positif/basa (kationik) seperti hemoglobin di eritrosit dan protein dasar pada granula eosinofil.",
+      "eliminasi": "• Azure B berikatan dengan molekul anionik (Benar): Gugus fosfat DNA bermuatan negatif sehingga menarik Azure B yang bermuatan positif.\n• Eosin Y berikatan dengan sisi kation protein (Benar): Eosin Y bermuatan negatif (asam) sehingga berikatan dengan gugus amino protein yang bermuatan positif.\n• Asam nukleat mengikat cat-basa Azure B (Benar): Menghasilkan warna biru-ungu pada inti sel.\n• Molekul hemoglobin mengikat cat-asam Eosin Y (Benar): Menghasilkan warna salmon-pink pada eritrosit.",
+      "rujukan": "Bain, B. J. et al. (2017). Dacie and Lewis Practical Haematology (12th ed.); Wittekind, D. (Romanowsky staining mechanism)."
+    }
+  },
+  {
+    "id": "PK565",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 2 #8",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 2 — Hitung Retikulosit, Pembuatan & Pewarnaan HDT, dan Hitung Trombosit",
+    "subtopic": null,
+    "question": "Kriteria pewarnaan yang baik pada slide HDT adalah :",
+    "options": [
+      "A. Eritrosit berwarna salmon-pink",
+      "B. Inti leukosit berwarna biru-ungu",
+      "C. Granula eosinofil berwarna oranye",
+      "D. Sitoplasma trombosit berwarna purple-blue"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Semua opsi benar (keempat pernyataan dipilih) [Koreksi: pada lembar asli hanya 3 opsi pertama yang dicentang sehingga mendapat 0/1]",
+      "mekanisme": "Pewarnaan Romanowsky dengan pH dapar yang tepat (pH 6,8) menghasilkan kontras warna optimal pada seluruh elemen darah: eritrosit tampak merah muda-jingga (salmon-pink), inti leukosit biru-ungu, granula eosinofil oranye kemerahan terang, serta trombosit tampak dengan sitoplasma biru pucat hingga biru keunguan (purple-blue) berisi granula azurofilik halus. Jika pH terlalu asam, eritrosit tampak terlalu merah dan inti pucat; jika terlalu basa, eritrosit tampak kebiruan.",
+      "eliminasi": "• Eritrosit berwarna salmon-pink (Benar): Menunjukkan keseimbangan pH pewarnaan yang ideal.\n• Inti leukosit berwarna biru-ungu (Benar): Menunjukkan pengikatan Azure B pada kromatin inti berjalan baik.\n• Granula eosinofil berwarna oranye (Benar): Menunjukkan afinitas Eosin Y terhadap protein kationik granula eosinofil.\n• Sitoplasma trombosit berwarna purple-blue (Benar — terlewat pada pengisian asli): Kriteria baku mutu pewarnaan Romanowsky pada trombosit adalah warna biru-keunguan (purple-blue) dengan granula ungu.",
+      "rujukan": "Keohane, E. M. et al. (2020). Rodak's Hematology (6th ed.); Buku Pedoman Praktikum Patologi Klinik FK UNAIR."
+    }
+  },
+  {
+    "id": "PK566",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 2 #9",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 2 — Hitung Retikulosit, Pembuatan & Pewarnaan HDT, dan Hitung Trombosit",
+    "subtopic": null,
+    "question": "Hitung jumlah trombosit dalam kotak penghitungan adalah 4 kotak W.\nSEBAB\nReagen yang digunakan dalam pemeriksaan hitung trombosit adalah larutan Hayem.",
+    "options": [
+      "A. Pernyataan salah, alasan salah",
+      "B. Pernyataan benar, alasan benar",
+      "C. Pernyataan benar, alasan salah",
+      "D. Pernyataan salah, alasan benar"
+    ],
+    "answer": 2,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Pernyataan benar, alasan salah",
+      "mekanisme": "Dalam protokol praktikum hitung trombosit manual menggunakan kamar hitung Improved Neubauer, trombosit dihitung pada 4 kotak besar sudut (4 kotak W / kotak leukosit) yang masing-masing berukuran 1 mm x 1 mm dengan tinggi 0,1 mm (total volume = 0,4 mm3 = 0,4 µL). Namun alasan pada soal salah karena reagen untuk hitung trombosit adalah larutan Rees-Ecker atau amonium oksalat 1%, sedangkan larutan Hayem adalah reagen untuk hitung eritrosit.",
+      "eliminasi": "• Pernyataan benar, alasan salah (Benar): Penghitungan dilakukan di 4 kotak W (pernyataan benar), tetapi reagennya adalah Rees-Ecker, bukan Hayem (alasan salah).\n• Opsi lainnya (Salah): Tidak sesuai dengan status kebenaran pernyataan dan alasan.",
+      "rujukan": "Buku Pedoman Praktikum Patologi Klinik FK UNAIR; Gandasoebrata, R. (2013). Penuntun Laboratorium Klinik."
+    }
+  },
+  {
+    "id": "PK567",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 2 #10",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 2 — Hitung Retikulosit, Pembuatan & Pewarnaan HDT, dan Hitung Trombosit",
+    "subtopic": null,
+    "question": "Berikut pernyataan yang TIDAK BENAR tentang pemeriksaan hitung trombosit :",
+    "options": [
+      "A. Menggunakan reagen Rees-Ecker",
+      "B. Pengenceran pada pemeriksaan hitung trombosit adalah 200x",
+      "C. Penghitungan trombosit dilakukan pada kotak R (kotak sedang di tengah)",
+      "D. Menggunakan pipet thoma eritrosit",
+      "E. Jumlah trombosit yang ditemukan di kamar hitung Improved neubauer dikalikan 500"
+    ],
+    "answer": 2,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Penghitungan trombosit dilakukan pada kotak R (kotak sedang di tengah) [Koreksi: pada lembar asli dipilih 'dikalikan 500' sehingga mendapat 0/1]",
+      "mekanisme": "Pada metode praktikum hitung trombosit dengan pipet Thoma eritrosit (darah sampai tanda 0,5 dan reagen Rees-Ecker sampai tanda 101), faktor pengenceran adalah 100 / 0,5 = 200x. Sesuai Soal No. 9, pembacaan dilakukan pada 4 kotak W (luas 4 mm2, tinggi 0,1 mm, volume = 0,4 µL). Dengan demikian faktor pengali = Pengenceran / Volume = 200 / 0,4 = 500. Oleh karena itu, pernyataan yang TIDAK BENAR adalah bahwa penghitungan dilakukan pada kotak R (kotak R adalah kotak eritrosit).",
+      "eliminasi": "• Menggunakan reagen Rees-Ecker (Salah — pernyataan benar): Memang menggunakan reagen Rees-Ecker.\n• Pengenceran 200x (Salah — pernyataan benar): Pengisapan darah 0,5 hingga 101 menghasilkan pengenceran 200x.\n• Penghitungan dilakukan pada kotak R (Benar — pernyataan TIDAK BENAR): Sesuai protokol praktikum, trombosit dihitung pada 4 kotak W (bukan kotak R).\n• Menggunakan pipet thoma eritrosit (Salah — pernyataan benar): Pipet Thoma eritrosit (berbatu merah, skala 0,5–1–101) digunakan untuk pengenceran 200x.\n• Jumlah trombosit dikalikan 500 (Salah — pernyataan benar): Perhitungan 200 / (4 x 1 x 1 x 0,1) = 500 memang tepat untuk pembacaan 4 kotak W.",
+      "rujukan": "Buku Pedoman Praktikum Patologi Klinik FK UNAIR; Gandasoebrata, R. (2013). Penuntun Laboratorium Klinik."
+    }
+  },
+  {
+    "id": "PK568",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 3 #1",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 3 — Penilaian Mutu dan Interpretasi Morfologi Hapusan Darah Tepi (HDT)",
+    "subtopic": null,
+    "question": "Sebutkan 5 aspek penilaian mutu hapusan darah tepi yang baik !",
+    "options": [],
+    "answer": null,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "1. Lapisan darah cukup tipis (memiliki zona pembacaan/feathered edge yang baik)\n2. Eritrosit dan leukosit saling terpisah (tidak menumpuk/overlapping di zona baca)\n3. Tidak ada endapan cat\n4. Sel tercat dengan baik (kontras warna inti, sitoplasma, dan granula jelas)\n5. Leukosit tidak bergerombol di bagian ekor",
+      "mekanisme": "Mutu sediaan hapusan darah tepi (HDT) yang baik merupakan syarat mutlak sebelum melakukan interpretasi morfologi sel. Secara makroskopis, hapusan berbentuk lidah api dengan panjang 2/3–3/4 kaca objek, memiliki transisi ketebalan yang halus dari kepala (tebal) ke badan hingga ekor (tipis/feathered edge), serta rata tanpa garis melintang atau lubang lemak. Secara mikroskopis di zona baca (counting area), eritrosit tersebar merata satu lapis tanpa tumpang tindih, bebas dari presipitat cat, leukosit terdistribusi merata (tidak menumpuk di tepi/ekor), dan pewarnaan Romanowsky menunjukkan warna khas.",
+      "eliminasi": "• Aspek 1 (Ketebalan/Lapisan darah cukup tipis): Memungkinkan cahaya mikroskop menembus sel tunggal secara optimal di zona baca.\n• Aspek 2 (Eritrosit dan leukosit saling terpisah): Mencegah kesalahan penilaian ukuran, central pallor, dan bentuk sel akibat tumpang tindih.\n• Aspek 3 (Tidak ada endapan cat): Presipitat cat dapat menyerupai benda inklusi eritrosit atau trombosit sehingga memicu false positive.\n• Aspek 4 (Sel tercat dengan baik): Memastikan identifikasi jenis leukosit, granula, dan tingkat hemoglobinisasi eritrosit akurat.\n• Aspek 5 (Leukosit tidak bergerombol di bagian ekor): Mencegah bias hitung jenis leukosit (differential count).",
+      "rujukan": "CLSI H20-A2; Bain, B. J. (2015). Blood Cells: A Practical Guide (5th ed.); Buku Pedoman Praktikum Patologi Klinik FK UNAIR."
+    },
+    "type": "essay",
+    "rubric": {
+      "minMatch": 3,
+      "concepts": [
+        {
+          "label": "Lapisan cukup tipis / zona baca baik",
+          "patterns": [
+            "tipis",
+            "ketebalan",
+            "feathered",
+            "zona baca",
+            "lidah api",
+            "counting area"
+          ]
+        },
+        {
+          "label": "Eritrosit & leukosit terpisah (tidak menumpuk)",
+          "patterns": [
+            "terpisah",
+            "tidak menumpuk",
+            "tumpang tindih",
+            "overlapping",
+            "satu lapis",
+            "monolayer",
+            "tidak bertumpuk"
+          ]
+        },
+        {
+          "label": "Tidak ada endapan cat",
+          "patterns": [
+            "endapan",
+            "presipitat",
+            "kotoran cat",
+            "bebas cat",
+            "artefak cat"
+          ]
+        },
+        {
+          "label": "Sel tercat dengan baik",
+          "patterns": [
+            "tercat",
+            "pewarnaan",
+            "kontras",
+            "warna jelas",
+            "cat baik",
+            "terwarnai"
+          ]
+        },
+        {
+          "label": "Leukosit tidak bergerombol di ekor",
+          "patterns": [
+            "ekor",
+            "bergerombol",
+            "menumpuk di tepi",
+            "distribusi merata",
+            "tersebar merata"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "PK569",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 3 #2",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 3 — Penilaian Mutu dan Interpretasi Morfologi Hapusan Darah Tepi (HDT)",
+    "subtopic": null,
+    "question": "Perhatikan gambar berikut di bawah ini. Bagaimana cara penilaian central palor eritrosit?",
+    "options": [],
+    "answer": null,
+    "media": {
+      "type": "image",
+      "src": "assets/images/pk_prk3_soal_2.jpg",
+      "alt": "Gambar Asli Soal No. 2 (Post Test 3): Gambaran eritrosit untuk penilaian central pallor."
+    },
+    "discussion": {
+      "jawabanTepat": "Penilaiannya dilakukan dengan membandingkan diameter central pallor dengan diameter eritrosit. Jika <1/3 diameter eritrosit maka disebut normokromik, sedangkan jika >=2/3 (atau >1/3) diameter eritrosit maka disebut hipokromik.",
+      "mekanisme": "Eritrosit normal berbentuk cakram bikonkaf sehingga bagian tengahnya lebih tipis dan tampak lebih pucat di bawah mikroskop; area pucat ini disebut central pallor. Pada zona baca yang tepat, diameter central pallor normalnya kurang dari atau sekitar sepertiga (<1/3) diameter total eritrosit (normokromik), mencerminkan kadar hemoglobin intraseluler yang cukup. Bila central pallor melebar (>1/3 hingga >=2/3 diameter eritrosit), sel disebut hipokromik (khas pada anemia defisiensi besi atau talasemia). Pada gambar asli di atas, tampak sebagian besar eritrosit memiliki central pallor yang cukup lebar mendekati/melebihi sepertiga hingga setengah diameter sel.",
+      "eliminasi": "• Langkah 1 (Pilih zona baca yang tepat): Penilaian harus dilakukan di area eritrosit yang tersebar merata (tidak di area terlalu tebal atau terlalu tipis di ujung ekor yang membuat central pallor hilang).\n• Langkah 2 (Ukur rasio diameter): Bandingkan lebar zona pucat sentral terhadap diameter keseluruhan sel eritrosit.\n• Langkah 3 (Klasifikasi kromasia): <1/3 diameter = normokromik; >1/3 hingga >=2/3 diameter = hipokromik; hilangnya central pallor pada sferosit = tampak padat (sering disebut hiperkromik semu).",
+      "rujukan": "Keohane, E. M. et al. (2020). Rodak's Hematology (6th ed.); Bain, B. J. (2015). Blood Cells: A Practical Guide."
+    },
+    "type": "essay",
+    "rubric": {
+      "minMatch": 2,
+      "concepts": [
+        {
+          "label": "Bandingkan diameter central pallor vs eritrosit",
+          "patterns": [
+            "membandingkan",
+            "banding",
+            "diameter",
+            "rasio",
+            "ukuran",
+            "lebar",
+            "area pucat",
+            "zona pucat",
+            "central palor",
+            "central pallor"
+          ]
+        },
+        {
+          "label": "Normokromik (<1/3 diameter)",
+          "patterns": [
+            "normokromik",
+            "normokrom",
+            "<1/3",
+            "kurang dari 1/3",
+            "kurang dari sepertiga",
+            "1/3",
+            "sepertiga"
+          ]
+        },
+        {
+          "label": "Hipokromik (>1/3 atau >=2/3 diameter)",
+          "patterns": [
+            "hipokromik",
+            "hipokrom",
+            ">=2/3",
+            ">1/3",
+            "lebih dari 1/3",
+            "lebih dari sepertiga",
+            "2/3",
+            "dua pertiga",
+            "melebar"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "PK570",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 3 #3",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 3 — Penilaian Mutu dan Interpretasi Morfologi Hapusan Darah Tepi (HDT)",
+    "subtopic": null,
+    "question": "Bagaimana pelaporan hasil morfologi eritrosit pada gambar hapusan darah tepi berikut?",
+    "options": [],
+    "answer": null,
+    "media": {
+      "type": "image",
+      "src": "assets/images/pk_prk3_soal_3.jpg",
+      "alt": "Gambar Asli Soal No. 3 (Post Test 3): Gambaran hapusan darah tepi dengan satu limfosit di tengah dan eritrosit di sekitarnya."
+    },
+    "discussion": {
+      "jawabanTepat": "Eritrosit normokromik normositik",
+      "mekanisme": "Pada gambar terlihat satu leukosit (limfosit matur berukuran kecil dengan inti bulat padat dan sitoplasma tipis) di bagian tengah sebagai pembanding ukuran. Eritrosit di sekitarnya memiliki diameter yang seragam dan sebanding dengan ukuran inti limfosit kecil (~7–8 µm), yang menunjukkan ukuran normal (normositik). Selain itu, central pallor eritrosit tampak <1/3 diameter sel, menandakan kandungan hemoglobin yang normal (normokromik), serta bentuk sel bulat bikonkaf reguler.",
+      "eliminasi": "• Kromasia (Normokromik): Diameter central pallor <1/3 diameter eritrosit.\n• Ukuran (Normositik): Diameter eritrosit seragam dan setara dengan inti limfosit kecil matur.\n• Bentuk (Reguler): Tidak ditemukan kelainan bentuk (poikilositosis) yang bermakna.",
+      "rujukan": "Bain, B. J. et al. (2017). Dacie and Lewis Practical Haematology (12th ed.); ICSH Recommendations for the Standardization of Nomenclature and Grading of Peripheral Blood Cell Morphological Features (2015)."
+    },
+    "type": "essay",
+    "rubric": {
+      "minMatch": 2,
+      "concepts": [
+        {
+          "label": "Normokromik",
+          "patterns": [
+            "normokromik",
+            "normokrom",
+            "normochromic",
+            "normochrom",
+            "kromasia normal"
+          ]
+        },
+        {
+          "label": "Normositik",
+          "patterns": [
+            "normositik",
+            "normosit",
+            "normocytic",
+            "normocyt",
+            "normositer",
+            "ukuran normal"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "PK571",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 3 #4",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 3 — Penilaian Mutu dan Interpretasi Morfologi Hapusan Darah Tepi (HDT)",
+    "subtopic": null,
+    "question": "Jelaskan gambaran hapusan darah tepi di bawah ini, baik aspek eritroit, leukosit dan trombositnya ! Wanita, usia 35 tahun dengan keluhan anemia. Hasil darah lengkap :\n- Hb : 9,5 g/dl\n- WBC : 5500/microliter\n- Eritrosit : 3,8 juta/microliter\n- Trombosit : 300.000/microliter",
+    "options": [],
+    "answer": null,
+    "media": {
+      "type": "image",
+      "src": "assets/images/pk_prk3_soal_4.jpg",
+      "alt": "Gambar Asli Soal No. 4 (Post Test 3): Gambaran HDT pasien wanita 35 tahun dengan anemia."
+    },
+    "discussion": {
+      "jawabanTepat": "1. Leukosit: Kesan jumlah tidak bisa ditentukan karena kurangnya data (hanya 1 lapang pandang), tetapi jika dilihat dari hasil darah lengkap (5.500/µL) maka termasuk normal; dominasi sel Segmented-Neutrofil; sel muda (-).\n2. Eritrosit: Hipokromik, anisopoikilositosis; Tear drop cell (+); Basophilic stippling (+); Stomatosit (+); Ovalosit (+); Cell target (+).\n3. Trombosit: Kesan jumlah tidak bisa ditentukan karena kurangnya data (hanya 1 lapang pandang), tetapi dari hasil darah lengkap (300.000/µL) termasuk normal; morfologi normal; Giant Trombosit (-).",
+      "mekanisme": "Evaluasi HDT harus dilaporkan secara sistematis mencakup ketiga garis sel (eritrosit, leukosit, dan trombosit). Secara klinis dan laboratorium, pasien mengalami anemia (Hb 9,5 g/dL, eritrosit 3,8 juta/ µL) dengan jumlah leukosit (5.500/µL) dan trombosit (300.000/µL) dalam batas normal. Pada sediaan mikroskopis terlihat jelas eritrosit dengan central pallor melebar (hipokromik), variasi ukuran (anisositosis) dan variasi bentuk (poikilositosis) seperti sel target (codocyte), ovalosit, tear drop cell (dacrocyte), stomatosit, serta basophilic stippling. Tampak pula 2 neutrofil segmen dan 1 limfosit matur tanpa sel blas/muda, serta trombosit tersebar berukuran normal.",
+      "eliminasi": "• Aspek Eritrosit: Menilai ukuran (anisositosis/mikrositik), warna (hipokromik), bentuk (poikilositosis: target cell, ovalosit, tear drop, stomatosit), dan inklusi (basophilic stippling).\n• Aspek Leukosit: Kesan jumlah pada HDT memerlukan perhitungan rata-rata per 10 lapang pandang objektif 10x/40x; pada gambar tampak neutrofil segmen dominan dan tidak ada sel muda.\n• Aspek Trombosit: Kesan jumlah memerlukan 10 lapang pandang imersi 100x (1 trombosit/LPB ~ 15.000–20.000/µL); morfologi tampak normal tanpa giant platelet.",
+      "rujukan": "ICSH Guidelines (Palmer et al., 2015, Int J Lab Hematol); Keohane, E. M. et al. (2020). Rodak's Hematology."
+    },
+    "type": "essay",
+    "rubric": {
+      "minMatch": 3,
+      "concepts": [
+        {
+          "label": "Leukosit normal / neutrofil segmen dominan",
+          "patterns": [
+            "leukosit",
+            "wbc",
+            "5500",
+            "segmen",
+            "neutrofil",
+            "sel muda"
+          ]
+        },
+        {
+          "label": "Eritrosit hipokromik",
+          "patterns": [
+            "hipokromik",
+            "hipokrom",
+            "hypochromic",
+            "hypochrom"
+          ]
+        },
+        {
+          "label": "Anisopoikilositosis / anisositosis / poikilositosis",
+          "patterns": [
+            "anisopoikilositosis",
+            "anisositosis",
+            "poikilositosis",
+            "variasi ukuran",
+            "variasi bentuk"
+          ]
+        },
+        {
+          "label": "Morfologi/inklusi eritrosit (tear drop, target, ovalosit, stomatosit, stippling)",
+          "patterns": [
+            "tear drop",
+            "teardrop",
+            "dacrocyte",
+            "target",
+            "codocyte",
+            "ovalosit",
+            "eliptosit",
+            "stomatosit",
+            "basophilic",
+            "basofilik",
+            "stippling"
+          ]
+        },
+        {
+          "label": "Trombosit normal / giant trombosit (-)",
+          "patterns": [
+            "trombosit",
+            "platelet",
+            "300000",
+            "giant"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "PK572",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 3 #5",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 3 — Penilaian Mutu dan Interpretasi Morfologi Hapusan Darah Tepi (HDT)",
+    "subtopic": null,
+    "question": "Sebutkan 7 macam benda inklusi eritrosit !",
+    "options": [],
+    "answer": null,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "1. Normoblast (eritrosit berinti / NRBC)\n2. Howell-Jolly bodies\n3. Basophilic stippling\n4. Cabot rings\n5. Heinz bodies\n6. Pappenheimer bodies\n7. Parasit malaria",
+      "mekanisme": "Benda inklusi eritrosit adalah struktur abnormal yang ditemukan di dalam sitoplasma eritrosit akibat gangguan maturasi inti/sitoplasma, denaturasi hemoglobin, penimbunan besi, atau infeksi parasit intraseluler. Identifikasi benda inklusi pada HDT (serta pewarnaan khusus seperti Prussian blue untuk Pappenheimer atau supravital untuk Heinz bodies) membantu menegakkan diagnosis etiologi anemia dan kelainan limpa.",
+      "eliminasi": "• Normoblast: Eritrosit berinti (prekursor eritroid) yang keluar ke darah tepi pada stres eritropoiesis berat.\n• Howell-Jolly bodies: Sisa fragmen DNA inti bulat padat berwarna ungu tua, khas pada hiposplenisme/pasca-splenektomi.\n• Basophilic stippling: Granula RNA terpresipitasi berwarna biru halus/kasar, dijumpai pada keracunan timbal dan talasemia.\n• Cabot rings: Sisa benang spindel mitotik berbentuk cincin atau angka delapan, terlihat pada eritropoiesis megaloblastik/diseritropoiesis.\n• Heinz bodies: Presipitat hemoglobin terdenaturasi (terlihat dengan pewarnaan supravital), khas pada defisiensi G6PD.\n• Pappenheimer bodies: Granula besi (siderotik) dalam mitokondria, dijumpai pada anemia sideroblastik.\n• Parasit malaria: Trofozoit/skizon/gametosit Plasmodium spp. di dalam eritrosit.",
+      "rujukan": "Bain, B. J. (2015). Blood Cells: A Practical Guide (5th ed.); Keohane, E. M. et al. (2020). Rodak's Hematology."
+    },
+    "type": "essay",
+    "rubric": {
+      "minMatch": 5,
+      "concepts": [
+        {
+          "label": "Normoblast (NRBC)",
+          "patterns": [
+            "normoblast",
+            "normoblas",
+            "nrbc",
+            "eritrosit berinti"
+          ]
+        },
+        {
+          "label": "Howell-Jolly bodies",
+          "patterns": [
+            "howell",
+            "jolly",
+            "howell-jolly"
+          ]
+        },
+        {
+          "label": "Basophilic stippling",
+          "patterns": [
+            "basophilic",
+            "basofilik",
+            "stippling"
+          ]
+        },
+        {
+          "label": "Cabot rings",
+          "patterns": [
+            "cabot"
+          ]
+        },
+        {
+          "label": "Heinz bodies",
+          "patterns": [
+            "heinz",
+            "heins"
+          ]
+        },
+        {
+          "label": "Pappenheimer bodies",
+          "patterns": [
+            "pappenheimer",
+            "papenheimer",
+            "siderotik"
+          ]
+        },
+        {
+          "label": "Parasit malaria",
+          "patterns": [
+            "malaria",
+            "plasmodium",
+            "trofozoit"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "PK573",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 4 #1",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 4 — Laju Endap Darah (LED), Hematokrit, dan Hemostasis Dasar",
+    "subtopic": null,
+    "question": "Metode rujukan dalam pemeriksaan Laju Endap Darah (LED) adalah :",
+    "options": [
+      "A. Westergren",
+      "B. Wintrobe",
+      "C. Hb Sahli",
+      "D. Mikrohematokrit"
+    ],
+    "answer": 0,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Westergren",
+      "mekanisme": "International Council for Standardization in Haematology (ICSH) menetapkan metode Westergren sebagai metode rujukan baku untuk pemeriksaan Laju Endap Darah (LED / ESR). Tabung Westergren memiliki panjang 300 mm dengan skala 0–200 mm, menggunakan darah yang diencerkan dengan Na sitrat 3,8% (rasio 4:1) sehingga rentang pembacaan lebih luas dan sensitif.",
+      "eliminasi": "• Westergren (Benar): Metode standar rujukan ICSH dengan tinggi kolom 200 mm.\n• Wintrobe (Salah): Metode alternatif dengan tabung 100 mm tanpa pengenceran, kurang sensitif pada LED yang sangat tinggi.\n• Hb Sahli (Salah): Metode penentuan kadar hemoglobin.\n• Mikrohematokrit (Salah): Metode penentuan nilai hematokrit menggunakan pipa kapiler.",
+      "rujukan": "ICSH (2011) Review of the measurement of the erythrocyte sedimentation rate (Int J Lab Hematol); Bain, B. J. et al. (2017)."
+    }
+  },
+  {
+    "id": "PK574",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 4 #2",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 4 — Laju Endap Darah (LED), Hematokrit, dan Hemostasis Dasar",
+    "subtopic": null,
+    "question": "Pengenceran darah EDTA dengan NaCl 0,9% yang digunakan dalam pemeriksaan LED metode Wintrobe yaitu",
+    "options": [
+      "A. 4:1",
+      "B. 5:1",
+      "C. 1:9",
+      "D. Tanpa pengenceran",
+      "E. 2:1"
+    ],
+    "answer": 3,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Tanpa pengenceran",
+      "mekanisme": "Berbeda dengan metode Westergren yang mengencerkan darah dengan natrium sitrat (atau darah EDTA yang diencerkan NaCl 0,9% dengan rasio 4:1), pemeriksaan LED metode Wintrobe menggunakan darah EDTA langsung ke dalam tabung Wintrobe tanpa pengenceran.",
+      "eliminasi": "• 4:1 (Salah): Merupakan rasio pengenceran darah terhadap antikoagulan/NaCl pada metode Westergren.\n• 5:1 (Salah): Tidak digunakan pada metode LED standar.\n• 1:9 (Salah): Merupakan rasio antikoagulan Na sitrat terhadap darah (1 bagian sitrat : 9 bagian darah) untuk pemeriksaan koagulasi (PT/aPTT).\n• Tanpa pengenceran (Benar): Metode Wintrobe langsung memasukkan darah EDTA murni ke tabung Wintrobe.\n• 2:1 (Salah): Merupakan rasio darah terhadap cat BCB pada hitung retikulosit sampel anemis.",
+      "rujukan": "Gandasoebrata, R. (2013). Penuntun Laboratorium Klinik; Buku Pedoman Praktikum Patologi Klinik FK UNAIR."
+    }
+  },
+  {
+    "id": "PK575",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 4 #3",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 4 — Laju Endap Darah (LED), Hematokrit, dan Hemostasis Dasar",
+    "subtopic": null,
+    "question": "Kecepatangan sentrifugasi (pemusingan) yang digunakan ada pemeriksaan hematokrit metode mikro adalah :",
+    "options": [
+      "A. 3000 rpm selama 5 menit",
+      "B. 10.000-15.000 rpm selama 3-5 menit",
+      "C. 1500 rpm selama 15 menit",
+      "D. 5000 rpm selama 30 menit",
+      "E. Tidak ada jawaban yang benar"
+    ],
+    "answer": 1,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "10.000-15.000 rpm selama 3-5 menit",
+      "mekanisme": "Pemeriksaan mikrohematokrit menggunakan pipa kapiler yang diputar pada sentrifus mikrohematokrit berkecepatan tinggi (10.000–15.000 rpm, setara RCF ~10.000–12.000 g) selama 3–5 menit untuk memadatkan eritrosit secara maksimal dan meminimalkan plasma terperangkap (trapped plasma).",
+      "eliminasi": "• 3000 rpm selama 5 menit (Salah): Kecepatan terlalu rendah; setara pemisahan sedimen urine atau serum, bukan pemadatan eritrosit.\n• 10.000-15.000 rpm selama 3-5 menit (Benar): Kecepatan dan durasi standar CLSI H07-A3 untuk mikrohematokrit.\n• 1500 rpm selama 15 menit (Salah): Terlalu lambat untuk memadatkan eritrosit.\n• 5000 rpm selama 30 menit (Salah): Kecepatan rendah dan waktu lama lebih mendekati protokol makrohematokrit Wintrobe (3.000 rpm/2.000–2.300 g selama 30 menit).\n• Tidak ada jawaban yang benar (Salah): Opsi kedua tepat.",
+      "rujukan": "CLSI H07-A3 (Procedure for Determining Packed Cell Volume by the Microhematocrit Method); Bain, B. J. et al. (2017)."
+    }
+  },
+  {
+    "id": "PK576",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 4 #4",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 4 — Laju Endap Darah (LED), Hematokrit, dan Hemostasis Dasar",
+    "subtopic": null,
+    "question": "Indikasi pemeriksaan tes Rumpel-Leede (tes tourniquet) adalah :",
+    "options": [
+      "A. Menilai fungsi jalur ekstrinsik",
+      "B. Hanya mengetahui fungsi vaskuler saja",
+      "C. Menilai fungsi common pathway",
+      "D. Mengetahui resistensi kapiler dan kelainan trombosit",
+      "E. Menilai fungsi jalur intrinsik"
+    ],
+    "answer": 3,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Mengetahui resistensi kapiler dan kelainan trombosit",
+      "mekanisme": "Tes Rumpel-Leede (tes bendung/tourniquet) adalah uji skrining hemostasis primer untuk menilai ketahanan (fragilitas/resistensi) dinding kapiler serta kecukupan jumlah dan fungsi trombosit dalam menyumbat kebocoran kapiler akibat peningkatan tekanan hidrostatik vena. Tes ini sering digunakan pada kecurigaan demam berdarah dengue (DBD) atau trombositopenia.",
+      "eliminasi": "• Menilai fungsi jalur ekstrinsik (Salah): Dinilai melalui Prothrombin Time (PT).\n• Hanya mengetahui fungsi vaskuler saja (Salah): Juga mencerminkan kelainan jumlah maupun fungsi trombosit.\n• Menilai fungsi common pathway (Salah): Dinilai melalui PT, aPTT, atau Thrombin Time.\n• Mengetahui resistensi kapiler dan kelainan trombosit (Benar): Kedua komponen utama hemostasis primer tersebut memengaruhi munculnya petekie.\n• Menilai fungsi jalur intrinsik (Salah): Dinilai melalui activated Partial Thromboplastin Time (aPTT) atau Clotting Time.",
+      "rujukan": "Gandasoebrata, R. (2013). Penuntun Laboratorium Klinik; WHO Dengue Guidelines."
+    }
+  },
+  {
+    "id": "PK577",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 4 #5",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 4 — Laju Endap Darah (LED), Hematokrit, dan Hemostasis Dasar",
+    "subtopic": null,
+    "question": "Pernyataan yang BENAR mengenai pemeriksaan Bleeding Time adalah sebagai berikut :",
+    "options": [
+      "A. Lokasi pemeriksaan metode Ivy pada volar lengan bawah",
+      "B. Lokasi pemeriksaan metode Duke pada cuping telinga",
+      "C. Waktu yang diukur adalah mulai timbul perdarahan hingga berhentinya perdarahan",
+      "D. Untuk menilai fungsi vaskuler, jumlah dan fungsi trombosit"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Semua opsi benar (keempat pernyataan dipilih)",
+      "mekanisme": "Pemeriksaan masa perdarahan (Bleeding Time) mengevaluasi hemostasis primer (vasokonstriksi pembuluh darah dan pembentukan sumbat trombosit). Metode Ivy dilakukan pada permukaan volar lengan bawah dengan manset tensimeter dipertahankan pada tekanan 40 mmHg, sedangkan metode Duke dilakukan pada cuping telinga (lobulus auricularis). Waktu dicatat sejak darah mulai keluar dari luka insisi standar hingga perdarahan berhenti total.",
+      "eliminasi": "• Metode Ivy pada volar lengan bawah (Benar): Area sekitar 3 jari di bawah lipat siku, bebas vena superfisial.\n• Metode Duke pada cuping telinga (Benar): Lokasi klasik metode Duke.\n• Waktu diukur mulai timbul hingga berhentinya perdarahan (Benar): Definisi operasional Bleeding Time.\n• Menilai fungsi vaskuler, jumlah dan fungsi trombosit (Benar): Ketiganya merupakan komponen hemostasis primer.",
+      "rujukan": "Keohane, E. M. et al. (2020). Rodak's Hematology (6th ed.); Gandasoebrata, R. (2013)."
+    }
+  },
+  {
+    "id": "PK578",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 4 #6",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 4 — Laju Endap Darah (LED), Hematokrit, dan Hemostasis Dasar",
+    "subtopic": null,
+    "question": "Salah satu faktor yang mempengaruhi hasil LED adalah fibrinogen.\nSEBAB\nPeningkatan fibrinogen pada kondisi inflamasi sebagai protein fase akut dapat menyebabkan peningkatan LED.",
+    "options": [
+      "A. pernyataan benar, alasan benar, berhubungan",
+      "B. pernyataan salah, alasan salah, berhubungan",
+      "C. pernyataan benar, alasan benar, tidak berhubungan",
+      "D. pernyataan salah, alasan salah, tidak berhubungan"
+    ],
+    "answer": 0,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "pernyataan benar, alasan benar, berhubungan",
+      "mekanisme": "Permukaan eritrosit bermuatan negatif (zeta potential) sehingga saling tolak-menolak. Pada proses inflamasi, hati memproduksi protein fase akut seperti fibrinogen dan imunoglobulin yang bermuatan positif/asimetris. Protein ini menetralkan muatan negatif eritrosit, mempermudah pembentukan tumpukan koin (rouleaux) yang lebih berat dan cepat mengendap, sehingga LED meningkat.",
+      "eliminasi": "• pernyataan benar, alasan benar, berhubungan (Benar): Fibrinogen memang faktor plasma utama penentu LED dan meningkatnya sebagai protein fase akut langsung meningkatkan LED.\n• Opsi lainnya (Salah): Kedua kalimat benar dan memiliki hubungan kausal langsung.",
+      "rujukan": "Bain, B. J. et al. (2017). Dacie and Lewis Practical Haematology (12th ed.)."
+    }
+  },
+  {
+    "id": "PK579",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 4 #7",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 4 — Laju Endap Darah (LED), Hematokrit, dan Hemostasis Dasar",
+    "subtopic": null,
+    "question": "Prinsip pemeriksaan hematokrit adalah penentuan proporsi packed red cells terhadap volume darah total setelah sentrifugasi.\nSEBAB\nTabung Wintrobe dapat digunakan untuk pemeriksaan LED dan hematocrit.",
+    "options": [
+      "A. pernyataan salah, alasan salah, tidak berhubungan",
+      "B. pernyataan benar, alasan benar, tidak berhubungan",
+      "C. pernyataan benar, alasan benar, berhubungan",
+      "D. pernyataan salah, alasan salah, berhubungan"
+    ],
+    "answer": 1,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "pernyataan benar, alasan benar, tidak berhubungan",
+      "mekanisme": "Pernyataan pertama tepat: hematokrit (PCV / packed cell volume) mengukur persentase volume eritrosit padat terhadap total volume darah setelah sentrifugasi. Pernyataan kedua juga tepat: tabung Wintrobe memiliki dua skala (0–100 mm dari atas untuk LED dan dari bawah untuk hematokrit) sehingga dapat dipakai untuk kedua pemeriksaan tersebut. Namun, kegunaan ganda tabung Wintrobe bukanlah sebab dari definisi prinsip hematokrit.",
+      "eliminasi": "• pernyataan benar, alasan benar, tidak berhubungan (Benar): Keduanya fakta yang benar, namun tidak memiliki hubungan sebab-akibat.\n• Opsi lainnya (Salah): Menolak salah satu fakta atau menganggapnya berhubungan kausal.",
+      "rujukan": "Gandasoebrata, R. (2013). Penuntun Laboratorium Klinik; CLSI H07-A3."
+    }
+  },
+  {
+    "id": "PK580",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 4 #8",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 4 — Laju Endap Darah (LED), Hematokrit, dan Hemostasis Dasar",
+    "subtopic": null,
+    "question": "Peningkatan LED tidak dijumpai pada keadaan berikut :\n1. Peradangan (inflamasi)\n2. Keganasan\n3. Infeksi bakteri, virus\n4. Polisitemia",
+    "options": [
+      "A. 1",
+      "B. 2",
+      "C. 3",
+      "D. 4"
+    ],
+    "answer": 3,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "4 (Polisitemia)",
+      "mekanisme": "LED meningkat pada keadaan peradangan, infeksi akut/kronis, kerusakan jaringan, keganasan, dan anemia (karena rasio plasma lebih tinggi). Sebaliknya, pada polisitemia (peningkatan massa eritrosit/hematokrit yang sangat tinggi), viskositas darah meningkat dan eritrosit saling berdesakan sehingga menghambat pengendapan dan menyebabkan nilai LED tetap rendah atau menurun.",
+      "eliminasi": "• 1. Peradangan (Salah): Meningkatkan protein fase akut (fibrinogen) sehingga LED meningkat.\n• 2. Keganasan (Salah): Sering disertai inflamasi kronis dan anemia sehingga LED meningkat.\n• 3. Infeksi bakteri, virus (Salah): Memicu respons fase akut yang menaikkan LED.\n• 4. Polisitemia (Benar): Peningkatan jumlah eritrosit menaikkan viskositas darah sehingga LED tidak meningkat (cenderung rendah/normal rendah).",
+      "rujukan": "McPherson, R. A. & Pincus, M. R. (2022). Henry's Clinical Diagnosis and Management by Laboratory Methods."
+    }
+  },
+  {
+    "id": "PK581",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 4 #9",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 4 — Laju Endap Darah (LED), Hematokrit, dan Hemostasis Dasar",
+    "subtopic": null,
+    "question": "Berikut yang termasuk dalam tahap sedimentasi darah :",
+    "options": [
+      "A. Tahap pembentukan rouleaux",
+      "B. Sedimentasi cepat",
+      "C. Sedimentasi lambat",
+      "D. Tahap pelisisan eritrosit"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Tahap pembentukan rouleaux, Sedimentasi cepat, dan Sedimentasi lambat",
+      "mekanisme": "Proses pengendapan eritrosit (sedimentasi) pada pemeriksaan LED selama 1 jam berlangsung dalam tiga fase berurutan: (1) Fase lag/pembentukan rouleaux (±10 menit pertama, eritrosit saling menumpuk seperti uang logam), (2) Fase sedimentasi cepat (±40 menit berikutnya, agregat rouleaux turun dengan kecepatan konstan), dan (3) Fase sedimentasi lambat/pemadatan (±10 menit terakhir, sel mengendap di dasar tabung). Tidak ada tahap pelisisan eritrosit.",
+      "eliminasi": "• Tahap pembentukan rouleaux (Benar): Fase I pengendapan (0–10 menit).\n• Sedimentasi cepat (Benar): Fase II pengendapan (10–50 menit).\n• Sedimentasi lambat (Benar): Fase III pengendapan/pemadatan (50–60 menit).\n• Tahap pelisisan eritrosit (Salah): Eritrosit tetap utuh; lisis justru merusak pemeriksaan LED.",
+      "rujukan": "Bain, B. J. et al. (2017). Dacie and Lewis Practical Haematology; Buku Pedoman Praktikum Patologi Klinik FK UNAIR."
+    }
+  },
+  {
+    "id": "PK582",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 4 #10",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 4 — Laju Endap Darah (LED), Hematokrit, dan Hemostasis Dasar",
+    "subtopic": null,
+    "question": "Clotting time dilakukan dengan menggunakan spesimen darah tanpa antikoagulan.\nSEBAB\nPemeriksaan Clotting time dilakukan untuk menilai fungsi koagulasi jalur intrinsik.",
+    "options": [
+      "A. pernyataan salah, alasan salah, tidak berhubungan",
+      "B. pernyataan benar, alasan benar, tidak berhubungan",
+      "C. pernyataan benar, alasan benar, berhubungan",
+      "D. pernyataan salah, alasan salah, berhubungan"
+    ],
+    "answer": 1,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "pernyataan benar, alasan benar, tidak berhubungan",
+      "mekanisme": "Pemeriksaan Clotting Time (metode Lee-White) memang menggunakan darah vena segar tanpa antikoagulan karena tujuannya mengamati waktu pembekuan alami darah di dalam tabung kaca (aktivasi kontak). Pemeriksaan ini juga memang menilai jalur intrinsik dan jalur bersama koagulasi. Namun, digunakannya darah tanpa antikoagulan berlaku untuk berbagai uji pembekuan darah secara umum, bukan secara spesifik hanya karena menilai jalur intrinsik.",
+      "eliminasi": "• pernyataan benar, alasan benar, tidak berhubungan (Benar): Sesuai kunci jawaban praktikum: kedua pernyataan benar secara faktual tanpa hubungan sebab-akibat langsung.\n• Opsi lainnya (Salah): Tidak sesuai dengan hubungan logis kedua kalimat.",
+      "rujukan": "Gandasoebrata, R. (2013). Penuntun Laboratorium Klinik; Buku Pedoman Praktikum Patologi Klinik FK UNAIR."
+    }
+  },
+  {
+    "id": "PK583",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 5 #1",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 5 — Imunohematologi: Golongan Darah, Crossmatch, dan Tes Antiglobulin",
+    "subtopic": null,
+    "question": "Prinsip utama dalam penentuan golongan darah adalah",
+    "options": [
+      "A. Antigen ditemukan di dalam serum, antibodi ditemukan di permukaan eritrosit",
+      "B. Antigen ditemukan di permukaan eritrosit, antibodi ditemukan di dalam serum",
+      "C. Reaksi presipitasi",
+      "D. Reaksi antigen dan antibodi tidak sejenis",
+      "E. Reaksi sensitisasi eritrosit dengan antibodi ireguler"
+    ],
+    "answer": 1,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Antigen ditemukan di permukaan eritrosit, antibodi ditemukan di dalam serum",
+      "mekanisme": "Penentuan golongan darah sistem ABO didasarkan pada reaksi hemaglutinasi antara antigen spesifik (A dan/atau B) yang melekat pada membran permukaan eritrosit dengan antibodi alami (isoaglutinin anti-A dan/atau anti-B) yang berada di dalam serum/plasma sesuai hukum Landsteiner.",
+      "eliminasi": "• Antigen di serum, antibodi di eritrosit (Salah): Terbalik; antigen berada di membran sel, antibodi di serum.\n• Antigen di permukaan eritrosit, antibodi di dalam serum (Benar): Dasar pemeriksaan cell grouping (forward) dan serum grouping (reverse).\n• Reaksi presipitasi (Salah): Golongan darah menggunakan reaksi aglutinasi (penggumpalan partikel sel), bukan presipitasi antigen terlarut.\n• Reaksi antigen dan antibodi tidak sejenis (Salah): Reaksi harus spesifik/homolog (misal antigen A + anti-A).\n• Sensitisasi dengan antibodi ireguler (Salah): Merupakan prinsip skrining antibodi/IAT, bukan prinsip dasar ABO.",
+      "rujukan": "Harmening, D. M. (2019). Modern Blood Banking & Transfusion Practices (7th ed.). F.A. Davis."
+    }
+  },
+  {
+    "id": "PK584",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 5 #2",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 5 — Imunohematologi: Golongan Darah, Crossmatch, dan Tes Antiglobulin",
+    "subtopic": null,
+    "question": "Di bawah ini yang termasuk metode yang digunakan dalam pemeriksaan crossmatch (skrining transfusi darah) adalah :",
+    "options": [
+      "A. Metode tabung (tube)",
+      "B. Metode tilt tube",
+      "C. Metode Westergren",
+      "D. Metode Wintrobe",
+      "E. Metode Sahli"
+    ],
+    "answer": 0,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Metode tabung (tube)",
+      "mekanisme": "Uji silang serasi (crossmatch) bertujuan memastikan kecocokan serologis antara darah donor dan resipien sebelum transfusi. Metode standar yang digunakan di bank darah adalah metode tabung (tube test) dan metode gel (gel card / column agglutination).",
+      "eliminasi": "• Metode tabung (tube) (Benar): Metode konvensional baku untuk crossmatch fase I–III.\n• Metode tilt tube (Salah): Metode penentuan masa pembekuan darah (clotting time).\n• Metode Westergren (Salah): Metode Laju Endap Darah (LED).\n• Metode Wintrobe (Salah): Metode LED dan hematokrit.\n• Metode Sahli (Salah): Metode pengukuran kadar hemoglobin.",
+      "rujukan": "Harmening, D. M. (2019). Modern Blood Banking & Transfusion Practices (7th ed.); AABB Technical Manual."
+    }
+  },
+  {
+    "id": "PK585",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 5 #3",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 5 — Imunohematologi: Golongan Darah, Crossmatch, dan Tes Antiglobulin",
+    "subtopic": null,
+    "question": "Berikut yang bukan termasuk langkah kerja yang benar dalam pemeriksaan crossmatch adalah",
+    "options": [
+      "A. Fase I menggunakan medium normal saline (NaCl 0,9%)",
+      "B. Fase II menggunakan medium bovine albumin 22%",
+      "C. Fase III menggunakan reagen Coombs",
+      "D. Fase IV merupakan uji validasi reaksi silang",
+      "E. Fase IV tidak menggunakan CCC (Coombs Control Cell)"
+    ],
+    "answer": 4,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Fase IV tidak menggunakan CCC (Coombs Control Cell)",
+      "mekanisme": "Pemeriksaan crossmatch metode tabung terdiri dari fase suhu kamar dalam NaCl 0,9% (Fase I, mendeteksi antibodi dingin IgM), fase inkubasi 37°C dengan bovine albumin 22% (Fase II, memfasilitasi sensitisasi antibodi hangat IgG), dan fase antiglobulin dengan reagen Coombs/AHG (Fase III). Jika hasil Fase III negatif, wajib dilakukan Fase IV (validasi) dengan menambahkan Coombs Control Cell (CCC) untuk memastikan reagen Coombs masih aktif dan pencucian sudah bersih.",
+      "eliminasi": "• Fase I NaCl 0,9% (Salah — benar): Mendeteksi antibodi komplet (IgM).\n• Fase II bovine albumin 22% (Salah — benar): Menurunkan zeta potential agar IgG dapat bereaksi pada 37°C.\n• Fase III reagen Coombs (Salah — benar): Mendeteksi antibodi inkomplet (IgG) yang menempel di eritrosit.\n• Fase IV uji validasi (Salah — benar): Mengonfirmasi hasil negatif pada Fase III.\n• Fase IV tidak menggunakan CCC (Benar — bukan langkah yang benar): Fase IV justru wajib menggunakan CCC (sel eritrosit tersensitisasi IgG) yang harus memberikan hasil positif (+).",
+      "rujukan": "Harmening, D. M. (2019). Modern Blood Banking & Transfusion Practices; Buku Pedoman Praktikum Patologi Klinik FK UNAIR."
+    }
+  },
+  {
+    "id": "PK586",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 5 #4",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 5 — Imunohematologi: Golongan Darah, Crossmatch, dan Tes Antiglobulin",
+    "subtopic": null,
+    "question": "Antigen yang ada di membran eritrosit adalah sebagai berikut :",
+    "options": [
+      "A. antigen yang bersifat larut",
+      "B. antigen O",
+      "C. antigen A, B, dan H",
+      "D. hanya antigen D",
+      "E. antigen yang bersifat tidak larut"
+    ],
+    "answer": 2,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "antigen A, B, dan H",
+      "mekanisme": "Pada sistem golongan darah ABO, gen H mengkode enzim fukosiltransferase yang membentuk substansi prekursor antigen H pada membran eritrosit. Selanjutnya gen A mengubah antigen H menjadi antigen A, gen B mengubahnya menjadi antigen B, sedangkan golongan darah O tidak memiliki enzim transferase A maupun B sehingga hanya mengekspresikan antigen H dalam jumlah paling banyak.",
+      "eliminasi": "• antigen yang bersifat larut (Salah): Substansi terlarut ditemukan pada cairan tubuh (saliva) individu sekretor, bukan definisi antigen membran.\n• antigen O (Salah): Tidak ada 'antigen O'; golongan darah O memiliki antigen H yang tidak termodifikasi.\n• antigen A, B, dan H (Benar): Ketiga antigen ini diekspresikan di permukaan membran eritrosit pada sistem ABO/H.\n• hanya antigen D (Salah): Antigen D berasal dari sistem Rhesus; membran eritrosit memiliki ratusan jenis antigen.\n• antigen yang bersifat tidak larut (Salah): Pernyataan terlalu umum dan tidak spesifik.",
+      "rujukan": "Harmening, D. M. (2019). Modern Blood Banking & Transfusion Practices (7th ed.)."
+    }
+  },
+  {
+    "id": "PK587",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 5 #5",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 5 — Imunohematologi: Golongan Darah, Crossmatch, dan Tes Antiglobulin",
+    "subtopic": null,
+    "question": "Golongan darah yang benar dalam penentuan dengan metode cell grouping berikut adalah :",
+    "options": [
+      "A. Golongan darah A",
+      "B. Golongan darah B",
+      "C. Golongan darah AB",
+      "D. Golongan darah O",
+      "E. Golongan darah Oh"
+    ],
+    "answer": 0,
+    "media": {
+      "type": "table",
+      "rows": [
+        [
+          "Tabung",
+          "Anti A",
+          "Anti B",
+          "Anti AB"
+        ],
+        [
+          "Golongan darah ?",
+          "+ aglutinasi",
+          "-",
+          "+ aglutinasi"
+        ]
+      ]
+    },
+    "discussion": {
+      "jawabanTepat": "Golongan darah A",
+      "mekanisme": "Pada cell grouping (forward typing), eritrosit pasien direaksikan dengan antisera yang diketahui. Terjadinya aglutinasi dengan Anti-A dan Anti-AB, sedangkan negatif dengan Anti-B, membuktikan bahwa membran eritrosit pasien hanya membawa antigen A.",
+      "eliminasi": "• Golongan darah A (Benar): Antigen A bereaksi positif dengan Anti-A dan Anti-AB.\n• Golongan darah B (Salah): Akan positif pada Anti-B dan Anti-AB, negatif pada Anti-A.\n• Golongan darah AB (Salah): Akan positif pada ketiga tabung (Anti-A, Anti-B, Anti-AB).\n• Golongan darah O (Salah): Akan negatif pada ketiga tabung.\n• Golongan darah Oh (Salah): Akan negatif pada ketiga tabung (dibedakan dengan anti-H/serum grouping).",
+      "rujukan": "AABB Technical Manual (20th ed.); Harmening, D. M. (2019)."
+    }
+  },
+  {
+    "id": "PK588",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 5 #6",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 5 — Imunohematologi: Golongan Darah, Crossmatch, dan Tes Antiglobulin",
+    "subtopic": null,
+    "question": "Berdasarkan prinsip imunologi, antigen golongan darah yang bersifat paling imunogenik adalah :",
+    "options": [
+      "A. Antigen Kidd (Jka, Jkb)",
+      "B. Antigen Duffy (Fya, Fyb)",
+      "C. Antigen Kell (K)",
+      "D. Antigen A, B, dan D (Rho)",
+      "E. Antigen O"
+    ],
+    "answer": 3,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Antigen A, B, dan D (Rho)",
+      "mekanisme": "Imunogenisitas adalah kemampuan suatu antigen untuk merangsang pembentukan antibodi pada individu yang tidak memilikinya. Antigen sistem ABO (A dan B) serta antigen D dari sistem Rhesus (Rh0) merupakan antigen golongan darah yang paling imunogenik dan paling sering memicu reaksi transfusi hemolitik maupun penyakit hemolitik pada bayi baru lahir (HDN).",
+      "eliminasi": "• Antigen Kidd (Salah): Kurang imunogenik dibanding ABO dan D, meski dapat menyebabkan reaksi transfusi lambat.\n• Antigen Duffy (Salah): Imunogenisitas lebih rendah daripada Kell, D, dan ABO.\n• Antigen Kell (Salah): Cukup imunogenik (terutama K1), namun secara urutan klinis masih di bawah antigen D dan ABO.\n• Antigen A, B, dan D (Rho) (Benar): Antigen paling imunogenik sehingga wajib diperiksa rutin sebelum transfusi.\n• Antigen O (Salah): Tidak ada antigen O.",
+      "rujukan": "Harmening, D. M. (2019). Modern Blood Banking & Transfusion Practices (7th ed.)."
+    }
+  },
+  {
+    "id": "PK589",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 5 #7",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 5 — Imunohematologi: Golongan Darah, Crossmatch, dan Tes Antiglobulin",
+    "subtopic": null,
+    "question": "Berikut yang merupakan keuntungan dalam pemeriksaan crossmatch metode gel :",
+    "options": [
+      "A. Metode ini memiliki standardisasi lebih baik",
+      "B. Hasil reaksi aglutinasi tidak stabil",
+      "C. Lebih sensitive karena menggunakan LISS (low ionic strength solution)",
+      "D. Waktu pemeriksaan sangat lama"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Metode ini memiliki standardisasi lebih baik; dan Lebih sensitive karena menggunakan LISS (low ionic strength solution)",
+      "mekanisme": "Crossmatch metode gel (column agglutination technology) memiliki keunggulan utama berupa standardisasi volume dan pembacaan hasil yang objektif, reaksi aglutinasi stabil hingga berjam-jam (dapat difoto/didokumentasikan), tidak memerlukan fase pencucian (no-wash) untuk IAT, serta lebih sensitif karena suspensi sel menggunakan medium LISS yang mempercepat ikatan antigen-antibodi.",
+      "eliminasi": "• Memiliki standardisasi lebih baik (Benar): Mengurangi variabilitas teknik pengocokan dan pembacaan manual.\n• Hasil reaksi aglutinasi tidak stabil (Salah): Sebaliknya, aglutinasi di dalam matriks gel sangat stabil.\n• Lebih sensitive karena menggunakan LISS (Benar): LISS menurunkan kekuatan ionik medium sehingga mempercepat fase sensitisasi antibodi.\n• Waktu pemeriksaan sangat lama (Salah): Lebih cepat dan efisien dibanding metode tabung konvensional karena tanpa tahap pencucian berulang.",
+      "rujukan": "Lapierre, Y. et al. (1990) Transfusion; Harmening, D. M. (2019). Modern Blood Banking & Transfusion Practices."
+    }
+  },
+  {
+    "id": "PK590",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 5 #8",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 5 — Imunohematologi: Golongan Darah, Crossmatch, dan Tes Antiglobulin",
+    "subtopic": null,
+    "question": "Golongan darah yang benar dalam penentuan dengan metode serum grouping berikut adalah :",
+    "options": [
+      "A. golongan darah A",
+      "B. golongan darah B",
+      "C. golongan darah AB",
+      "D. golongan darah O",
+      "E. golongan darah Oh (Bombay)"
+    ],
+    "answer": 1,
+    "media": {
+      "type": "table",
+      "rows": [
+        [
+          "Tabung",
+          "Sel A",
+          "Sel B",
+          "Sel O"
+        ],
+        [
+          "Golongan darah ?",
+          "+ aglutinasi",
+          "-",
+          "-"
+        ]
+      ]
+    },
+    "discussion": {
+      "jawabanTepat": "golongan darah B",
+      "mekanisme": "Pada serum grouping (reverse typing), serum pasien direaksikan dengan suspensi sel standar A, sel B, dan sel O. Aglutinasi positif hanya pada Sel A menunjukkan bahwa serum pasien mengandung antibodi Anti-A, dan tidak mengandung Anti-B maupun Anti-H. Sesuai hukum Landsteiner, individu yang memiliki Anti-A di serumnya adalah golongan darah B (memiliki antigen B di eritrosit).",
+      "eliminasi": "• golongan darah A (Salah): Serum memiliki Anti-B sehingga akan mengaglutinasi Sel B.\n• golongan darah B (Benar): Serum memiliki Anti-A sehingga mengaglutinasi Sel A saja.\n• golongan darah AB (Salah): Serum tidak memiliki Anti-A maupun Anti-B (negatif semua).\n• golongan darah O (Salah): Serum memiliki Anti-A dan Anti-B sehingga positif pada Sel A dan Sel B.\n• golongan darah Oh (Bombay) (Salah): Serum memiliki Anti-A, Anti-B, dan Anti-H sehingga positif pada Sel A, Sel B, maupun Sel O.",
+      "rujukan": "Harmening, D. M. (2019). Modern Blood Banking & Transfusion Practices (7th ed.)."
+    }
+  },
+  {
+    "id": "PK591",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 5 #9",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 5 — Imunohematologi: Golongan Darah, Crossmatch, dan Tes Antiglobulin",
+    "subtopic": null,
+    "question": "Pernyataan yang benar mengenai fenotipe O Bombay :",
+    "options": [
+      "A. Tidak diperlukan dalam produksi antigen A & B",
+      "B. Kemungkinan kombinasi genetik : HH, Hh, atau hh",
+      "C. Sangat banyak dijumpai di wilayah Indonesia",
+      "D. Fenotipe O Bombay (Oh) tidak memproduksi antigen H"
+    ],
+    "answer": [
+      1,
+      3
+    ],
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Kemungkinan kombinasi genetik : HH, Hh, atau hh; dan Fenotipe O Bombay (Oh) tidak memproduksi antigen H",
+      "mekanisme": "Gen H (FUT1) memiliki alel dominan H dan alel resesif h (kombinasi genotipe populasi: HH, Hh, atau hh). Individu dengan genotipe homozigot resesif hh tidak mampu memproduksi enzim L-fukosiltransferase sehingga tidak membentuk antigen H (fenotipe O Bombay / Oh). Karena antigen H merupakan prekursor wajib bagi pembentukan antigen A dan B, individu hh juga tidak dapat mengekspresikan antigen A maupun B meskipun mewarisi gen A atau B.",
+      "eliminasi": "• Tidak diperlukan dalam produksi antigen A & B (Salah): Antigen H mutlak diperlukan sebagai substrat prekursor antigen A dan B.\n• Kemungkinan kombinasi genetik : HH, Hh, atau hh (Benar): Merupakan tiga kemungkinan genotipe pada lokus H.\n• Sangat banyak dijumpai di wilayah Indonesia (Salah): Fenotipe Bombay sangat langka (~1:10.000 di India dan ~1:1.000.000 di populasi umum).\n• Fenotipe O Bombay (Oh) tidak memproduksi antigen H (Benar): Ciri khas utama fenotipe Oh.",
+      "rujukan": "Harmening, D. M. (2019). Modern Blood Banking & Transfusion Practices (7th ed.); Dean, L. (2005). Blood Groups and Red Cell Antigens (NCBI)."
+    }
+  },
+  {
+    "id": "PK592",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 5 #10",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 5 — Imunohematologi: Golongan Darah, Crossmatch, dan Tes Antiglobulin",
+    "subtopic": null,
+    "question": "Golongan darah yang benar dalam penentuan dengan metode serum grouping berikut adalah :",
+    "options": [
+      "A. golongan darah A",
+      "B. golongan darah B",
+      "C. golongan darah AB",
+      "D. golongan darah O",
+      "E. golongan darah Oh (Bombay)"
+    ],
+    "answer": 2,
+    "media": {
+      "type": "table",
+      "rows": [
+        [
+          "Tabung",
+          "Anti A",
+          "Anti B",
+          "Anti AB"
+        ],
+        [
+          "Golongan darah ?",
+          "+ aglutinasi",
+          "+ aglutinasi",
+          "+ aglutinasi"
+        ]
+      ]
+    },
+    "discussion": {
+      "jawabanTepat": "golongan darah AB",
+      "mekanisme": "Berdasarkan tabel hasil pemeriksaan, reagen yang digunakan adalah antisera Anti-A, Anti-B, dan Anti-AB (secara prinsip merupakan uji cell grouping / forward typing, meskipun pada redaksi soal tertulis 'serum grouping'). Adanya aglutinasi pada ketiga tabung menunjukkan bahwa eritrosit memiliki antigen A sekaligus antigen B, yaitu golongan darah AB.",
+      "eliminasi": "• golongan darah A (Salah): Hanya positif pada Anti-A dan Anti-AB.\n• golongan darah B (Salah): Hanya positif pada Anti-B dan Anti-AB.\n• golongan darah AB (Benar): Positif pada Anti-A, Anti-B, dan Anti-AB.\n• golongan darah O (Salah): Negatif pada ketiga antisera.\n• golongan darah Oh (Bombay) (Salah): Negatif pada ketiga antisera.",
+      "rujukan": "AABB Technical Manual (20th ed.); Harmening, D. M. (2019)."
+    }
+  },
+  {
+    "id": "PK593",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 5 #11",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 5 — Imunohematologi: Golongan Darah, Crossmatch, dan Tes Antiglobulin",
+    "subtopic": null,
+    "question": "Pemeriksaan uji silang serasi (cross match) pada metode gel, dapat dijumpai hasil mixed cell, hal ini dapat disebabkan karena :",
+    "options": [
+      "A. Reagen kadaluarsa",
+      "B. Terdapat antigen lain selain antigen ABO",
+      "C. Pasien memiliki cold antibody",
+      "D. Terdapat warm antibody pada pasien"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Semua opsi benar (keempat pernyataan dipilih)",
+      "mekanisme": "Hasil mixed-field / mixed cell pada gel card ditandai dengan adanya pita eritrosit yang mengendap di dasar mikrotubus sekaligus pita eritrosit yang tertahan di bagian atas/tengah gel. Selain kondisi klasik seperti pasien pasca-transfusi darah berbeda golongan atau transplantasi sumsum tulang, dalam konteks praktikum/kualitas uji, anomali ini dapat dipicu oleh reagen kedaluwarsa, reaksi silang antigen minor selain ABO, serta keberadaan cold antibody maupun warm antibody pada serum pasien.",
+      "eliminasi": "• Reagen kadaluarsa (Benar): Penurunan potensi reagen atau kontaminasi menyebabkan reaksi aglutinasi parsial/inkomplet.\n• Terdapat antigen lain selain antigen ABO (Benar): Ketidakcocokan sistem golongan darah minor dapat memicu populasi sel teraglutinasi sebagian.\n• Pasien memiliki cold antibody (Benar): Autoantibodi dingin (IgM) dapat menyebabkan aglutinasi sebagian pada suhu ruang.\n• Terdapat warm antibody pada pasien (Benar): Antibodi hangat (IgG) dapat mengaglutinasi sebagian populasi sel selama proses inkubasi.",
+      "rujukan": "Buku Pedoman Praktikum Patologi Klinik FK UNAIR; Harmening, D. M. (2019). Modern Blood Banking & Transfusion Practices."
+    }
+  },
+  {
+    "id": "PK594",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 5 #12",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 5 — Imunohematologi: Golongan Darah, Crossmatch, dan Tes Antiglobulin",
+    "subtopic": null,
+    "question": "Pada seseorang dengan golongan darah Rhesus negatif selalu didapatkan anti-D.\nSEBAB\nPembentukan anti-D disebabkan oleh transfusi atau kehamilan (immune antibody).",
+    "options": [
+      "A. Sebab benar, akibat benar",
+      "B. Sebab salah, akibat salah",
+      "C. Sebab benar, akibat salah",
+      "D. Sebab salah, akibat benar"
+    ],
+    "answer": 3,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Sebab salah, akibat benar",
+      "mekanisme": "Berbeda dengan antibodi ABO yang terbentuk secara alami (naturally occurring IgM), anti-D adalah antibodi imun (IgG) yang TIDAK selalu ada pada individu Rhesus negatif. Individu Rh-negatif hanya membentuk anti-D setelah terpapar antigen D melalui transfusi darah Rh-positif atau kehamilan janin Rh-positif. Catatan format opsi pada soal ini: pernyataan pertama ('selalu didapatkan anti-D') bernilai salah, sedangkan alasan kedua ('immune antibody akibat transfusi/kehamilan') bernilai benar.",
+      "eliminasi": "• Sebab salah, akibat benar (Benar): Sesuai kunci jawaban formulir (pernyataan pertama salah karena anti-D bukan antibodi alami, pernyataan kedua benar).\n• Opsi lainnya (Salah): Pernyataan pertama tidak benar karena individu Rh-negatif yang belum tersensitisasi tidak memiliki anti-D.",
+      "rujukan": "Harmening, D. M. (2019). Modern Blood Banking & Transfusion Practices (7th ed.)."
+    }
+  },
+  {
+    "id": "PK595",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 5 #13",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 5 — Imunohematologi: Golongan Darah, Crossmatch, dan Tes Antiglobulin",
+    "subtopic": null,
+    "question": "Reagen yang digunakan pada pemeriksaan tes antiglobulin direk dan indirek adalah :",
+    "options": [
+      "A. Antihuman globulin (Coomb’s reagent)",
+      "B. Larutan Turk",
+      "C. Larutan Hayem",
+      "D. Larutan Drabkins",
+      "E. Larutan Rees-Ecker"
+    ],
+    "answer": 0,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Antihuman globulin (Coomb’s reagent)",
+      "mekanisme": "Tes antiglobulin direk (DAT) dan indirek (IAT) bertujuan mendeteksi antibodi inkomplet (IgG) atau komplemen (C3d) yang menempel pada permukaan eritrosit. Karena ukuran molekul IgG terlalu kecil untuk menjembatani jarak antar-eritrosit secara langsung, ditambahkan reagen Antihuman Globulin (AHG / Coombs' reagent) yang mengikat fragmen Fc dari IgG tersebut sehingga terjadi aglutinasi yang tampak.",
+      "eliminasi": "• Antihuman globulin (Coomb’s reagent) (Benar): Reagen spesifik untuk DAT dan IAT.\n• Larutan Turk (Salah): Reagen hitung leukosit.\n• Larutan Hayem (Salah): Reagen hitung eritrosit.\n• Larutan Drabkins (Salah): Reagen pemeriksaan hemoglobin metode sianmethemoglobin.\n• Larutan Rees-Ecker (Salah): Reagen hitung trombosit.",
+      "rujukan": "AABB Technical Manual (20th ed.); Harmening, D. M. (2019)."
+    }
+  },
+  {
+    "id": "PK596",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 5 #14",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 5 — Imunohematologi: Golongan Darah, Crossmatch, dan Tes Antiglobulin",
+    "subtopic": null,
+    "question": "Salah satu faktor kesalahan pada teknik flebotomi adalah pemasangan tourniquette lebih dari 2 menit.\nSEBAB\nPemasangan tourniquette yang terlalu lama dapat menyebabkan hemokonsentrasi.",
+    "options": [
+      "A. Sebab benar, akibat benar, berhubungan",
+      "B. Sebab salah, alasan salah, berhubungan",
+      "C. Sebab benar, alasan benar, tidak berhubungan",
+      "D. Opsi 4"
+    ],
+    "answer": 0,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Sebab benar, akibat benar, berhubungan",
+      "mekanisme": "Menurut standar flebotomi CLSI GP41, tourniquet sebaiknya tidak dipasang lebih dari 1 menit (maksimal 2 menit). Pembendungan vena yang terlalu lama meningkatkan tekanan hidrostatik intravaskuler sehingga cairan plasma keluar ke ruang interstisial. Akibatnya terjadi hemokonsentrasi yang meningkatkan kadar palsu sel darah, protein total, kalsium, dan lipid.",
+      "eliminasi": "• Sebab benar, akibat benar, berhubungan (Benar): Kedua pernyataan benar dan memiliki hubungan sebab-akibat langsung.\n• Opsi lainnya (Salah): Tidak mencerminkan kebenaran dan keterkaitan kedua pernyataan.",
+      "rujukan": "CLSI GP41 (Collection of Diagnostic Venous Blood Specimens, 7th ed.)."
+    }
+  },
+  {
+    "id": "PK597",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 5 #15",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 5 — Imunohematologi: Golongan Darah, Crossmatch, dan Tes Antiglobulin",
+    "subtopic": null,
+    "question": "Pernyataan yang benar mengenai fenotipe Bombay (Oh) adalah :",
+    "options": [
+      "A. Serum Bombay mengandung anti A, anti B dan anti H",
+      "B. Allele h tidak memproduksi L-fucose transferase",
+      "C. Individu Oh atau hh merupakan non-sekretor substansi ABH",
+      "D. Fenotipe Bombay (Oh) hanya dapat menerima donor dari golongan darah O saja"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Serum Bombay mengandung anti A, anti B dan anti H; Allele h tidak memproduksi L-fucose transferase; dan Individu Oh atau hh merupakan non-sekretor substansi ABH",
+      "mekanisme": "Individu fenotipe Bombay klasik (hh, se/se) tidak memproduksi enzim L-fukosiltransferase sehingga tidak memiliki antigen H, A, maupun B di eritrosit dan tidak mengekspresikan substansi ABH di saliva (non-sekretor). Sebagai respons, serum mereka mengandung anti-A, anti-B, dan anti-H yang kuat. Oleh karena itu, mereka TIDAK dapat menerima darah golongan O biasa (karena golongan O kaya akan antigen H yang akan diserang oleh anti-H), melainkan hanya dapat menerima darah dari sesama donor Bombay (Oh).",
+      "eliminasi": "• Serum mengandung anti A, anti B dan anti H (Benar): Ketiga antibodi ini ada dalam serum Oh dan aktif pada 37°C (mampu melisiskan sel O biasa).\n• Allele h tidak memproduksi L-fucose transferase (Benar): Alel amorfik h gagal menyintesis enzim pembentuk antigen H.\n• Individu Oh atau hh merupakan non-sekretor substansi ABH (Benar): Pada fenotipe Bombay klasik (hh sese), tidak ada substansi ABH yang disekresikan.\n• Hanya dapat menerima donor dari golongan darah O saja (Salah): Justru berbahaya jika diberi golongan darah O karena sel O mengandung antigen H; hanya boleh menerima darah sesama fenotipe Oh.",
+      "rujukan": "Harmening, D. M. (2019). Modern Blood Banking & Transfusion Practices (7th ed.); Dean, L. (2005). NCBI Blood Groups."
+    }
+  },
+  {
+    "id": "PK598",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 6 #1",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 6 — Urinalisis dan Pemeriksaan Transudat–Eksudat (Tes Rivalta)",
+    "subtopic": null,
+    "question": "Sampel urine manakah yang terbaik untuk urinalisis?",
+    "options": [
+      "A. Urine acak",
+      "B. urine segar",
+      "C. urine 2 jam post prandial",
+      "D. urine pertama pagi hari",
+      "E. urine 24 jam"
+    ],
+    "answer": 3,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "urine pertama pagi hari",
+      "mekanisme": "Urine pertama pagi hari (first morning specimen) merupakan spesimen terbaik untuk urinalisis rutin karena telah terkonsentrasi di kandung kemih selama semalaman (±8 jam). Konsentrasi yang tinggi memudahkan deteksi elemen sedimen (silinder/torak, sel, bakteri) dan substansi kimia seperti protein, nitrit, serta hormon hCG.",
+      "eliminasi": "• Urine acak (Salah): Praktis untuk skrining cepat, namun konsentrasinya sangat bervariasi tergantung asupan cairan.\n• urine segar (Salah): Merupakan syarat waktu pemeriksaan (<1 jam), bukan jenis waktu pengumpulan paling pekat.\n• urine 2 jam post prandial (Salah): Khusus untuk memantau glukosuria pada diabetes melitus.\n• urine pertama pagi hari (Benar): Paling pekat dan stabil untuk pemeriksaan makroskopis, kimia, maupun mikroskopis.\n• urine 24 jam (Salah): Digunakan untuk pemeriksaan kuantitatif (misal protein total Esbach atau kreatinin klirens).",
+      "rujukan": "Strasinger, S. K., & Di Lorenzo, M. S. (2020). Urinalysis and Body Fluids (7th ed.). F.A. Davis; CLSI GP16-A3."
+    }
+  },
+  {
+    "id": "PK599",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 6 #2",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 6 — Urinalisis dan Pemeriksaan Transudat–Eksudat (Tes Rivalta)",
+    "subtopic": null,
+    "question": "Pernyataan dibawah ini manakah yang tidak betul mengenai urine lebih dari 1 jam?",
+    "options": [
+      "A. Urine tidak steril karena pertumbuhan bakteri",
+      "B. pH urine lebih basa",
+      "C. torak pada urine akan rusak",
+      "D. pH urine akan lebih asam",
+      "E. glukosa akan menurun palsu"
+    ],
+    "answer": 3,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "pH urine akan lebih asam",
+      "mekanisme": "Spesimen urine yang dibiarkan pada suhu ruang lebih dari 1–2 jam tanpa pengawet mengalami degradasi oleh bakteri kontaminan. Bakteri penghasil urease memecah urea menjadi amonia (NH3) sehingga pH urine justru menjadi lebih BASA (alkali), bukan lebih asam. Suasana basa tersebut mempercepat lisis eritrosit dan disintegrasi silinder/torak, sementara bakteri mengonsumsi glukosa sehingga kadarnya turun palsu.",
+      "eliminasi": "• Urine tidak steril karena pertumbuhan bakteri (Salah — pernyataan benar): Bakteri berkembang biak cepat pada suhu ruang.\n• pH urine lebih basa (Salah — pernyataan benar): Pemecahan urea menjadi amonia menaikkan pH.\n• torak pada urine akan rusak (Salah — pernyataan benar): Silinder/torak larut pada urine yang encer dan basa.\n• pH urine akan lebih asam (Benar — pernyataan TIDAK BETUL): pH urine meningkat menjadi basa, kecuali pada kasus sangat jarang oleh bakteri penghasil asam tertentu pada glukosuria berat.\n• glukosa akan menurun palsu (Salah — pernyataan benar): Glukosa dimetabolisme oleh bakteri dan sel.",
+      "rujukan": "Strasinger, S. K., & Di Lorenzo, M. S. (2020). Urinalysis and Body Fluids (7th ed.); CLSI GP16-A3."
+    }
+  },
+  {
+    "id": "PK600",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 6 #3",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 6 — Urinalisis dan Pemeriksaan Transudat–Eksudat (Tes Rivalta)",
+    "subtopic": null,
+    "question": "Pernyataan dibawah ini mana yang betul tentang pemeriksaan urine sediment?",
+    "options": [
+      "A. Sampel sedimen urine butuh urine 24 jam",
+      "B. Persiapan sampel sedimen urine tidak membutuhkan sentrifuse",
+      "C. Sampel yang digunakan utk sedimen urine adalah supernatan",
+      "D. Sampel yang digunakan utk sedimen urine adalah pellet",
+      "E. pemeriksaan sedimen urine membutuhkan cahaya yang banyak"
+    ],
+    "answer": 3,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Sampel yang digunakan utk sedimen urine adalah pellet",
+      "mekanisme": "Pemeriksaan mikroskopis sedimen urine dilakukan dengan mensentrifugasi 10–12 mL urine segar (1.500–2.000 rpm selama 5 menit). Cairan bagian atas (supernatan) dibuang, lalu endapan padat di dasar tabung (pellet) diresuspensikan kembali dalam sisa ±0,5–1 mL cairan untuk diperiksa di bawah mikroskop.",
+      "eliminasi": "• Butuh urine 24 jam (Salah): Menggunakan urine segar (sebaiknya pagi hari), bukan urine 24 jam yang elemen selulernya sudah rusak.\n• Tidak membutuhkan sentrifuse (Salah): Sentrifugasi wajib untuk memekatkan partikel sedimen.\n• Menggunakan supernatan (Salah): Supernatan dibuang (atau dipakai untuk tes kimia konfirmasi).\n• Menggunakan pellet (Benar): Pellet berisi sel, kristal, bakteri, dan silinder yang akan diamati.\n• Membutuhkan cahaya yang banyak (Salah): Justru memerlukan pencahayaan redup (subdued light) agar elemen hialin/transparan terlihat.",
+      "rujukan": "Strasinger, S. K., & Di Lorenzo, M. S. (2020). Urinalysis and Body Fluids (7th ed.)."
+    }
+  },
+  {
+    "id": "PK601",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 6 #4",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 6 — Urinalisis dan Pemeriksaan Transudat–Eksudat (Tes Rivalta)",
+    "subtopic": null,
+    "question": "Bagaimana cara untuk melakukan persyaratan cahaya pada pemeriksaan mikroskopik sedimen urine?",
+    "options": [
+      "A. cahaya diafragma dikecilkan",
+      "B. kondensor diturunkan",
+      "C. Cahaya diafragma dilebarkan",
+      "D. kondensor dimatikan",
+      "E. pernyataan a& b benar"
+    ],
+    "answer": 4,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "pernyataan a& b benar",
+      "mekanisme": "Banyak elemen sedimen urine (seperti silinder hialin, mukus, dan sel epitel) memiliki indeks bias yang hampir sama dengan cairan urine di sekitarnya. Jika cahaya mikroskop terlalu terang, struktur tersebut akan tembus pandang dan terlewatkan. Oleh sebab itu, intensitas cahaya harus diredupkan dengan cara mengecilkan bukaan diafragma iris dan menurunkan posisi kondensor.",
+      "eliminasi": "• cahaya diafragma dikecilkan (Kurang lengkap): Benar, tetapi dilakukan bersama penurunan kondensor.\n• kondensor diturunkan (Kurang lengkap): Benar, tetapi dilakukan bersama pengecilan diafragma.\n• Cahaya diafragma dilebarkan (Salah): Membuat lapang pandang terlalu terang (wash-out).\n• kondensor dimatikan (Salah): Kondensor adalah lensa optik yang posisinya diatur naik-turun, bukan dimatikan.\n• pernyataan a& b benar (Benar): Kombinasi mengecilkan diafragma dan menurunkan kondensor menghasilkan kontras optimal.",
+      "rujukan": "Strasinger, S. K., & Di Lorenzo, M. S. (2020). Urinalysis and Body Fluids (7th ed.); CLSI GP16-A3."
+    }
+  },
+  {
+    "id": "PK602",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 6 #5",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 6 — Urinalisis dan Pemeriksaan Transudat–Eksudat (Tes Rivalta)",
+    "subtopic": null,
+    "question": "Pernyataan berikut dibawah ini mana yang tidak benar untuk urine esbach?",
+    "options": [
+      "A. membutuhkan sampel urine 24 jam",
+      "B. hasil protein urine minimal +2 atau lebih",
+      "C. sample urine untuk esbach harus disentrifus terlebih dahulu",
+      "D. hasil dari protein esbach : ...gr/24 jam",
+      "E. pernyataan a&b benar"
+    ],
+    "answer": 2,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "sample urine untuk esbach harus disentrifus terlebih dahulu",
+      "mekanisme": "Pemeriksaan albuminometer Esbach mengukur kadar protein urine secara semikuantitatif dalam spesimen urine 24 jam (satuan gram/24 jam) dan diindikasikan bila tes kualitatif protein sebelumnya menunjukkan hasil minimal +2. Urine harus jernih sebelum dimasukkan ke tabung Esbach (bila keruh disaring, tidak wajib disentrifus terlebih dahulu sebagai syarat baku prosedur Esbach; kekeruhan akibat sel/debris cukup disaring dengan kertas saring).",
+      "eliminasi": "• membutuhkan sampel urine 24 jam (Salah — pernyataan benar): Esbach mengukur ekskresi protein total selama 24 jam.\n• hasil protein urine minimal +2 atau lebih (Salah — pernyataan benar): Syarat indikasi pemeriksaan Esbach agar endapan terbaca pada skala.\n• sample urine untuk esbach harus disentrifus terlebih dahulu (Benar — pernyataan TIDAK BENAR): Jika keruh, sampel disaring (filtrasi), bukan keharusan sentrifugasi.\n• hasil dari protein esbach : ...gr/24 jam (Salah — pernyataan benar): Satuan pelaporan hasil Esbach adalah g/L atau dikonversi menjadi g/24 jam.\n• pernyataan a&b benar (Salah): Keduanya memang pernyataan yang benar.",
+      "rujukan": "Gandasoebrata, R. (2013). Penuntun Laboratorium Klinik; Buku Pedoman Praktikum Patologi Klinik FK UNAIR."
+    }
+  },
+  {
+    "id": "PK603",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 6 #6",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 6 — Urinalisis dan Pemeriksaan Transudat–Eksudat (Tes Rivalta)",
+    "subtopic": null,
+    "question": "Berapa banyak sampel urine yang dibutuhkan untuk urinalisis?",
+    "options": [
+      "A. 1 ml",
+      "B. 2 ml",
+      "C. 5 ml",
+      "D. 10-12 ml",
+      "E. 1,5 ml"
+    ],
+    "answer": 3,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "10-12 ml",
+      "mekanisme": "Standar CLSI GP16-A3 menetapkan volume spesimen urine yang ideal untuk urinalisis lengkap (makroskopis, tes carik celup, dan sentrifugasi sedimen) adalah 10–12 mL (atau hingga 15 mL) dalam tabung sentrifus kerucut bertutup.",
+      "eliminasi": "• 1 ml, 2 ml, 5 ml, 1,5 ml (Salah): Volume terlalu sedikit untuk mencelupkan seluruh bantalan reagen tes strip sekaligus menghasilkan pellet sedimen yang representatif.\n• 10-12 ml (Benar): Volume standar baku urinalisis dan pemeriksaan sedimen.",
+      "rujukan": "CLSI GP16-A3 (Urinalysis; Approved Guideline); Strasinger, S. K., & Di Lorenzo, M. S. (2020)."
+    }
+  },
+  {
+    "id": "PK604",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 6 #7",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 6 — Urinalisis dan Pemeriksaan Transudat–Eksudat (Tes Rivalta)",
+    "subtopic": null,
+    "question": "Apakah kegunaan warna putih pada standar di botol urine?",
+    "options": [
+      "A. Sebagai blanko",
+      "B. sebagai standar",
+      "C. sebagai kontrol",
+      "D. untuk tes validitas",
+      "E. Semua pernyataan diatas salah"
+    ],
+    "answer": 0,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Sebagai blanko",
+      "mekanisme": "Pada botol kemasan carik celup (dipstick) urinalisis, terdapat blok warna putih polos atau area kompensasi di bagian paling ujung/acuan yang berfungsi sebagai blanko (acuan latar belakang putih bersih) saat pembacaan warna, baik secara visual maupun oleh alat fotometer reflaktan untuk mengoreksi warna dasar urine.",
+      "eliminasi": "• Sebagai blanko (Benar): Digunakan sebagai acuan dasar (zero/blank reference) dalam interpretasi perubahan warna.\n• sebagai standar / kontrol / tes validitas (Salah): Kontrol dan validitas alat menggunakan larutan kontrol urine komersial (positif dan negatif), bukan blok putih pada botol.\n• Semua pernyataan diatas salah (Salah): Opsi pertama benar.",
+      "rujukan": "Buku Pedoman Praktikum Patologi Klinik FK UNAIR; Strasinger, S. K., & Di Lorenzo, M. S. (2020)."
+    }
+  },
+  {
+    "id": "PK605",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 6 #8",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 6 — Urinalisis dan Pemeriksaan Transudat–Eksudat (Tes Rivalta)",
+    "subtopic": null,
+    "question": "Metode apa yang digunakan untuk pemeriksaan urinalisis (tes strip)?",
+    "options": [
+      "A. enzimatik",
+      "B. metode anion-kation",
+      "C. fotometer reflaktan",
+      "D. visual",
+      "E. jawaban c&d benar"
+    ],
+    "answer": 4,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "jawaban c&d benar",
+      "mekanisme": "Pembacaan hasil reaksi warna pada pemeriksaan kimia urine menggunakan carik celup (tes strip) dapat dilakukan dengan dua metode pembacaan utama, yaitu secara manual/visual (membandingkan langsung warna strip dengan bagan warna pada botol) dan secara otomatis/semi-otomatis menggunakan fotometer reflaktan (reflectance photometer) yang membaca pantulan cahaya dari bantalan reagen.",
+      "eliminasi": "• enzimatik (Kurang tepat dalam konteks metode baca): Merupakan prinsip reaksi kimia pada bantalan spesifik (misalnya glukosa oksidase), bukan metode pembacaan keseluruhan tes strip.\n• metode anion-kation (Salah): Merupakan prinsip bantalan berat jenis (polielektrolit).\n• fotometer reflaktan (Kurang lengkap): Benar sebagai metode baca otomatis.\n• visual (Kurang lengkap): Benar sebagai metode baca manual.\n• jawaban c&d benar (Benar): Mencakup kedua metode pembacaan tes strip urinalisis (fotometer reflaktan dan visual).",
+      "rujukan": "Strasinger, S. K., & Di Lorenzo, M. S. (2020). Urinalysis and Body Fluids (7th ed.)."
+    }
+  },
+  {
+    "id": "PK606",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 6 #9",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 6 — Urinalisis dan Pemeriksaan Transudat–Eksudat (Tes Rivalta)",
+    "subtopic": null,
+    "question": "Pernyataan berikut yang tidak benar mengenai tes rivalta adalah",
+    "options": [
+      "A. Untuk membedakan eksudat dengan transudat",
+      "B. Persiapan sampel membutuhakan aquades 100 ml dan asam glasial",
+      "C. Prinsip pemeriksaan : protein + asam asetat presipitasi protein",
+      "D. Eksudat : presipitasi protein dan tenggelam",
+      "E. Transudat mengandung protein > 3 gr/dL"
+    ],
+    "answer": 4,
+    "media": null,
+    "discussion": {
+      "jawabanTepat": "Transudat mengandung protein > 3 gr/dL",
+      "mekanisme": "Tes Rivalta digunakan untuk membedakan cairan rongga tubuh jenis eksudat (akibat inflamasi/infeksi, kaya protein) dan transudat (akibat gangguan tekanan hidrostatik/onkotik, miskin protein). Satu tetes cairan diteteskan ke dalam gelas ukur berisi 100 mL akuades + 1–2 tetes asam asetat glasial. Pada eksudat (kadar protein >3 g/dL), terbentuk kekeruhan putih seperti asap/presipitasi yang tenggelam ke dasar. Sebaliknya, transudat mengandung protein RENDAH (<3 g/dL, biasanya <2,5–3 g/dL) sehingga tetesan tidak membentuk presipitasi dan langsung larut.",
+      "eliminasi": "• Membedakan eksudat dengan transudat (Salah — pernyataan benar): Tujuan utama tes Rivalta.\n• Aquades 100 ml dan asam glasial (Salah — pernyataan benar): Komposisi larutan pereaksi Rivalta.\n• Protein + asam asetat presipitasi protein (Salah — pernyataan benar): Prinsip denaturasi protein (seromucin) oleh asam asetat.\n• Eksudat : presipitasi protein dan tenggelam (Salah — pernyataan benar): Ciri khas hasil Rivalta positif.\n• Transudat mengandung protein > 3 gr/dL (Benar — pernyataan TIDAK BENAR): Kadar protein >3 g/dL adalah karakteristik eksudat, sedangkan transudat <3 g/dL.",
+      "rujukan": "Strasinger, S. K., & Di Lorenzo, M. S. (2020). Urinalysis and Body Fluids (7th ed.); Gandasoebrata, R. (2013)."
+    }
+  },
+  {
+    "id": "PK607",
+    "set": "Post Test Praktikum",
+    "sourceRef": "Post Test Praktikum 6 #10",
+    "course": "Patologi Klinik",
+    "topic": "Post Test Praktikum 6 — Urinalisis dan Pemeriksaan Transudat–Eksudat (Tes Rivalta)",
+    "subtopic": null,
+    "question": "Pemeriksaan sedimen urine didapatkan gambar sebagai berikut :\nGambar apakah yang ditunjukkan oleh panah?",
+    "options": [
+      "A. eritrosit",
+      "B. lekosit",
+      "C. ghost cell",
+      "D. crenated eritrosit",
+      "E. budding"
+    ],
+    "answer": 3,
+    "media": {
+      "type": "image",
+      "src": "assets/images/pk_prk6_soal_10.jpg",
+      "alt": "Gambar Asli Soal No. 10 (Post Test 6): Gambaran mikroskopis sedimen urine dengan panah (a)."
+    },
+    "discussion": {
+      "jawabanTepat": "crenated eritrosit",
+      "mekanisme": "Pada sediaan sedimen urine hipertonis (pekat), air di dalam eritrosit tertarik keluar secara osmosis sehingga eritrosit menyusut dan permukaannya membentuk tonjolan-tonjolan kecil bergerigi/berduri yang disebut crenated erythrocyte (sel krenasi / ekinosit). Pada gambar yang ditunjuk panah (a), terlihat sel berukuran kecil dengan tepi bergerigi khas.",
+      "eliminasi": "• eritrosit (Salah): Eritrosit segar normal di urine tampak bulat licin bikonkaf tanpa tonjolan.\n• lekosit (Salah): Leukosit berukuran lebih besar (~10–15 µm), berinti, dan sitoplasmanya bergranula.\n• ghost cell (Salah): Eritrosit yang kehilangan hemoglobinnya di urine hipotonis sehingga tampak berupa membran pucat tipis (cincin kosong).\n• crenated eritrosit (Benar): Tampak jelas sel menyusut dengan tepi bergerigi/berduri akibat lingkungan urine hipertonis.\n• budding (Salah): Tunas pada sel ragi/jamur (Candida spp.) yang berbentuk oval bertunas.",
+      "rujukan": "Strasinger, S. K., & Di Lorenzo, M. S. (2020). Urinalysis and Body Fluids (7th ed.)."
     }
   }
 ];

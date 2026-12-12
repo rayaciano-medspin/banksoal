@@ -29,6 +29,8 @@
     resetStep: 1,
     activeIndex: 0,
     revealAll: false,
+    pendingMultiSelect: {},
+    essayDrafts: {},
   };
 
   const els = {
@@ -580,7 +582,7 @@
 
     els.statTotal.textContent = stats.total;
     els.statAnswered.textContent = stats.answered;
-    els.statUnanswered.textContent = stats.unanswered;
+    if (els.statUnanswered) els.statUnanswered.textContent = stats.unanswered;
 
     const hideFeedback = false;
     els.statCorrect.textContent = hideFeedback ? "-" : stats.correct;
@@ -642,13 +644,48 @@
   function renderMedia(media) {
     if (!media) return null;
     const wrap = document.createElement("div");
-    wrap.className = "media-wrap";
+    wrap.className = "question-media";
     if (media.type === "image" && media.src) {
+      const imgWrap = document.createElement("div");
+      imgWrap.className = "media-image-wrap";
       const img = document.createElement("img");
       img.src = media.src;
       img.alt = media.alt || "Ilustrasi soal";
       img.loading = "lazy";
-      wrap.appendChild(img);
+      imgWrap.appendChild(img);
+      wrap.appendChild(imgWrap);
+    } else if (media.type === "table" && Array.isArray(media.rows) && media.rows.length > 0) {
+      const tblWrap = document.createElement("div");
+      tblWrap.className = "media-table-wrap";
+      const table = document.createElement("table");
+      table.className = "media-table";
+
+      const thead = document.createElement("thead");
+      const headRow = document.createElement("tr");
+      media.rows[0].forEach((cellText) => {
+        const th = document.createElement("th");
+        th.textContent = cellText;
+        headRow.appendChild(th);
+      });
+      thead.appendChild(headRow);
+      table.appendChild(thead);
+
+      if (media.rows.length > 1) {
+        const tbody = document.createElement("tbody");
+        media.rows.slice(1).forEach((row) => {
+          const tr = document.createElement("tr");
+          row.forEach((cellText) => {
+            const td = document.createElement("td");
+            td.textContent = cellText;
+            tr.appendChild(td);
+          });
+          tbody.appendChild(tr);
+        });
+        table.appendChild(tbody);
+      }
+
+      tblWrap.appendChild(table);
+      wrap.appendChild(tblWrap);
     }
     return wrap.children.length > 0 ? wrap : null;
   }
@@ -712,6 +749,9 @@
   }
 
   function isOptionCorrect(q, idx) {
+    if (Array.isArray(q.answer)) {
+      return q.answer.includes(idx);
+    }
     if (q.answer === null || q.answer === undefined || q.answer === "") return true;
     const ansIdx = Number(q.answer);
     const optCount = Array.isArray(q.options) ? q.options.length : 0;
@@ -731,6 +771,181 @@
     state.progress[questionId] = {
       selectedAnswer: selectedIndex,
       isCorrect,
+      timestamp: Date.now(),
+    };
+    saveJSON(STORAGE_PROGRESS_KEY, state.progress);
+    renderFeed();
+  }
+
+  function handleMultiSubmit(questionId) {
+    const q = questionById.get(questionId);
+    if (!q || !Array.isArray(q.answer)) return;
+
+    const selectedSet = state.pendingMultiSelect[questionId] || new Set();
+    const selected = Array.from(selectedSet).sort((a, b) => a - b);
+    const expected = q.answer.slice().sort((a, b) => a - b);
+    const isCorrect =
+      selected.length === expected.length &&
+      selected.every((val, i) => val === expected[i]);
+
+    delete state.pendingMultiSelect[questionId];
+    state.progress[questionId] = {
+      selectedAnswer: selected,
+      isCorrect,
+      timestamp: Date.now(),
+    };
+    saveJSON(STORAGE_PROGRESS_KEY, state.progress);
+    renderFeed();
+  }
+
+  function normalizeEssayText(str) {
+    let s = String(str || "").toLowerCase();
+    // Normalize thousands separators in numbers (e.g. 5.500 -> 5500, 300.000 -> 300000)
+    s = s.replace(/(\d)\.(\d{3})\b/g, "$1$2");
+    // Normalize comparison operators spacing (< 1/3 -> <1/3, >= 2/3 -> >=2/3)
+    s = s.replace(/([<>]=?)\s+(\d)/g, "$1$2");
+    // Normalize phonetic variants common in Indonesian/English medical spelling
+    s = s.replace(/ph/g, "f");
+    // Keep alphanumeric, /, <, >, =, space
+    s = s.replace(/[^a-z0-9/<>=]+/g, " ").trim().replace(/\s+/g, " ");
+    return s;
+  }
+
+  function levenshteinDist(a, b) {
+    if (a === b) return 0;
+    const m = a.length;
+    const n = b.length;
+    if (m === 0) return n;
+    if (n === 0) return m;
+    const prev = new Array(n + 1);
+    const curr = new Array(n + 1);
+    for (let j = 0; j <= n; j++) prev[j] = j;
+    for (let i = 1; i <= m; i++) {
+      curr[0] = i;
+      for (let j = 1; j <= n; j++) {
+        const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+        curr[j] = Math.min(prev[j] + 1, curr[j - 1] + 1, prev[j - 1] + cost);
+      }
+      for (let j = 0; j <= n; j++) prev[j] = curr[j];
+    }
+    return prev[n];
+  }
+
+  function maxAllowedEdits(len) {
+    if (len <= 4) return 0;
+    if (len <= 7) return 1;
+    if (len <= 12) return 2;
+    return 3;
+  }
+
+  function tokenMatchesFuzzy(token, patWord) {
+    if (token === patWord) return true;
+    // Do not fuzz numeric/operator expressions like <1/3 or 5500
+    if (/[\d/<>=]/.test(patWord)) return token.includes(patWord);
+    // Prefix / substring match for stem roots (e.g. normokrom -> normokromik)
+    if (patWord.length >= 5 && (token.includes(patWord) || patWord.includes(token) && token.length >= 5)) {
+      return true;
+    }
+    const maxDist = maxAllowedEdits(patWord.length);
+    if (maxDist === 0 || Math.abs(token.length - patWord.length) > maxDist) return false;
+    return levenshteinDist(token, patWord) <= maxDist;
+  }
+
+  function matchesPatternFuzzy(normText, words, rawPattern) {
+    const normPat = normalizeEssayText(rawPattern);
+    if (!normPat) return false;
+    if (normText.includes(normPat)) return true;
+
+    const compactText = normText.replace(/\s+/g, "");
+    const compactPat = normPat.replace(/\s+/g, "");
+    if (compactPat.length >= 3 && compactText.includes(compactPat)) return true;
+
+    if (/[\d/<>=]/.test(normPat)) return false;
+
+    const patWords = normPat.split(" ").filter(Boolean);
+    if (patWords.length === 1) {
+      return words.some((w) => tokenMatchesFuzzy(w, patWords[0]));
+    }
+
+    // Multi-word phrase: check sliding window over tokens
+    for (let i = 0; i <= words.length - patWords.length; i++) {
+      let ok = true;
+      for (let k = 0; k < patWords.length; k++) {
+        if (!tokenMatchesFuzzy(words[i + k], patWords[k])) {
+          ok = false;
+          break;
+        }
+      }
+      if (ok) return true;
+    }
+    return false;
+  }
+
+  function tokenSimilarity(textA, textB) {
+    const aWords = Array.from(new Set(normalizeEssayText(textA).split(" ").filter((w) => w.length >= 3)));
+    const bWords = Array.from(new Set(normalizeEssayText(textB).split(" ").filter((w) => w.length >= 3)));
+    if (aWords.length === 0 || bWords.length === 0) return 0;
+    let matches = 0;
+    for (const bw of bWords) {
+      if (aWords.some((aw) => tokenMatchesFuzzy(aw, bw))) matches++;
+    }
+    return (2 * matches) / (aWords.length + bWords.length);
+  }
+
+  function evaluateEssayAnswer(q, rawInput) {
+    const trimmed = String(rawInput || "").trim();
+    if (!trimmed) {
+      return { isCorrect: null, matchedLabels: [], missedLabels: [], auto: false };
+    }
+
+    const normText = normalizeEssayText(trimmed);
+    const words = normText.split(" ").filter(Boolean);
+    const refText = (q.discussion && q.discussion.jawabanTepat) || "";
+    const overallSim = tokenSimilarity(trimmed, refText);
+
+    if (q.rubric && Array.isArray(q.rubric.concepts)) {
+      const matchedLabels = [];
+      const missedLabels = [];
+      q.rubric.concepts.forEach((c) => {
+        const hit = Array.isArray(c.patterns) && c.patterns.some((p) => matchesPatternFuzzy(normText, words, p));
+        if (hit) matchedLabels.push(c.label);
+        else missedLabels.push(c.label);
+      });
+      const minMatch = q.rubric.minMatch || Math.ceil(q.rubric.concepts.length * 0.6);
+      const isCorrect = matchedLabels.length >= minMatch || overallSim >= 0.58;
+      return { isCorrect, matchedLabels, missedLabels, auto: true };
+    }
+
+    return {
+      isCorrect: overallSim >= 0.5,
+      matchedLabels: [],
+      missedLabels: [],
+      auto: true,
+    };
+  }
+
+  function handleEssayProgress(questionId, overrideCorrect = undefined) {
+    const q = questionById.get(questionId);
+    if (!q) return;
+    const prev = state.progress[questionId] || {};
+    const essayText =
+      questionId in state.essayDrafts
+        ? state.essayDrafts[questionId]
+        : prev.essayText || "";
+
+    let evalResult = prev.evalResult || null;
+    let isCorrect;
+    if (overrideCorrect !== undefined) {
+      isCorrect = overrideCorrect;
+    } else {
+      evalResult = evaluateEssayAnswer(q, essayText);
+      isCorrect = evalResult.isCorrect;
+    }
+
+    state.progress[questionId] = {
+      essayText,
+      isCorrect,
+      evalResult,
       timestamp: Date.now(),
     };
     saveJSON(STORAGE_PROGRESS_KEY, state.progress);
@@ -844,13 +1059,101 @@
     const mediaEl = renderMedia(q.media);
     if (mediaEl) card.appendChild(mediaEl);
 
-    // Options
-    if (!q.options || q.options.length === 0) {
+    // Options / Essay
+    const isEssay = q.type === "essay";
+    const isMulti = Array.isArray(q.answer);
+
+    if (isEssay) {
+      const essayWrap = document.createElement("div");
+      essayWrap.className = "essay-wrap";
+
+      const textarea = document.createElement("textarea");
+      textarea.className = "essay-input";
+      textarea.rows = 3;
+      textarea.placeholder = "Tulis jawaban uraian Anda di sini (ejaan mirip/singkatan tetap diterima), lalu klik Periksa / Lihat Kunci...";
+      textarea.value =
+        q.id in state.essayDrafts
+          ? state.essayDrafts[q.id]
+          : (entry && entry.essayText) || "";
+      textarea.addEventListener("input", () => {
+        state.essayDrafts[q.id] = textarea.value;
+      });
+      essayWrap.appendChild(textarea);
+
+      const actions = document.createElement("div");
+      actions.className = "essay-actions";
+
+      const checkBtn = document.createElement("button");
+      checkBtn.type = "button";
+      checkBtn.className = "btn-reveal";
+      checkBtn.textContent = isAnswered || state.revealAll ? "Periksa Ulang" : "Periksa / Lihat Kunci";
+      checkBtn.addEventListener("click", () => handleEssayProgress(q.id));
+      actions.appendChild(checkBtn);
+
+      if (isAnswered || state.revealAll) {
+        const okBtn = document.createElement("button");
+        okBtn.type = "button";
+        okBtn.className = "btn-self-check btn-self-correct" + (entry && entry.isCorrect === true ? " active" : "");
+        okBtn.textContent = "✓ Tandai Benar";
+        okBtn.addEventListener("click", () => handleEssayProgress(q.id, true));
+
+        const noBtn = document.createElement("button");
+        noBtn.type = "button";
+        noBtn.className = "btn-self-check btn-self-incorrect" + (entry && entry.isCorrect === false ? " active" : "");
+        noBtn.textContent = "✗ Tandai Salah";
+        noBtn.addEventListener("click", () => handleEssayProgress(q.id, false));
+
+        actions.appendChild(okBtn);
+        actions.appendChild(noBtn);
+      }
+
+      essayWrap.appendChild(actions);
+
+      if (entry && entry.evalResult && entry.evalResult.auto && entry.evalResult.matchedLabels.length + entry.evalResult.missedLabels.length > 0) {
+        const ev = entry.evalResult;
+        const totalPts = ev.matchedLabels.length + ev.missedLabels.length;
+        const evalBox = document.createElement("div");
+        evalBox.className = "essay-eval " + (entry.isCorrect ? "eval-pass" : "eval-miss");
+
+        const evalSummary = document.createElement("div");
+        evalSummary.className = "essay-eval-summary";
+        evalSummary.textContent = entry.isCorrect
+          ? `Evaluasi otomatis: Jawaban sesuai / mendekati kunci (${ev.matchedLabels.length}/${totalPts} poin kunci terpenuhi).`
+          : `Evaluasi otomatis: Baru ${ev.matchedLabels.length}/${totalPts} poin kunci terdeteksi. Anda dapat melengkapi atau menandai secara manual.`;
+        evalBox.appendChild(evalSummary);
+
+        const chipWrap = document.createElement("div");
+        chipWrap.className = "essay-eval-chips";
+        ev.matchedLabels.forEach((lbl) => {
+          const chip = document.createElement("span");
+          chip.className = "eval-chip hit";
+          chip.textContent = "✓ " + lbl;
+          chipWrap.appendChild(chip);
+        });
+        ev.missedLabels.forEach((lbl) => {
+          const chip = document.createElement("span");
+          chip.className = "eval-chip miss";
+          chip.textContent = "○ " + lbl;
+          chipWrap.appendChild(chip);
+        });
+        evalBox.appendChild(chipWrap);
+        essayWrap.appendChild(evalBox);
+      }
+
+      card.appendChild(essayWrap);
+    } else if (!q.options || q.options.length === 0) {
       const notice = document.createElement("div");
       notice.className = "source-notice";
       notice.textContent = "Opsi pilihan tidak tercetak pada naskah sumber.";
       card.appendChild(notice);
     } else {
+      if (isMulti && !isAnswered && !state.revealAll) {
+        const hint = document.createElement("div");
+        hint.className = "multi-hint";
+        hint.innerHTML = "Pilih <strong>semua jawaban yang benar</strong>, lalu klik <strong>Periksa Jawaban</strong>.";
+        card.appendChild(hint);
+      }
+
       const optsList = document.createElement("div");
       optsList.className = "options-list";
 
@@ -861,6 +1164,8 @@
           : q.options.map((_, i) => i);
 
       const isNumericOpts = q.options.every((o) => /^\d+\./.test(o));
+      const pendingSet = state.pendingMultiSelect[q.id] || new Set();
+      let submitMultiBtn = null;
 
       optOrder.forEach((origIdx, dispPos) => {
         const optText = q.options[origIdx];
@@ -895,7 +1200,14 @@
 
         const showAnswer = isAnswered || state.revealAll;
         if (showAnswer) {
-          const isSelected = entry ? entry.selectedAnswer === origIdx : false;
+          const selectedArr =
+            entry && Array.isArray(entry.selectedAnswer)
+              ? entry.selectedAnswer
+              : entry && entry.selectedAnswer !== null && entry.selectedAnswer !== undefined
+                ? [entry.selectedAnswer]
+                : [];
+          const isSelected = selectedArr.includes(origIdx);
+
           if (hideFeedback) {
             if (isSelected) {
               btn.style.borderColor = "var(--accent)";
@@ -920,6 +1232,26 @@
               btn.classList.add("opt-dimmed");
             }
           }
+        } else if (isMulti) {
+          if (pendingSet.has(origIdx)) {
+            btn.classList.add("opt-selected");
+          }
+          btn.addEventListener("click", () => {
+            if (!state.pendingMultiSelect[q.id]) {
+              state.pendingMultiSelect[q.id] = new Set();
+            }
+            const cur = state.pendingMultiSelect[q.id];
+            if (cur.has(origIdx)) {
+              cur.delete(origIdx);
+              btn.classList.remove("opt-selected");
+            } else {
+              cur.add(origIdx);
+              btn.classList.add("opt-selected");
+            }
+            if (submitMultiBtn) {
+              submitMultiBtn.disabled = cur.size === 0;
+            }
+          });
         } else {
           btn.addEventListener("click", () => handleAnswer(q.id, origIdx));
         }
@@ -928,6 +1260,16 @@
       });
 
       card.appendChild(optsList);
+
+      if (isMulti && !isAnswered && !state.revealAll) {
+        submitMultiBtn = document.createElement("button");
+        submitMultiBtn.type = "button";
+        submitMultiBtn.className = "btn-reveal btn-submit-multi";
+        submitMultiBtn.textContent = "Periksa Jawaban";
+        submitMultiBtn.disabled = pendingSet.size === 0;
+        submitMultiBtn.addEventListener("click", () => handleMultiSubmit(q.id));
+        card.appendChild(submitMultiBtn);
+      }
     }
 
     if ((isAnswered || state.revealAll) && !hideFeedback) {
@@ -1018,22 +1360,25 @@
       updateStatsUI(getFilteredQuestions());
     });
 
-    els.chkShuffleQuestions.checked = state.shuffleQuestions;
-    els.chkShuffleOptions.checked = state.shuffleOptions;
+    if (els.chkShuffleQuestions) {
+      els.chkShuffleQuestions.checked = state.shuffleQuestions;
+      els.chkShuffleQuestions.addEventListener("change", () => {
+        state.shuffleQuestions = els.chkShuffleQuestions.checked;
+        saveJSON(STORAGE_SHUFFLE_Q_KEY, state.shuffleQuestions);
+        initQuestionOrder(true);
+        renderFeed();
+      });
+    }
 
-    els.chkShuffleQuestions.addEventListener("change", () => {
-      state.shuffleQuestions = els.chkShuffleQuestions.checked;
-      saveJSON(STORAGE_SHUFFLE_Q_KEY, state.shuffleQuestions);
-      initQuestionOrder(true);
-      renderFeed();
-    });
-
-    els.chkShuffleOptions.addEventListener("change", () => {
-      state.shuffleOptions = els.chkShuffleOptions.checked;
-      saveJSON(STORAGE_SHUFFLE_OPT_KEY, state.shuffleOptions);
-      initOptionOrders(true);
-      renderFeed();
-    });
+    if (els.chkShuffleOptions) {
+      els.chkShuffleOptions.checked = state.shuffleOptions;
+      els.chkShuffleOptions.addEventListener("change", () => {
+        state.shuffleOptions = els.chkShuffleOptions.checked;
+        saveJSON(STORAGE_SHUFFLE_OPT_KEY, state.shuffleOptions);
+        initOptionOrders(true);
+        renderFeed();
+      });
+    }
 
     if (els.btnRevealAll) {
       els.btnRevealAll.addEventListener("click", () => {
@@ -1278,6 +1623,38 @@
     });
   }
 
+  function initProMaxFeatures() {
+    function enhanceCards() {
+      const cards = els.feed.querySelectorAll(".question-card");
+      cards.forEach((card) => {
+        const disc = card.querySelector(".discussion-box");
+        if (disc && !disc.querySelector(".btn-toggle-discussion")) {
+          const title = disc.querySelector(".discussion-title");
+          const body = disc.querySelector(".discussion-body");
+          if (title && body) {
+            const header = document.createElement("div");
+            header.className = "discussion-header";
+            disc.insertBefore(header, title);
+            header.appendChild(title);
+            const toggleBtn = document.createElement("button");
+            toggleBtn.type = "button";
+            toggleBtn.className = "btn-toggle-discussion";
+            toggleBtn.textContent = "Tutup";
+            toggleBtn.addEventListener("click", () => {
+              const collapsed = body.classList.toggle("collapsed");
+              toggleBtn.textContent = collapsed ? "Buka Pembahasan" : "Tutup";
+            });
+            header.appendChild(toggleBtn);
+          }
+        }
+      });
+    }
+
+    const observer = new MutationObserver(() => enhanceCards());
+    observer.observe(els.feed, { childList: true });
+    enhanceCards();
+  }
+
   function init() {
     initTheme();
     initQuestionOrder();
@@ -1286,8 +1663,13 @@
     populateSetFilter();
     populateTopicFilter();
     populateStatusFilter();
-    bindEvents();
     renderFeed();
+    try {
+      bindEvents();
+    } catch (e) {
+      console.error("bindEvents error:", e);
+    }
+    initProMaxFeatures();
     initCloudSync();
   }
 

@@ -6,14 +6,14 @@
   <title>LATIHAN SOAL UJIAN SEMESTER 3</title>
   <link rel="icon" type="image/png" href="assets/favicon.png?v=4">
   <link rel="shortcut icon" type="image/png" href="assets/favicon.png?v=4">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
   <header class="app-header" id="app-header">
     <div class="header-inner">
       <div class="header-top">
         <div class="brand">
-          <button type="button" class="btn-icon btn-sidebar-toggle" id="btn-toggle-sidebar" aria-expanded="true" title="Buka/Tutup Filter & Navigasi Soal" aria-label="Buka/Tutup Filter & Navigasi Soal">
+          <button type="button" class="btn-icon btn-sidebar-toggle" id="btn-toggle-sidebar" aria-expanded="true" title="Buka/Tutup Sidebar (Filter & Navigasi)" aria-label="Buka/Tutup Sidebar">
             ☰
           </button>
           <img src="assets/favicon.png?v=4" alt="Logo" class="brand-logo">
@@ -23,11 +23,11 @@
           </div>
         </div>
         <div class="header-actions">
+          <button type="button" class="btn-icon" id="btn-reveal-all" title="Otomatis tampilkan kunci jawaban & pembahasan untuk filter aktif" aria-pressed="false">
+            Kunci
+          </button>
           <button type="button" class="btn-icon" id="btn-sync" title="Sinkronisasi Cloud Antardevice" aria-label="Sinkronisasi Cloud">
             Sync
-          </button>
-          <button type="button" class="btn-icon" id="btn-reveal-all" title="Otomatis tampilkan kunci jawaban & pembahasan untuk filter aktif" aria-pressed="false">
-            Kunci &amp; Pembahasan
           </button>
           <button type="button" class="btn-icon" id="btn-theme" title="Ganti Tema Terang/Gelap" aria-label="Ganti Tema">
             Tema
@@ -45,26 +45,10 @@
         </div>
 
         <div class="stats-bar" aria-label="Statistik Progress">
-          <div class="stat-pill">
-            <span class="stat-label">Total</span>
-            <span class="stat-value" id="stat-total">0</span>
-          </div>
-          <div class="stat-pill">
-            <span class="stat-label">Dijawab</span>
-            <span class="stat-value" id="stat-answered">0</span>
-          </div>
-          <div class="stat-pill">
-            <span class="stat-label">Belum</span>
-            <span class="stat-value" id="stat-unanswered">0</span>
-          </div>
-          <div class="stat-pill stat-correct">
-            <span class="stat-label">Benar</span>
-            <span class="stat-value" id="stat-correct">0</span>
-          </div>
-          <div class="stat-pill stat-incorrect">
-            <span class="stat-label">Salah</span>
-            <span class="stat-value" id="stat-incorrect">0</span>
-          </div>
+          <span class="stat-compact">Total: <strong id="stat-total">0</strong></span>
+          <span class="stat-compact">Dijawab: <strong id="stat-answered">0</strong></span>
+          <span class="stat-compact stat-c">Benar: <strong id="stat-correct">0</strong></span>
+          <span class="stat-compact stat-i">Salah: <strong id="stat-incorrect">0</strong></span>
           <button type="button" class="btn-scope-toggle" id="btn-stats-scope" title="Ganti cakupan statistik antara Filter Aktif dan Semua Soal">
             Filter Aktif
           </button>
@@ -75,7 +59,7 @@
 
   <div class="sidebar-backdrop hidden" id="sidebar-backdrop"></div>
 
-  <div class="app-shell">
+  <div class="app-shell" id="app-shell">
     <aside class="sidebar" id="sidebar" aria-label="Panel Navigasi dan Filter">
       <div class="sidebar-section">
         <button type="button" class="sidebar-collapse-btn" id="btn-toggle-filters" aria-expanded="false">
@@ -88,7 +72,7 @@
               type="search"
               id="search-input"
               class="search-input"
-              placeholder="Cari soal, istilah, atau kata kunci..."
+              placeholder="Cari soal, istilah, atau kata kunci... (/)"
               aria-label="Cari soal, istilah, atau kata kunci"
             >
           </div>
@@ -110,25 +94,15 @@
               <div id="dropdown-status" class="custom-dropdown"></div>
             </div>
           </div>
-          <div class="shuffle-options">
-            <label class="shuffle-checkbox">
-              <input type="checkbox" id="chk-shuffle-questions" checked>
-              <span>Acak Soal</span>
-            </label>
-            <label class="shuffle-checkbox">
-              <input type="checkbox" id="chk-shuffle-options" checked>
-              <span>Acak Opsi</span>
-            </label>
-          </div>
         </div>
       </div>
 
       <div class="sidebar-section sidebar-grid-section">
-        <button type="button" class="sidebar-collapse-btn" id="btn-toggle-nav" aria-expanded="false">
-          <span>Navigasi Soal <span class="grid-count" id="grid-count">0 soal</span></span>
-          <span class="collapse-chevron" id="nav-chevron">▸</span>
+        <button type="button" class="sidebar-collapse-btn" id="btn-toggle-nav" aria-expanded="true">
+          <span>Navigasi Soal (<span id="grid-count">0 soal</span>)</span>
+          <span class="collapse-chevron" id="nav-chevron">▾</span>
         </button>
-        <div class="nav-panel collapsed" id="nav-panel">
+        <div class="nav-panel" id="nav-panel">
           <div class="grid-legend">
             <span class="legend-item"><i class="dot dot-unanswered"></i>Belum</span>
             <span class="legend-item"><i class="dot dot-correct"></i>Benar</span>
@@ -140,7 +114,7 @@
       </div>
 
       <div class="sidebar-footer">
-        <button type="button" class="btn-reset" id="btn-reset" title="Hapus seluruh jawaban tersimpan">
+        <button type="button" class="btn-reset" id="btn-reset" title="Hapus jawaban tersimpan">
           Reset Progres
         </button>
       </div>
@@ -152,6 +126,8 @@
   <button type="button" class="btn-scroll-top hidden" id="btn-scroll-top" aria-label="Kembali ke atas" title="Kembali ke atas">
     ↑ Atas
   </button>
+
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
 
   <!-- Two-Step Reset Confirmation Modal -->
   <div class="modal-backdrop hidden" id="reset-modal" role="dialog" aria-modal="true" aria-labelledby="reset-modal-title">
@@ -190,23 +166,23 @@
   <div class="modal-backdrop hidden" id="sync-modal" role="dialog" aria-modal="true" aria-labelledby="sync-modal-title">
     <div class="modal-card">
       <h2 id="sync-modal-title">Sinkronisasi Cloud</h2>
-      <p id="sync-modal-desc">Masukkan Kode/ID Pengguna yang sama di setiap perangkat untuk menyinkronkan progres jawaban dan penanda ragu-ragu secara otomatis.</p>
-      <div class="reset-step-2">
-        <label for="sync-id-input" class="reset-confirm-label">Kode / ID Pengguna:</label>
-        <input type="text" id="sync-id-input" class="search-input" placeholder="Contoh: raya-cbt" autocomplete="off">
+      <p>Masukkan Kode / ID Pengguna yang sama di semua perangkat Anda untuk menyinkronkan progres secara otomatis.</p>
+      <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 6px;">
+        <label for="sync-id-input" class="filter-label">Kode / ID Pengguna</label>
+        <input type="text" id="sync-id-input" class="search-input" placeholder="Contoh: mahasiswa123" autocomplete="off">
       </div>
-      <p id="sync-status-text" style="font-size: 0.85rem; margin-top: 0.5rem; opacity: 0.85;"></p>
+      <p id="sync-status-text" style="margin-top: 8px; font-size: 0.85rem; color: var(--text-muted);"></p>
       <div class="modal-actions">
         <button type="button" class="btn-secondary" id="btn-sync-close">Tutup</button>
         <button type="button" class="btn-danger hidden" id="btn-sync-disconnect">Putuskan</button>
-        <button type="button" class="btn-primary" id="btn-sync-save">Hubungkan</button>
+        <button type="button" class="btn-primary" id="btn-sync-save">Simpan &amp; Sinkron</button>
       </div>
     </div>
   </div>
 
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-  <script src="database/questions.js?v=8"></script>
-  <script src="script.js?v=8"></script>
+  <script src="database/questions.js?v=9"></script>
+  <script src="script.js?v=12"></script>
 </body>
 </html>
