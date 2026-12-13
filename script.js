@@ -587,6 +587,11 @@
     const hideFeedback = false;
     els.statCorrect.textContent = hideFeedback ? "-" : stats.correct;
     els.statIncorrect.textContent = hideFeedback ? "-" : stats.incorrect;
+    const statAccuracyEl = document.getElementById("stat-accuracy");
+    if (statAccuracyEl) {
+      const accPct = stats.answered > 0 ? Math.round((stats.correct / stats.answered) * 100) : 0;
+      statAccuracyEl.textContent = hideFeedback ? "-" : `${accPct}%`;
+    }
 
     const total = stats.total || 1;
     const correctPct = hideFeedback ? 0 : (stats.correct / total) * 100;
